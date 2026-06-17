@@ -1,0 +1,75 @@
+/* CLONER — Design tokens (única fuente de verdad) */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap');
+
+:root {
+  /* Tipografía — Sora en titulares para identidad propia */
+  --font-display: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-ui: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* Etiquetas (eyebrows, ingresos/mes, chips) — misma sans que el resto */
+  --font-label: var(--font-display);
+  --type-label-size: 0.6875rem;
+  --type-label-weight: 600;
+  --type-label-tracking: 0.06em;
+  --type-label-color: var(--cloner-ink-muted);
+
+  /* Paleta CLONER — violeta profundo · lila neón · azul eléctrico · fondo clínico */
+  --cloner-violet-deep: #5B21B6;
+  --cloner-violet: #7C3AED;
+  --cloner-violet-neon: #8A6CFF;
+  --cloner-blue: #4D7CFE;
+  --cloner-cyan: #18E0D3;
+  --success: #7EFFC5;
+  --cloner-bg-ivory: #F4F6FC;
+  --cloner-bg-mist: #FAFBFF;
+  --cloner-ink: #1A1A2E;
+  --cloner-ink-muted: rgba(26, 26, 46, 0.6);
+
+  --accent-violet: var(--cloner-violet);
+  --accent-violet-soft: #EDE9FE;
+  --accent-blue: var(--cloner-blue);
+  --glow-hero: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(91, 33, 182, 0.2), transparent 70%);
+
+  /* Glassmorphism — un solo cristal */
+  --glass-bg: rgba(250, 251, 255, 0.32);
+  --glass-surface: var(--glass-bg);
+  --glass-surface-hover: rgba(250, 251, 255, 0.44);
+  --glass-surface-elevated: rgba(250, 251, 255, 0.42);
+  --glass-surface-accent: linear-gradient(
+    145deg,
+    var(--cloner-blue) 0%,
+    var(--cloner-violet-deep) 48%,
+    var(--cloner-violet-neon) 100%
+  );
+  --glass-border: 1px solid rgba(255, 255, 255, 0.72);
+  --glass-border-subtle: 1px solid rgba(255, 255, 255, 0.45);
+  --glass-blur: blur(24px);
+  --glass-blur-webkit: blur(24px);
+  --glass-shadow:
+    0 8px 32px rgba(77, 124, 254, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-shadow-hover:
+    0 16px 48px rgba(124, 58, 237, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --glass-radius: 24px;
+
+  /* Alias legacy */
+  --glass-border-bright: rgba(255, 255, 255, 0.72);
+  --glass-blur-heavy: var(--glass-blur);
+
+  /* Motion — micro-interacciones coherentes */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-duration: 0.3s;
+  --transition-interactive: all var(--motion-duration) var(--ease-standard);
+  --transition-surface: background var(--motion-duration) var(--ease-standard),
+    border-color var(--motion-duration) var(--ease-standard),
+    box-shadow var(--motion-duration) var(--ease-standard),
+    transform var(--motion-duration) var(--ease-standard),
+    opacity var(--motion-duration) var(--ease-standard);
+
+  --radius-bento: var(--glass-radius);
+  --radius-pill: 9999px;
+  --anim-float: float-card 5s ease-in-out infinite;
+}

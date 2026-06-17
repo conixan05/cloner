@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentación legal — CLONER</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/glass-ui.css">
+  <link rel="stylesheet" href="/css/cloner-buttons.css">
+  <link rel="stylesheet" href="/css/legal-page.css">
+</head>
+<body class="md-body site-landing legal-page">
+  <div class="legal-page__wrap">
+    <div class="legal-page__top">
+      <a href="/" class="btn btn--neo btn--neo-outline btn--sm">
+        <span class="btn-neo__border" aria-hidden="true"></span>
+        <span class="btn-neo__label">Volver al sitio</span>
+      </a>
+      <a href="/app" class="btn btn--neo btn--neo-primary btn--sm">
+        <span class="btn-neo__bg" aria-hidden="true"></span>
+        <span class="btn-neo__label">Registrar mi rostro</span>
+      </a>
+    </div>
+
+    <nav class="legal-page__nav" id="legal-nav" aria-label="Documentos legales"></nav>
+
+    <article class="legal-page__card glass" id="legal-article">
+      <h1 id="legal-title">—</h1>
+      <p class="legal-page__updated" id="legal-updated"></p>
+      <div class="legal-prose" id="legal-body"></div>
+    </article>
+  </div>
+
+  <script src="/js/lib/legal-docs.js"></script>
+  <script>
+    (function () {
+      const docs = window.CLONER_LEGAL || {};
+      const order = window.CLONER_LEGAL_ORDER || Object.keys(docs);
+      const params = new URLSearchParams(window.location.search);
+      let current = params.get('doc') || 'terms';
+      if (!docs[current]) current = 'terms';
+
+      const nav = document.getElementById('legal-nav');
+      const titleEl = document.getElementById('legal-title');
+      const updatedEl = document.getElementById('legal-updated');
+      const bodyEl = document.getElementById('legal-body');
+
+      function render(docId) {
+        const doc = docs[docId];
+        if (!doc) return;
+        current = docId;
+        document.title = doc.title + ' — CLONER';
+        titleEl.textContent = doc.title;
+        updatedEl.textContent = 'Última actualización: ' + doc.updated;
+        bodyEl.innerHTML = doc.body;
+        nav.querySelectorAll('a').forEach((a) => {
+          a.classList.toggle('is-active', a.dataset.doc === docId);
+        });
+        const next = new URL(window.location.href);
+        next.searchParams.set('doc', docId);
+        window.history.replaceState(null, '', next.pathname + next.search);
+      }
+
+      order.forEach((id) => {
+        const d = docs[id];
+        if (!d) return;
+        const a = document.createElement('a');
+        a.href = '/legal?doc=' + encodeURIComponent(id);
+        a.dataset.doc = id;
+        a.textContent = d.label || d.title;
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          render(id);
+        });
+        nav.appendChild(a);
+      });
+
+      render(current);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+[build]
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/app"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/app/*"
+  to = "/app.html"
+  status = 200
+
+[[redirects]]
+  from = "/legal"
+  to = "/legal.html"
+  status = 200
+
+[[redirects]]
+  from = "/legal/*"
+  to = "/legal.html"
+  status = 200
+
+[[redirects]]
+  from = "/api-docs"
+  to = "/api-docs.html"
+  status = 200
+
+# /api y /uploads → se añaden en dist/_redirects si defines CLONER_API_URL al hacer build

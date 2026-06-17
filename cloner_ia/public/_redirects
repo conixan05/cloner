@@ -1,0 +1,5 @@
+/app      /app.html      200
+/app/*    /app.html      200
+/legal    /legal.html    200
+/legal/*  /legal.html    200
+/api-docs /api-docs.html 200

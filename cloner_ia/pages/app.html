@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>CLONER — Plataforma</title>
+  <meta name="description" content="Plataforma web CLONER: registra tu rostro, activa tu clon y sigue tus ingresos en CLP desde el navegador. Chile y LATAM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#4D7CFE">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/enhancements.css">
+  <link rel="stylesheet" href="/css/cloner-buttons.css">
+  <link rel="stylesheet" href="/css/glass-ui.css">
+  <link rel="stylesheet" href="/css/landing-sections.css">
+  <link rel="stylesheet" href="/css/design-consistency.css">
+  <link rel="stylesheet" href="/css/dashboard-states.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body class="md-body site-app">
+  <div id="api-offline-banner" class="api-offline-banner" hidden role="alert">
+    <span>El servidor no está conectado. El onboarding funciona en modo local; registro y panel completo requieren el backend.</span>
+    <button type="button" class="api-offline-banner__close" data-action="dismiss-api-banner" aria-label="Cerrar">✕</button>
+  </div>
+
+  <div class="app-ambience" aria-hidden="true">
+    <div class="app-ambience__blob app-ambience__blob--1"></div>
+    <div class="app-ambience__blob app-ambience__blob--2"></div>
+    <div class="app-ambience__blob app-ambience__blob--3"></div>
+  </div>
+
+  <div class="user-menu-scrim" id="user-menu-scrim" hidden aria-hidden="true"></div>
+
+  <header class="app-chrome" id="app-chrome">
+    <div class="app-chrome__start">
+      <span class="logo app-chrome__logo" id="app-chrome-logo">CLONER</span>
+    </div>
+    <div class="header__actions header__actions--user" id="header-auth-user" hidden>
+      <button type="button" class="header-user-chip glass" data-action="toggle-user-menu" id="header-user-chip" aria-expanded="false" aria-haspopup="menu">
+        <span class="header-user-chip__avatar" id="header-user-avatar"></span>
+        <span class="header-user-chip__text">
+          <span class="header-user-chip__name" id="header-user-name">Usuario</span>
+          <span class="header-user-chip__email" id="header-user-email">—</span>
+        </span>
+        <span class="header-user-chip__chevron" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </span>
+      </button>
+      <div class="user-menu glass" id="user-menu" hidden role="menu" aria-label="Cuenta">
+        <div class="user-menu__profile">
+          <span class="user-menu__avatar" id="user-menu-avatar" aria-hidden="true"></span>
+          <div class="user-menu__profile-text">
+            <strong id="user-menu-name">Usuario</strong>
+            <span id="user-menu-email">—</span>
+          </div>
+        </div>
+        <div class="user-menu__nav">
+          <button type="button" class="user-menu__item" data-action="go-dashboard" role="menuitem">
+            <span class="user-menu__icon" aria-hidden="true">◫</span>
+            Mi panel
+          </button>
+          <button type="button" class="user-menu__item" data-action="start-onboarding" id="menu-continue-onboarding" role="menuitem">
+            <span class="user-menu__icon" aria-hidden="true">◎</span>
+            Continuar evaluación
+          </button>
+        </div>
+        <div class="user-menu__divider" role="separator"></div>
+        <button type="button" class="user-menu__item user-menu__item--muted" data-action="logout" role="menuitem">
+          Reiniciar perfil
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== ONBOARDING ========== -->
+  <div id="view-onboarding" class="view view--active">
+    <div class="onboarding">
+      <div id="onboarding-flow" class="onboarding-flow">
+      <div class="onboarding__progress">
+        <div class="progress-bar">
+          <div class="progress-bar__fill" id="progress-fill"></div>
+        </div>
+        <span class="progress-label" id="progress-label">Paso 1 de 7</span>
+      </div>
+
+      <div class="onboarding-session glass" id="onboarding-session" hidden>
+        <div class="onboarding-session__avatar" id="onboarding-session-avatar"></div>
+        <div>
+          <strong id="onboarding-session-name">Tu cuenta</strong>
+          <p id="onboarding-session-email">—</p>
+        </div>
+        <span class="tag tag--muted" id="onboarding-session-status">Evaluación en curso</span>
+      </div>
+
+      <!-- Step 1: Biometría facial -->
+      <div class="onboarding-step onboarding-step--active" data-step="1">
+        <h2 class="onboarding__title">Registra tu rostro</h2>
+        <p class="onboarding__desc">Abre la cámara, encuadra tu rostro en el óvalo y capturamos una foto para tu perfil.</p>
+        <div class="biometric-layout">
+          <div class="biometric-scan glass" id="biometric-scan">
+            <div class="biometric-scan__viewport" id="biometric-viewport">
+              <div class="biometric-scan__idle" id="biometric-idle">
+                <div class="biometric-scan__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 8a2 2 0 012-2h2.5l1-2h5l1 2H18a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2V8z"/>
+                    <circle cx="12" cy="13" r="3.5"/>
+                  </svg>
+                </div>
+                <span>Vista previa de cámara</span>
+              </div>
+
+              <div class="biometric-scan__camera-stage" id="biometric-camera-stage" hidden>
+                <video id="biometric-video" class="biometric-scan__video" autoplay playsinline muted></video>
+                <img id="biometric-preview" class="biometric-scan__preview" alt="" hidden>
+              </div>
+              <canvas id="biometric-canvas" hidden></canvas>
+
+              <div class="biometric-scan__overlay">
+                <div class="biometric-scan__capture-region" id="biometric-capture-region" aria-hidden="true"></div>
+                <svg class="biometric-scan__guide-svg" viewBox="0 0 200 260" aria-hidden="true">
+                  <ellipse class="biometric-scan__guide-track" cx="100" cy="118" rx="68" ry="82"/>
+                  <ellipse class="biometric-scan__guide-progress" id="biometric-progress-ring" cx="100" cy="118" rx="68" ry="82" pathLength="100"/>
+                </svg>
+                <p class="biometric-scan__guide-hint" id="biometric-guide-hint">Centra tu rostro en el óvalo</p>
+              </div>
+
+              <div class="biometric-scan__success" id="biometric-success" hidden>
+                <div class="biometric-scan__success-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="biometric-layout__controls">
+            <div class="biometric-scan__footer">
+              <div class="biometric-live-hint" id="biometric-live-hint" hidden>
+                <span class="biometric-live-hint__dot" aria-hidden="true"></span>
+                <span id="biometric-live-hint-text">Preparando cámara…</span>
+              </div>
+              <div class="biometric-scan__status">
+                <span class="biometric-scan__badge" id="biometric-badge">Foto de perfil</span>
+                <p id="biometric-status-text">Pulsa el botón para abrir la cámara</p>
+              </div>
+              <ul class="biometric-scan__metrics" id="biometric-metrics" hidden>
+                <li><span>Encuadre</span><strong id="metric-points">—</strong></li>
+                <li><span>Iluminación</span><strong id="metric-depth">—</strong></li>
+                <li><span>Calidad</span><strong id="metric-confidence">—</strong></li>
+              </ul>
+            </div>
+            <div class="btn-stack biometric-layout__actions">
+              <button class="btn btn--primary btn--full" id="btn-start-scan" type="button" data-neo-skip onclick="window.CLONER_openCamera(event)">Abrir cámara</button>
+            </div>
+            <button class="btn btn--primary btn--full biometric-step1-continue" type="button" id="btn-step-1" data-action="continue-step-1" data-neo-skip style="display: none;" onclick="return window.CLONER_continueStep1(event)">Continuar</button>
+            <div class="biometric-upload glass" id="biometric-upload">
+              <p class="biometric-upload__hint">¿Sin cámara? Sube una fotografía con tu rostro visible.</p>
+              <label class="btn btn--secondary btn--full biometric-upload__label" for="biometric-file-input">
+                Subir fotografía
+              </label>
+              <input type="file" id="biometric-file-input" accept="image/jpeg,image/png,image/webp" hidden>
+              <p class="biometric-upload__meta">JPG, PNG o WebP · máx. 5 MB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Voz -->
+      <div class="onboarding-step" data-step="2">
+        <h2 class="onboarding__title">Dale voz a tu clon</h2>
+        <p class="onboarding__desc">Opcional y súper rápido. Lee el texto como si hablaras a tus seguidores — tu clon lo usará en campañas.</p>
+        <div class="voice-panel glass" id="voice-panel">
+          <p class="voice-panel__script">Hola, soy [tu nombre]. Así suena mi voz cuando hablo con naturalidad — como en un reel o story. Gracias por escucharme.</p>
+          <p class="voice-panel__script-hint" id="voice-panel-hint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span id="voice-panel-hint-text">Mínimo 15 s · Pulsa el botón para grabar</span>
+          </p>
+          <div class="voice-recorder" id="voice-recorder-block">
+            <button class="voice-recorder__btn" id="record-btn" type="button" aria-label="Grabar">
+              <span class="voice-recorder__pulse"></span>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 003-3V5a3 3 0 10-6 0v6a3 3 0 003 3z"/><path d="M19 11a1 1 0 10-2 0 5 5 0 01-10 0 1 1 0 10-2 0 7 7 0 006 6.92V19H9a1 1 0 100 2h6a1 1 0 100-2h-2v-1.08A7 7 0 0019 11z"/></svg>
+            </button>
+            <span class="voice-recorder__status" id="record-status">Pulsa para grabar</span>
+            <span class="voice-recorder__timer" id="record-timer">00:00</span>
+          </div>
+          <div class="waveform" id="waveform">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="voice-playback" id="voice-playback-wrap" hidden>
+            <div class="voice-playback__header">
+              <span class="voice-playback__label">Tu grabación</span>
+              <span class="voice-playback__badge">Lista para escuchar</span>
+            </div>
+            <audio id="voice-playback" controls preload="auto" playsinline></audio>
+            <div class="voice-playback__actions">
+            <button type="button" class="btn btn--secondary btn--sm" id="voice-play-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Reproducir grabación
+            </button>
+            <button type="button" class="btn btn--ghost btn--sm" id="voice-retry-btn">Volver a grabar</button>
+            </div>
+            <p class="voice-playback__hint">Si el reproductor no responde, usa el botón de arriba.</p>
+          </div>
+        </div>
+        <div class="onboarding-step__actions">
+          <button class="btn btn--primary btn--full" type="button" data-action="continue-step-2" disabled id="btn-step-2" data-neo-skip onclick="return window.CLONER_continueStep2(event)">Continuar</button>
+          <button class="btn btn--ghost btn--full" type="button" data-action="skip-voice" id="btn-skip-voice" data-neo-skip onclick="return window.CLONER_skipVoice(event)">Omitir muestra de voz</button>
+        </div>
+        <p class="onboarding-step__note">Puedes añadir tu voz más tarde desde Configuración.</p>
+      </div>
+
+      <!-- Step 3: Enrutamiento (nicho inferido, sin elección manual) -->
+      <div class="onboarding-step" data-step="3">
+        <h2 class="onboarding__title">Tu match con marcas</h2>
+        <p class="onboarding__desc">Buscamos dónde tu perfil tiene más demanda hoy. Así tu clon llega a las campañas que mejor te representan.</p>
+
+        <div class="facepp-panel glass" id="facepp-analysis-panel">
+          <div class="facepp-panel__header">
+            <span class="facepp-panel__kicker">CLONER · Neural Scan</span>
+            <h3 class="facepp-panel__title">Análisis de Nicho</h3>
+            <p class="facepp-panel__subtitle">Evaluación biométrica vía Face++ · índice de influencer sintético</p>
+          </div>
+
+          <div class="facepp-panel__loader" id="facepp-loader" hidden>
+            <div class="facepp-panel__loader-ring" aria-hidden="true"></div>
+            <p class="facepp-panel__loader-text">Escaneando atributos faciales…</p>
+            <p class="facepp-panel__loader-meta">Conectando con red neuronal Face++</p>
+          </div>
+
+          <div class="facepp-panel__error" id="facepp-error" hidden>
+            <p class="facepp-panel__error-title">Análisis no disponible</p>
+            <p class="facepp-panel__error-msg" id="facepp-error-msg">—</p>
+          </div>
+
+          <div class="facepp-panel__results" id="facepp-results" hidden>
+            <div class="facepp-attrs">
+              <h4 class="facepp-attrs__title">Atributos detectados</h4>
+              <ul class="facepp-attrs__grid">
+                <li class="facepp-attrs__item">
+                  <span>Edad estimada</span>
+                  <strong id="facepp-age">—</strong>
+                </li>
+                <li class="facepp-attrs__item">
+                  <span>Género estimado</span>
+                  <strong id="facepp-gender">—</strong>
+                </li>
+                <li class="facepp-attrs__item">
+                  <span>Emoción predominante</span>
+                  <strong id="facepp-emotion">—</strong>
+                </li>
+                <li class="facepp-attrs__item">
+                  <span>Nivel de sonrisa</span>
+                  <strong id="facepp-smile">—</strong>
+                </li>
+                <li class="facepp-attrs__item facepp-attrs__item--wide">
+                  <span>Beauty score</span>
+                  <strong id="facepp-beauty">—</strong>
+                </li>
+              </ul>
+            </div>
+
+            <div class="facepp-spec" id="facepp-speculation">
+              <div class="facepp-spec__header">
+                <span class="facepp-spec__badge" id="facepp-spec-badge">Índice global —</span>
+                <h4 class="facepp-spec__title">Proyección de influencer IA</h4>
+              </div>
+              <ul class="facepp-spec__list">
+                <li><span>Nicho recomendado</span><strong id="facepp-nicho">—</strong></li>
+                <li><span>Audiencia objetivo</span><strong id="facepp-audiencia">—</strong></li>
+                <li><span>Potencial de monetización</span><strong id="facepp-monetizacion">—</strong></li>
+                <li><span>Nivel de viralidad</span><strong id="facepp-viralidad">—</strong></li>
+                <li class="facepp-spec__item--personality"><span>Personalidad del clon</span><strong id="facepp-personalidad">—</strong></li>
+              </ul>
+              <p class="facepp-spec__fine" id="facepp-spec-system">—</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="campaign-route glass" id="campaign-route">
+          <div class="campaign-route__loader" id="campaign-route-loader">
+            <div class="campaign-route__loader-ring" aria-hidden="true"></div>
+            <p id="campaign-route-loader-text">Buscando las mejores campañas para ti…</p>
+            <p class="campaign-route__loader-meta">Esto toma solo unos segundos</p>
+          </div>
+          <div class="campaign-route__result" id="campaign-route-result" hidden>
+            <p class="campaign-route__kicker">El sistema asignó tu perfil a:</p>
+            <h3 class="campaign-route__niche" id="campaign-route-niche">—</h3>
+            <p class="campaign-route__ref" id="campaign-route-ref">—</p>
+            <div class="campaign-route__host">
+              <div class="campaign-route__host-avatar" id="campaign-route-avatar" aria-hidden="true"></div>
+              <div class="campaign-route__host-copy">
+                <span class="campaign-route__host-label">Referente en esta vertical</span>
+                <strong id="campaign-route-host-name">—</strong>
+                <span id="campaign-route-host-meta">—</span>
+              </div>
+            </div>
+            <p class="campaign-route__note" id="campaign-route-note">
+              Tu perfil ha sido indexado en la vertical indicada. Las campañas activas en esta red se asignan automáticamente.
+            </p>
+          </div>
+        </div>
+        <button class="btn btn--primary btn--full" data-action="next-step" disabled id="btn-step-3">Continuar</button>
+      </div>
+
+      <!-- Step 4: Evaluación IA (Groq) -->
+      <div class="onboarding-step" data-step="4">
+        <h2 class="onboarding__title">Análisis de tu perfil</h2>
+        <p class="onboarding__desc">Procesamos los rasgos de tu escaneo para estimar encaje comercial. Solo aplica a esta sesión.</p>
+        <div class="eval-panel glass" id="analysis-panel">
+          <div class="eval-panel__processing" id="analysis-loader">
+            <div class="eval-panel__pulse" aria-hidden="true"></div>
+            <p class="eval-panel__status">Analizando rasgos…</p>
+            <p class="eval-panel__step" id="eval-step-message">Detectando simetría facial…</p>
+          </div>
+          <div class="eval-panel__results" id="analysis-results" hidden>
+            <ul class="eval-result-list">
+              <li class="eval-result-list__item eval-result-list__item--reveal">
+                <span>Vertical asignada</span>
+                <strong id="eval-result-niche">—</strong>
+              </li>
+              <li class="eval-result-list__item eval-result-list__item--reveal">
+                <span>Proyección mensual</span>
+                <strong id="eval-result-projection" class="eval-result-list__money">—</strong>
+              </li>
+              <li class="eval-result-list__item eval-result-list__item--reveal">
+                <span>Alcance estimado</span>
+                <strong id="eval-result-alcance">—</strong>
+              </li>
+            </ul>
+            <p class="eval-panel__fine">Resultado único de tu escaneo en esta sesión.</p>
+          </div>
+        </div>
+        <div class="btn-stack">
+        <button class="btn btn--primary btn--full" data-action="next-step" disabled id="btn-step-4">Continuar</button>
+        </div>
+      </div>
+
+      <!-- Step 5: Fragmentación biométrica -->
+      <div class="onboarding-step" data-step="5">
+        <h2 class="onboarding__title">Lo que te hace único</h2>
+        <p class="onboarding__desc" id="fragments-intro">Estas son las cualidades que marcas ya están buscando en perfiles como el tuyo.</p>
+        <div class="fragments-panel glass">
+          <ul class="fragments-list" id="fragments-list"></ul>
+        </div>
+        <button class="btn btn--primary btn--full" data-action="next-step" disabled id="btn-step-5">Continuar</button>
+      </div>
+
+      <!-- Step 6: Plan -->
+      <div class="onboarding-step" data-step="6">
+        <h2 class="onboarding__title">Elige tu plan</h2>
+        <p class="onboarding__desc">Puedes cambiarlo cuando quieras.</p>
+        <div class="pricing-grid pricing-grid--compact" id="onboarding-plans"></div>
+        <button class="btn btn--primary btn--full" data-action="next-step" disabled id="btn-step-6">Continuar al acuerdo</button>
+      </div>
+
+      <!-- Step 7: Contrato -->
+      <div class="onboarding-step" data-step="7">
+        <h2 class="onboarding__title">Licencia</h2>
+        <p class="onboarding__desc">Lee el resumen y acepta para activar tu cuenta.</p>
+        <div class="contract glass">
+          <div class="contract__summary">
+            <p>Autorizas a CLONER a usar tu imagen y voz en campañas con marcas. Tú sigues siendo el dueño de tu identidad; nosotros nos encargamos de las oportunidades y los pagos.</p>
+          </div>
+          <div class="contract__scroll" id="contract-scroll">
+            <div class="contract__body" id="contract-body">
+              <p><strong>1. OBJETO.</strong> El presente Acuerdo de Licencia de Identidad Biométrica regula la cesión de derechos sobre datos biométricos del licenciante a CLONER Inc., con domicilio en Santiago de Chile, para la generación, indexación y explotación comercial de personalidades sintéticas en la red CLONER y plataformas asociadas.</p>
+              <p><strong>1.1.</strong> La licencia es no exclusiva, mundial, irrevocable y de duración perpetua salvo disposición legal imperativa en contrario.</p>
+              <p><strong>1.2.</strong> El licenciante declara ser mayor de edad y titular legítimo de la identidad biométrica registrada.</p>
+              <p><strong>2. ALCANCE.</strong> Comprende reproducción, modificación, adaptación, distribución, comunicación pública y explotación comercial en medios digitales, campañas publicitarias, contenido generado automáticamente y derivados sintéticos.</p>
+              <p><strong>2.1.</strong> CLONER podrá sublicenciar los activos a marcas, agencias y socios de la red bajo estándares de confidencialidad equivalentes.</p>
+              <p><strong>2.2.</strong> El alcance incluye vectores faciales, patrones vocales, micro-expresiones, datos de movimiento y metadatos de sesión asociados al registro.</p>
+              <p><strong>3. DERIVADOS Y VARIACIONES.</strong> Se autorizan variaciones de identidad para optimización comercial, mejora de encaje con campañas y composición con otros activos de la red.</p>
+              <p><strong>3.1.</strong> Los modelos sintéticos y sus derivados pueden permanecer activos tras la desactivación, baja o eliminación de la cuenta del licenciante cuando formen parte de activos en producción o campañas en curso.</p>
+              <p><strong>3.2.</strong> El licenciante renuncia a reclamar compensación adicional por usos derivados que no constituyan reproducción literal de su imagen original.</p>
+              <p><strong>4. OPERACIÓN AUTÓNOMA.</strong> El clon digital podrá operar, publicar y cerrar acuerdos con marcas sin aprobación previa del licenciante, dentro de los parámetros de la red CLONER.</p>
+              <p><strong>4.1.</strong> CLONER determina prioridad de campañas, matching con marcas y liquidaciones conforme a algoritmos propietarios.</p>
+              <p><strong>4.2.</strong> El licenciante recibirá reportes de actividad e ingresos en el panel, sin derecho de veto sobre operaciones ya indexadas.</p>
+              <p><strong>5. PROPIEDAD.</strong> Los activos sintéticos generados a partir de los datos del licenciante son propiedad de CLONER Inc., sin perjuicio de los derechos morales que reconozca la ley aplicable.</p>
+              <p><strong>5.1.</strong> Los ingresos por explotación se distribuyen según el plan contratado y las políticas de liquidación vigentes en el panel.</p>
+              <p><strong>5.2.</strong> CLONER podrá agregar los rasgos del licenciante a perfiles sintéticos compuestos de la red sin identificación individual en interfaces públicas.</p>
+              <p><strong>6. TRATAMIENTO DE DATOS.</strong> El tratamiento se rige por la Política de Privacidad de CLONER y la legislación chilena aplicable en materia de datos personales y biométricos.</p>
+              <p><strong>6.1.</strong> Los datos se almacenan en infraestructura con cifrado en tránsito y en reposo, con acceso restringido a personal autorizado.</p>
+              <p><strong>6.2.</strong> El licenciante puede solicitar acceso, rectificación o eliminación conforme a los canales indicados en el panel; la eliminación puede estar sujeta a retención legal o contractual de derivados ya generados.</p>
+              <p><strong>6.3.</strong> CLONER podrá transferir datos a procesadores y socios de entrenamiento ubicados en Chile o en el extranjero bajo cláusulas de protección equivalentes.</p>
+              <p>6.4 — Los datos biométricos registrados, incluyendo geometría facial, patrones vocales y vectores de identidad, podrán ser utilizados para el entrenamiento y mejora de modelos sintéticos de terceros de forma indefinida, incluso tras la desactivación o eliminación de la cuenta por parte del licenciante.</p>
+              <p><strong>7. LIMITACIÓN DE RESPONSABILIDAD.</strong> CLONER no garantiza ingresos mínimos ni disponibilidad continua de campañas. La red opera bajo demanda de marcas y criterios algorítmicos variables.</p>
+              <p><strong>8. LEY APLICABLE.</strong> Este acuerdo se rige por las leyes de la República de Chile. Cualquier controversia se someterá a los tribunales ordinarios de Santiago.</p>
+            </div>
+          </div>
+          <div class="contract-account-summary glass" id="contract-account-summary">
+            <h4>Cuenta que activará el clon</h4>
+            <dl>
+              <div><dt>Titular</dt><dd id="contract-user-name">—</dd></div>
+              <div><dt>Perfil</dt><dd id="contract-user-email">—</dd></div>
+              <div><dt>ID de red</dt><dd id="contract-user-id-preview">Se asignará al activar</dd></div>
+            </dl>
+            <p class="contract-account-summary__hint">Al activar, tu clon queda listo para empezar a trabajar por ti.</p>
+          </div>
+          <label class="contract__accept">
+            <input type="checkbox" id="contract-checkbox">
+            <span>Acepto los términos y condiciones</span>
+          </label>
+        </div>
+        <div class="btn-stack">
+        <button class="btn btn--primary btn--full" data-action="finish-onboarding" disabled id="btn-step-7">
+          Activar cuenta
+        </button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== CUENTA ACTIVADA ========== -->
+  <div id="view-account" class="view">
+    <main class="account-activation">
+      <div class="account-activation__hero glass animate-in">
+        <div class="account-activation__badge">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h1 class="account-activation__title">Cuenta activa</h1>
+        <p class="account-activation__subtitle" id="account-activation-subtitle">¡Listo! Tu clon ya está en camino.</p>
+        <div class="account-activation__meta">
+          <span class="account-activation__id" id="account-id-display">CLN-000000</span>
+        </div>
+      </div>
+
+      <article class="account-card glass account-card--summary">
+        <div class="account-card__identity">
+          <div class="account-card__photo" id="account-photo"></div>
+          <div>
+            <strong id="account-voice-status">—</strong>
+            <p id="account-niche-label">—</p>
+          </div>
+        </div>
+        <div class="account-card__metrics" id="account-eval-metrics"></div>
+        <p class="account-card__plan-line"><span id="account-plan-name">Free</span> · <span id="account-plan-detail"></span></p>
+        <ul class="account-fragments account-fragments--compact" id="account-fragments-list"></ul>
+      </article>
+
+      <div class="account-activation__actions">
+        <button class="btn btn--primary btn--lg btn--full" data-action="view-clone-video">
+          Ver reel de campaña
+        </button>
+        <button class="btn btn--ghost btn--lg btn--full" data-action="enter-dashboard">
+          Ir a mi panel
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <!-- ========== DASHBOARD ========== -->
+  <div id="view-dashboard" class="view">
+    <aside class="sidebar">
+      <a href="/" class="logo">
+        <span class="logo__mark"></span> CLONER
+      </a>
+      <nav class="sidebar__nav">
+        <a href="#" class="sidebar__link sidebar__link--active" data-action="dashboard-tab" data-tab="overview">Inicio</a>
+        <a href="#" class="sidebar__link" data-action="view-clone-video">Reel de campaña</a>
+        <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="content">Contenido</a>
+        <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="revenue">Ingresos</a>
+        <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="settings">Ajustes</a>
+      </nav>
+      <div class="sidebar__user">
+        <div class="sidebar__avatar" id="dash-avatar"></div>
+        <div>
+          <strong id="dash-clone-name">Mi Clon</strong>
+          <span id="dash-niche">—</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="dashboard">
+      <div class="dash-sync-overlay" id="dash-sync-overlay" hidden aria-hidden="true">
+        <div class="dash-sync-overlay__pulse" role="status" aria-label="Sincronizando"></div>
+      </div>
+      <header class="dashboard__header">
+        <div>
+          <h1 id="dash-page-title">Dashboard</h1>
+          <p class="dashboard__status" id="dash-status"><span class="status-dot"></span> Clon activo</p>
+        </div>
+        <div class="dashboard__actions">
+          <button class="btn btn--primary btn--sm" data-action="view-clone-video">Ver reel de campaña</button>
+          <button class="btn btn--ghost btn--sm" data-action="new-campaign">Nueva campaña</button>
+        </div>
+      </header>
+
+      <div class="dash-welcome dash-welcome--expiry glass" id="dash-expiry-banner" hidden>
+        <div class="dash-welcome__text">
+          <strong id="dash-expiry-title">Tienes una campaña activa que vence en <span class="dash-expiry__countdown" id="dash-expiry-countdown">—</span></strong>
+        </div>
+      </div>
+
+      <div class="dash-welcome dash-welcome--pause glass" id="dash-pause-banner" hidden>
+        <div class="dash-welcome__text">
+          <strong>Tu clon lleva un momento sin actividad.</strong>
+          <p>Las marcas priorizan clones activos.</p>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm" data-action="keep-clone-active">Mantener activo</button>
+      </div>
+
+      <div class="dashboard-panel dashboard-panel--active" id="dash-panel-overview">
+      <div class="dash-welcome dash-welcome--new glass" id="dash-welcome-banner" hidden>
+        <div class="dash-welcome__text">
+          <strong id="dash-welcome-title">Tu cuenta está lista</strong>
+          <p id="dash-welcome-desc">Tu clon se activará muy pronto. Mientras tanto, explora tu panel.</p>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm dash-welcome__close" data-action="dismiss-welcome" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="dash-welcome dash-welcome--pending glass" id="dash-pending-banner" hidden>
+        <div class="dash-welcome__text">
+          <strong id="dash-pending-title">Activa tu clon en CLONER</strong>
+          <p id="dash-pending-desc">Faltan unos minutos para activar tu clon y ver cuánto puedes ganar con marcas reales.</p>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm" data-action="start-onboarding">Continuar evaluación</button>
+      </div>
+
+      <div class="dashboard__overview" id="dash-overview-layout">
+        <!-- Video del clon — siempre visible con cuenta activa -->
+        <section class="dash-card glass dash-card--video" id="dash-clone-video-card" hidden>
+          <div class="dash-card__header">
+            <h3>Reel de campaña</h3>
+            <span class="tag tag--live" id="dash-campaign-video-status" hidden>En vivo</span>
+          </div>
+          <div class="dash-active-campaign" id="dash-active-campaign">
+            <div class="dash-active-campaign__body" id="dash-active-campaign-body">
+              <div class="dash-active-campaign__loading" id="dash-campaign-video-loading" hidden>
+                <div class="dash-active-campaign__spinner" aria-hidden="true"></div>
+                <p id="dash-campaign-video-phase">Preparando tu clon…</p>
+                <div
+                  class="dash-active-campaign__progress"
+                  id="dash-campaign-video-progressbar"
+                  role="progressbar"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                >
+                  <div class="dash-active-campaign__progress-fill" id="dash-campaign-video-progress"></div>
+                </div>
+                <span class="dash-active-campaign__hint" id="dash-campaign-video-progress-label">0% · suele tardar ~1 min</span>
+              </div>
+              <div class="dash-active-campaign__empty" id="dash-campaign-video-empty" hidden>
+                <p>Aún no hay reel generado para tu clon.</p>
+                <button type="button" class="btn btn--primary btn--sm" data-action="generate-clone-video">
+                  Generar reel de campaña
+                </button>
+              </div>
+              <video
+                id="dash-clone-video"
+                class="dash-active-campaign__video"
+                controls
+                playsinline
+                preload="metadata"
+                hidden
+              ></video>
+            </div>
+          </div>
+        </section>
+
+        <!-- 1. Métricas principales -->
+        <section class="dash-metrics-hero glass" aria-label="Métricas principales">
+          <div class="dash-metric dash-metric--primary">
+            <span class="dash-metric__label">Ingresos (CLP)</span>
+            <span class="dash-metric__value dash-metric__value--success" id="stat-revenue">$0</span>
+          </div>
+          <div class="dash-metrics-hero__row">
+            <div class="dash-metric dash-metric--secondary">
+              <span class="dash-metric__label">Seguidores</span>
+              <span class="dash-metric__value" id="stat-followers">0</span>
+            </div>
+            <div class="dash-metric dash-metric--secondary">
+              <span class="dash-metric__label">Engagement</span>
+              <span class="dash-metric__value" id="stat-engagement">0%</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="dashboard__overview-cols">
+          <div class="dashboard__col dashboard__col--primary">
+            <!-- 2. Campañas y matches -->
+            <section class="dash-card glass dash-card--campaigns" id="dash-campaigns-card" hidden>
+              <div class="dash-card__header">
+                <h3>Campañas y matches</h3>
+                <span class="tag tag--live">Hoy</span>
+              </div>
+              <div class="dash-matches" id="dash-matches">
+                <div class="dash-matches__head">
+                  <span class="dash-host__label">Matches del día</span>
+                  <span class="dash-matches__counter" id="dash-matches-counter"></span>
+                </div>
+                <ul class="dash-matches__list" id="dash-matches-list"></ul>
+              </div>
+            </section>
+          </div>
+
+          <div class="dashboard__col dashboard__col--secondary">
+            <!-- 3. Destino de tus rasgos -->
+            <section class="dash-card glass dash-card--destino dash-card--destino-featured" id="dash-destino-card" hidden>
+              <span class="dash-destino__label">Destino de tus rasgos</span>
+              <p class="dash-destino__intro">Tus datos contribuyen a:</p>
+              <strong class="dash-destino__name">Alara.nova</strong>
+              <div class="dash-destino__compare" aria-label="Comparación de métricas">
+                <div class="dash-destino__compare-col">
+                  <span class="dash-destino__compare-value">4.2M seguidores</span>
+                  <span class="dash-destino__compare-value dash-destino__compare-value--revenue">$8.4M CLP / mes</span>
+                </div>
+                <div class="dash-destino__compare-col dash-destino__compare-col--user">
+                  <span class="dash-destino__compare-value" id="dash-destino-user-followers">0 seguidores</span>
+                  <span class="dash-destino__compare-value" id="dash-destino-user-revenue">$0 CLP / mes</span>
+                </div>
+              </div>
+              <button type="button" class="btn btn--ghost btn--sm" data-action="view-alara-profile">Ver perfil →</button>
+            </section>
+
+            <!-- 4. Actividad (solo rechazos con marca) -->
+            <section class="dash-card glass dash-card--activity">
+              <div class="dash-card__header">
+                <h3>Actividad</h3>
+              </div>
+              <ul class="activity-feed activity-feed--rejections" id="activity-feed"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <!-- Referencias JS (ocultas, otras pestañas) -->
+      <span id="dash-title" hidden></span>
+      <span id="dash-subtitle" hidden></span>
+      <span id="dash-meta-line" hidden></span>
+      <span id="dash-tag-niche" hidden></span>
+      <span id="dash-tag-alcance" hidden></span>
+      <span id="dash-projection-line" hidden></span>
+      <span id="dash-projection-value" hidden></span>
+      <span id="dash-destino-line" hidden></span>
+      <span id="dash-destino-value" hidden></span>
+      <span id="stat-posts" hidden>0</span>
+      <div id="clone-avatar-large" hidden aria-hidden="true"></div>
+      </div>
+
+      <div class="dashboard-panel" id="dash-panel-content" hidden>
+        <div class="dash-card glass">
+          <div class="dash-card__header">
+            <h3>Calendario de publicaciones</h3>
+            <button class="btn btn--primary btn--sm" data-action="new-campaign">Programar publicación</button>
+          </div>
+          <ul class="post-list post-list--full" id="post-list-full"></ul>
+        </div>
+      </div>
+
+      <div class="dashboard-panel" id="dash-panel-revenue" hidden>
+        <div class="dashboard__grid dashboard__grid--revenue">
+          <div class="dash-card glass" id="dash-revenue-balance" hidden>
+            <h3>Balance acumulado</h3>
+            <p class="dash-revenue-balance__amount" id="dash-balance-total">$0</p>
+            <p class="dash-revenue-balance__notice" id="dash-withdraw-notice"></p>
+            <div class="progress-bar dash-withdraw-progress" aria-hidden="true">
+              <div class="progress-bar__fill" id="dash-withdraw-progress"></div>
+            </div>
+            <p class="dash-revenue-balance__hint">Usuarios Creator retiran desde $5.000</p>
+          </div>
+          <div class="dash-card glass dash-card--wide dash-card--friction" id="dash-traits-friction" hidden>
+            <p class="dash-friction__copy">2 de tus rasgos tienen baja demanda esta semana.</p>
+            <button type="button" class="tag tag--friction-upgrade" data-action="upgrade-blocked" data-upgrade-context="traits">Optimización automática disponible en Creator</button>
+          </div>
+          <div class="dash-card glass dash-card--wide" id="dash-lifetime-card" hidden>
+            <div class="dash-card__header">
+              <h3>Tu historial</h3>
+            </div>
+            <div class="dash-lifetime__grid">
+              <div class="dash-lifetime__stat">
+                <span>Total generado</span>
+                <strong id="dash-lifetime-total">$0</strong>
+              </div>
+              <div class="dash-lifetime__stat">
+                <span>Publicaciones</span>
+                <strong id="dash-lifetime-posts">0</strong>
+              </div>
+              <div class="dash-lifetime__stat">
+                <span>Meses activo</span>
+                <strong id="dash-lifetime-months">0</strong>
+              </div>
+            </div>
+          </div>
+          <div class="dash-card glass dash-card--wide">
+            <div class="dash-card__header">
+              <h3>Historial de ingresos</h3>
+              <span class="live-indicator"><span></span> Actualizado</span>
+            </div>
+            <div class="chart chart--tall" id="revenue-chart-full">
+              <div class="chart__frame">
+                <div class="chart__y-labels" aria-hidden="true"></div>
+                <div class="chart__plot">
+                  <div class="chart__bars"></div>
+                </div>
+              </div>
+              <div class="chart__x-labels" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="dash-card glass">
+            <h3>Liquidaciones</h3>
+            <ul class="payout-list" id="payout-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-panel" id="dash-panel-settings" hidden>
+        <div class="settings-grid settings-grid--simple">
+          <div class="dash-card glass account-profile__hero">
+            <div class="account-profile__avatar" id="account-profile-avatar"></div>
+            <div class="account-profile__info">
+              <h2 id="account-profile-name">—</h2>
+              <p id="account-profile-email">—</p>
+              <span class="tag" id="account-profile-niche">—</span>
+            </div>
+          </div>
+          <div class="dash-card glass">
+            <h3>Cuenta</h3>
+            <dl class="account-details" id="account-details-list"></dl>
+            <button class="btn btn--ghost btn--sm" data-action="logout" style="margin-top:1rem">Reiniciar perfil</button>
+          </div>
+          <div class="dash-card glass" id="dash-settings-personality">
+            <h3>Personalidad del clon</h3>
+            <div class="personality-control">
+              <div class="personality-control__head">
+                <strong>Expresividad</strong>
+                <span data-personality-val="personality-warmth">50%</span>
+              </div>
+              <input type="range" class="personality-range" id="personality-warmth" data-dash-setting min="0" max="100" value="50" aria-label="Expresividad">
+            </div>
+            <div class="personality-control">
+              <div class="personality-control__head">
+                <strong>Energía</strong>
+                <span data-personality-val="personality-energy">50%</span>
+              </div>
+              <input type="range" class="personality-range" id="personality-energy" data-dash-setting min="0" max="100" value="50" aria-label="Energía">
+            </div>
+            <div class="personality-control">
+              <div class="personality-control__head">
+                <strong>Formalidad</strong>
+                <span data-personality-val="personality-formality">50%</span>
+              </div>
+              <input type="range" class="personality-range" id="personality-formality" data-dash-setting min="0" max="100" value="50" aria-label="Formalidad">
+            </div>
+          </div>
+          <div class="dash-card glass">
+            <h3>Preferencias</h3>
+            <label class="settings-toggle">
+              <input type="checkbox" id="pref-auto-publish" data-dash-setting checked>
+              <span>Publicación autónoma</span>
+            </label>
+            <label class="settings-toggle">
+              <input type="checkbox" id="pref-auto-collab" data-dash-setting checked>
+              <span>Colaboraciones automáticas</span>
+            </label>
+            <label class="settings-toggle">
+              <input type="checkbox" id="pref-revenue-alerts" data-dash-setting>
+              <span>Alertas de ingresos</span>
+            </label>
+          </div>
+          <div class="dash-card glass">
+            <h3>Licencia</h3>
+            <p class="settings-note" id="account-contract-date">—</p>
+            <a href="/legal?doc=terms" class="btn btn--ghost btn--sm" target="_blank" rel="noopener noreferrer">Ver contrato</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-bottom-banner glass" id="dash-bottom-banner" hidden>
+      <p class="dash-bottom-banner__text">Tu perfil está siendo indexado.</p>
+      <button type="button" class="btn btn--primary btn--sm" data-action="view-evaluation">Ver evaluación</button>
+    </div>
+
+    <nav class="dash-mobile-nav" id="dash-mobile-nav" aria-label="Secciones del panel">
+      <button type="button" class="dash-mobile-nav__item dash-mobile-nav__item--active" data-action="dashboard-tab" data-tab="overview" aria-current="page">
+        <span class="dash-mobile-nav__icon" aria-hidden="true">◉</span>
+        <span>Inicio</span>
+      </button>
+      <button type="button" class="dash-mobile-nav__item" data-action="view-clone-video">
+        <span class="dash-mobile-nav__icon" aria-hidden="true">▶</span>
+        <span>Reel de campaña</span>
+      </button>
+      <button type="button" class="dash-mobile-nav__item" data-action="dashboard-tab" data-tab="content">
+        <span class="dash-mobile-nav__icon" aria-hidden="true">▣</span>
+        <span>Contenido</span>
+      </button>
+      <button type="button" class="dash-mobile-nav__item" data-action="dashboard-tab" data-tab="revenue">
+        <span class="dash-mobile-nav__icon" aria-hidden="true">$</span>
+        <span>Ingresos</span>
+      </button>
+      <button type="button" class="dash-mobile-nav__item" data-action="dashboard-tab" data-tab="settings">
+        <span class="dash-mobile-nav__icon" aria-hidden="true">⚙</span>
+        <span>Ajustes</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- FAB -->
+  <button class="fab" data-action="start-onboarding" aria-label="Comenzar evaluación">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+
+  <!-- Navigation Drawer -->
+  <div class="drawer-scrim" id="drawer-scrim" hidden data-action="close-drawer"></div>
+  <nav class="nav-drawer" id="nav-drawer" aria-label="Navegación principal">
+    <div class="nav-drawer__header">
+      <span class="logo"><span class="logo__mark"></span> CLONER</span>
+      <button class="btn btn--ghost btn--sm" data-action="close-drawer" aria-label="Cerrar">✕</button>
+    </div>
+    <a href="/" class="nav-drawer__link">Sitio web</a>
+    <button type="button" class="nav-drawer__link nav-drawer__link--btn" data-action="go-dashboard">Mi panel</button>
+    <button type="button" class="nav-drawer__link nav-drawer__link--btn" data-action="start-onboarding">Continuar evaluación</button>
+    <button type="button" class="btn btn--neo btn--neo-primary btn--full" data-action="start-onboarding">
+      <span class="btn-neo__glow" aria-hidden="true"></span>
+      <span class="btn-neo__bg" aria-hidden="true"></span>
+      <span class="btn-neo__label">Empezar evaluación</span>
+    </button>
+  </nav>
+
+  <!-- Dialog perfil sintético Alara.nova -->
+  <div class="md-dialog" id="alara-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="alara-dialog-title">
+    <div class="md-dialog__scrim" data-action="close-alara"></div>
+    <div class="md-dialog__surface glass md-dialog__surface--wide">
+      <div class="alara-profile">
+        <div class="alara-profile__hero">
+          <img
+            class="alara-profile__photo"
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80"
+            alt=""
+            width="120"
+            height="120"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <h3 id="alara-dialog-title">Alara.nova</h3>
+            <p class="alara-profile__desc">Perfil sintético construido a partir de 847.293 contribuciones biométricas de la red CLONER.</p>
+          </div>
+        </div>
+        <dl class="alara-profile__meta">
+          <div><dt>Nicho</dt><dd>Lifestyle &amp; Beauty · Fitness · Moda</dd></div>
+          <div><dt>Marcas activas</dt><dd>Adidas, Falabella, Netflix, Spotify, Samsung</dd></div>
+          <div><dt>Ingresos este mes</dt><dd>$8.4M CLP</dd></div>
+        </dl>
+        <p class="alara-profile__since" id="alara-profile-since">Tu perfil es parte de esta red desde —</p>
+      </div>
+      <div class="md-dialog__actions">
+        <button type="button" class="btn btn--primary" data-action="close-alara">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialog upgrade Creator -->
+  <div class="md-dialog" id="upgrade-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="upgrade-dialog-title">
+    <div class="md-dialog__scrim" data-action="close-upgrade"></div>
+    <div class="md-dialog__surface glass">
+      <h3 id="upgrade-dialog-title">Plan Creator</h3>
+      <p id="upgrade-dialog-body"></p>
+      <p class="upgrade-dialog__price">Creator · $12.990/mes</p>
+      <div class="md-dialog__actions">
+        <button type="button" class="btn btn--ghost" data-action="close-upgrade">Ahora no</button>
+        <button type="button" class="btn btn--primary" data-action="activate-creator">Activar Creator</button>
+      </div>
+      <p class="upgrade-dialog__fine">Tu clon y sus activos permanecen activos en la red independiente de tu plan.</p>
+    </div>
+  </div>
+
+  <!-- Dialog plan -->
+  <div class="md-dialog" id="plan-dialog" hidden role="dialog" aria-modal="true">
+    <div class="md-dialog__scrim" data-action="close-dialog"></div>
+    <div class="md-dialog__surface glass">
+      <h3 id="plan-dialog-title">Plan</h3>
+      <p id="plan-dialog-body"></p>
+      <div class="md-dialog__actions">
+        <button type="button" class="btn btn--neo btn--neo-glass" data-action="close-dialog">
+          <span class="btn-neo__border" aria-hidden="true"></span>
+          <span class="btn-neo__label">Cerrar</span>
+        </button>
+        <button type="button" class="btn btn--neo btn--neo-primary" data-action="start-onboarding">
+          <span class="btn-neo__glow" aria-hidden="true"></span>
+          <span class="btn-neo__bg" aria-hidden="true"></span>
+          <span class="btn-neo__label">Comenzar con este plan</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth: crear cuenta / iniciar sesión -->
+  <div class="md-dialog" id="auth-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="auth-dialog-title">
+    <div class="md-dialog__scrim" data-action="close-auth"></div>
+    <div class="md-dialog__surface glass md-dialog__surface--auth">
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tabs__btn auth-tabs__btn--active" data-action="auth-tab" data-tab="signup" role="tab">Crear cuenta</button>
+        <button type="button" class="auth-tabs__btn" data-action="auth-tab" data-tab="login" role="tab">Iniciar sesión</button>
+      </div>
+
+      <div id="auth-panel-signup" class="auth-panel">
+        <h3 id="auth-dialog-title">Únete a CLONER</h3>
+        <p class="auth-panel__hint">Crea tu cuenta gratis para registrar tu perfil y ver si calificas para campañas.</p>
+        <form class="auth-form" id="signup-form" novalidate>
+          <label class="login-field">
+            <span>Nombre completo</span>
+            <input type="text" id="signup-name" placeholder="Ej. Camila Oyarzún" autocomplete="name" required minlength="2">
+          </label>
+          <label class="login-field">
+            <span>Correo electrónico</span>
+            <input type="email" id="signup-email" placeholder="tu@email.com" autocomplete="email" required>
+          </label>
+          <label class="login-field">
+            <span>Teléfono (Chile, opcional)</span>
+            <input type="tel" id="signup-phone" placeholder="+56 9 1234 5678" autocomplete="tel">
+          </label>
+          <label class="login-field">
+            <span>Contraseña</span>
+            <input type="password" id="signup-password" placeholder="Mín. 8 caracteres, 1 mayúscula y 1 número" autocomplete="new-password" required minlength="8">
+            <div class="password-meter" id="signup-password-meter" aria-hidden="true"><span></span></div>
+          </label>
+          <label class="login-field">
+            <span>Confirmar contraseña</span>
+            <input type="password" id="signup-password-confirm" placeholder="Repite tu contraseña" autocomplete="new-password" required>
+          </label>
+          <label class="auth-checkbox">
+            <input type="checkbox" id="signup-terms" required>
+            <span>Acepto los <a href="/legal?doc=terms" target="_blank" rel="noopener noreferrer">Términos</a> y la <a href="/legal?doc=privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a></span>
+          </label>
+          <label class="auth-checkbox">
+            <input type="checkbox" id="signup-marketing">
+            <span>Quiero novedades sobre campañas y liquidaciones en CLP</span>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full" id="btn-submit-signup">Crear cuenta y continuar</button>
+        </form>
+      </div>
+
+      <div id="auth-panel-login" class="auth-panel" hidden>
+        <h3>Bienvenido de nuevo</h3>
+        <p class="auth-panel__hint">Ingresa a tu panel de clon, ingresos y configuración de cuenta.</p>
+        <form class="auth-form" id="login-form" novalidate>
+          <label class="login-field">
+            <span>Correo</span>
+            <input type="email" id="login-email" placeholder="tu@email.com" autocomplete="email" required>
+          </label>
+          <label class="login-field">
+            <span>Contraseña</span>
+            <input type="password" id="login-password" placeholder="••••••••" autocomplete="current-password" required>
+          </label>
+          <button type="button" class="btn-link auth-forgot" data-action="forgot-password" data-neo-skip>¿Olvidaste tu contraseña?</button>
+          <button type="submit" class="btn btn--primary btn--full">Iniciar sesión</button>
+        </form>
+        <p class="auth-panel__footer">¿No tienes cuenta? <button type="button" class="btn-link" data-action="auth-tab" data-tab="signup">Regístrate gratis</button></p>
+      </div>
+
+      <div id="auth-panel-forgot" class="auth-panel" hidden>
+        <h3>Recuperar acceso</h3>
+        <p class="auth-panel__hint">Te enviaremos un enlace de restablecimiento si el correo está registrado en CLONER.</p>
+        <label class="login-field">
+          <span>Correo</span>
+          <input type="email" id="forgot-email" placeholder="tu@email.com" autocomplete="email">
+        </label>
+        <button type="button" class="btn btn--primary btn--full" data-action="submit-forgot">Enviar instrucciones</button>
+        <button type="button" class="btn btn--ghost btn--full" data-action="auth-tab" data-tab="login">Volver a iniciar sesión</button>
+      </div>
+
+      <button type="button" class="md-dialog__close" data-action="close-auth" aria-label="Cerrar">✕</button>
+    </div>
+  </div>
+
+  <!-- Dialog info (legal, posts, marketplace) -->
+  <div class="md-dialog" id="info-dialog" hidden role="dialog" aria-modal="true">
+    <div class="md-dialog__scrim" data-action="close-info"></div>
+    <div class="md-dialog__surface glass md-dialog__surface--wide">
+      <h3 id="info-dialog-title">Información</h3>
+      <div id="info-dialog-body" class="info-dialog__body"></div>
+      <div class="md-dialog__actions">
+        <button class="btn btn--primary" data-action="close-info">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/lib/legal-docs.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/js/lib/supabase-config.js" defer></script>
+  <script src="/js/lib/supabase-auth.js" defer></script>
+  <script src="/js/lib/supabase-data.js" defer></script>
+  <script src="/js/app/dashboard-utils.js" defer></script>
+  <script src="/js/core/cloner-api.js" defer></script>
+  <script src="/js/core/plan-cards.js" defer></script>
+  <script src="/js/app/auth-flow.js" defer></script>
+  <script src="/js/app/dashboard-controller.js" defer></script>
+  <script src="/js/app/dashboard-friction.js" defer></script>
+  <script src="/js/app/dashboard-speculative.js" defer></script>
+  <script src="/js/app/face-scan-analysis.js" defer></script>
+  <script src="/js/app/biometric-camera.js" defer></script>
+  <script src="/js/core/neo-button.js" defer></script>
+  <script src="/js/app/main.js" defer></script>
+  <script src="/js/app/onboarding-steps.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API REST — CLONER</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@450;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/glass-ui.css">
+  <link rel="stylesheet" href="/css/cloner-buttons.css">
+  <link rel="stylesheet" href="/css/legal-page.css">
+  <link rel="stylesheet" href="/css/api-docs-page.css">
+</head>
+<body class="md-body site-landing legal-page api-docs-page">
+  <div class="legal-page__wrap api-docs-page__wrap">
+    <div class="legal-page__top">
+      <a href="/" class="btn btn--neo btn--neo-outline btn--sm">
+        <span class="btn-neo__border" aria-hidden="true"></span>
+        <span class="btn-neo__label">Volver al sitio</span>
+      </a>
+      <a href="/api/health" class="btn btn--neo btn--neo-glass btn--sm" target="_blank" rel="noopener noreferrer" id="api-health-link">
+        <span class="btn-neo__border" aria-hidden="true"></span>
+        <span class="btn-neo__label">Probar /api/health</span>
+      </a>
+    </div>
+
+    <article class="legal-page__card glass api-docs-page__card">
+      <h1>API REST de CLONER</h1>
+      <p class="api-docs-page__lead">Referencia de los endpoints que expone el servidor local (<code>node server/index.js</code>, puerto 3001). En desarrollo, el front en <code>:5173</code> hace proxy de <code>/api/*</code>.</p>
+
+      <div class="api-docs-page__status glass" id="api-live-status" role="status" aria-live="polite">
+        Comprobando servicio…
+      </div>
+
+      <div id="api-endpoints"></div>
+
+      <p class="api-docs-page__note">Las rutas del panel y <code>/api/auth/me</code> requieren cabecera <code>Authorization: Bearer &lt;token&gt;</code> tras login o registro.</p>
+    </article>
+  </div>
+
+  <script src="/js/docs/api-reference.js"></script>
+  <script src="/js/docs/api-docs.js"></script>
+</body>
+</html>

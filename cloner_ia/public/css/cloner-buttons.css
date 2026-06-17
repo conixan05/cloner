@@ -1,0 +1,382 @@
+/* Botones CLONER — premium (gradiente, glow, glass) */
+
+.site-landing .btn--neo,
+.site-app .btn--neo {
+  position: relative;
+  isolation: isolate;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: var(--transition-interactive);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.site-landing .btn--neo::before,
+.site-app .btn--neo::before {
+  display: none;
+}
+
+.site-landing .btn--neo:active:not(:disabled),
+.site-app .btn--neo:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.site-app button.btn--neo,
+.site-app a.btn--neo {
+  cursor: pointer;
+  font-family: var(--font-ui);
+}
+
+/* Capas decorativas */
+.btn-neo__glow,
+.btn-neo__bg,
+.btn-neo__border,
+.btn-neo__shine {
+  position: absolute;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.btn-neo__label,
+.btn-neo__arrow,
+.btn-neo__dot {
+  position: relative;
+  z-index: 2;
+}
+
+/* —— Primary: gradiente animado + glow —— */
+.btn--neo-primary {
+  color: #fff;
+  padding: 14px 28px;
+  box-shadow:
+    0 4px 16px rgba(77, 124, 254, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+}
+
+.btn--neo-primary .btn-neo__bg {
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    120deg,
+    var(--cloner-blue) 0%,
+    var(--cloner-violet-neon) 25%,
+    var(--cloner-violet-neon) 50%,
+    var(--cloner-blue) 75%,
+    var(--cloner-blue) 100%
+  );
+  background-size: 220% 220%;
+  animation: neoGradientShift 6s ease infinite;
+}
+
+.btn--neo-primary .btn-neo__glow {
+  inset: -2px;
+  z-index: -1;
+  background: linear-gradient(120deg, var(--cloner-blue), var(--cloner-cyan), var(--cloner-violet-neon));
+  background-size: 200% 200%;
+  animation: neoGradientShift 4s ease infinite;
+  filter: blur(12px);
+  opacity: 0.55;
+  transition: var(--transition-interactive);
+}
+
+.btn--neo-primary .btn-neo__shine {
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.btn--neo-primary .btn-neo__shine::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 45%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  animation: neoShineSweep 4.5s ease-in-out infinite;
+}
+
+.btn--neo-primary:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 12px 32px rgba(77, 124, 254, 0.45),
+    0 0 40px rgba(138, 108, 255, 0.25);
+}
+
+.btn--neo-primary:hover .btn-neo__glow {
+  opacity: 0.85;
+  filter: blur(16px);
+}
+
+.btn-neo__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 4px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: var(--transition-interactive);
+}
+
+.btn--neo-primary:hover .btn-neo__arrow {
+  transform: translateX(4px);
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.btn-neo__arrow svg {
+  display: block;
+}
+
+/* —— Glass: borde gradiente + blur —— */
+.btn--neo-glass {
+  color: var(--cloner-blue);
+  padding: 14px 28px;
+}
+
+.btn--neo-glass .btn-neo__border {
+  inset: 0;
+  z-index: 0;
+  padding: 1.5px;
+  background: linear-gradient(135deg, var(--cloner-blue), var(--cloner-violet-neon), var(--cloner-cyan), var(--cloner-blue));
+  background-size: 300% 300%;
+  animation: neoGradientShift 8s linear infinite;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.btn--neo-glass:hover {
+  transform: translateY(-3px);
+  color: var(--cloner-violet-deep);
+}
+
+/* —— Ghost header —— */
+.btn--neo-ghost {
+  color: var(--cloner-ink);
+  background: var(--glass-surface);
+  padding: 10px 18px;
+}
+
+.btn--neo-ghost:hover {
+  background: var(--glass-surface-hover);
+  color: var(--cloner-blue);
+  transform: translateY(-1px);
+}
+
+/* —— Outline “Crear cuenta” —— */
+.btn--neo-outline {
+  color: var(--md-primary);
+  background: #fff;
+  padding: 8px 18px;
+  box-shadow: 0 2px 10px rgba(77, 124, 254, 0.08);
+}
+
+.btn--neo-outline .btn-neo__border {
+  inset: 0;
+  z-index: 0;
+  padding: 1.5px;
+  background: linear-gradient(90deg, #4D7CFE, #8A6CFF, #18E0D3);
+  background-size: 200% 100%;
+  animation: neoBorderSlide 5s linear infinite;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.btn--neo-outline:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(77, 124, 254, 0.2);
+  background: linear-gradient(180deg, #fff, #f5f7ff);
+}
+
+/* Header — misma altura en los tres botones */
+.site-landing .header__actions .btn--neo,
+.site-app .app-chrome .header__actions .btn--neo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+.site-landing .header__actions .btn--neo-ghost,
+.site-landing .header__actions .btn--neo-outline,
+.site-app .app-chrome .header__actions .btn--neo-outline {
+  padding: 9px 16px;
+}
+
+.site-landing .header__actions .btn--neo-cta,
+.site-app .app-chrome .header__actions .btn--neo-cta {
+  padding: 9px 18px 9px 14px;
+}
+
+/* —— CTA header “Entrar” —— */
+.btn--neo-cta {
+  color: #fff;
+  padding: 10px 22px 10px 18px;
+  gap: 10px;
+  box-shadow:
+    0 4px 20px rgba(77, 124, 254, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+}
+
+.btn--neo-cta .btn-neo__bg {
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(135deg, var(--cloner-blue) 0%, var(--cloner-violet-deep) 50%, var(--cloner-violet-neon) 100%);
+}
+
+.btn--neo-cta .btn-neo__glow {
+  inset: -1px;
+  z-index: -1;
+  background: #4D7CFE;
+  filter: blur(10px);
+  opacity: 0.5;
+  transition: opacity 0.3s;
+}
+
+.btn-neo__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cloner-cyan);
+  box-shadow: 0 0 0 0 rgba(24, 224, 211, 0.45);
+  animation: neoDotPulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+.btn--neo-cta:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 10px 28px rgba(77, 124, 254, 0.5),
+    0 0 32px rgba(138, 108, 255, 0.2);
+}
+
+.btn--neo-cta:hover .btn-neo__glow {
+  opacity: 0.9;
+}
+
+/* Tamaños */
+.btn--neo.btn--lg {
+  min-height: 52px;
+  font-size: 1rem;
+  padding-left: 32px;
+  padding-right: 28px;
+}
+
+.btn--neo.btn--sm {
+  min-height: 36px;
+  font-size: 0.8125rem;
+}
+
+/* Drawer / full width */
+.nav-drawer .btn--neo-primary.btn--full,
+.nav-drawer .btn--neo-cta.btn--full,
+.cta-spotlight .btn--neo-primary,
+.plan-tile__cta.btn--neo,
+.site-app .onboarding-auth-gate__actions .btn--neo,
+.site-app .onboarding-step .btn--neo.btn--full,
+.site-app .btn-stack .btn--neo.btn--full,
+.site-app #auth-dialog .btn--neo.btn--full,
+.site-app .md-dialog__actions .btn--neo-primary {
+  width: 100%;
+  justify-content: center;
+}
+
+.site-app .btn--neo.btn--full {
+  width: 100%;
+  justify-content: center;
+}
+
+.site-app .btn--neo:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none;
+}
+
+.site-app .btn--neo:disabled .btn-neo__bg,
+.site-app .btn--neo:disabled .btn-neo__glow {
+  animation: none;
+}
+
+.plan-tile__cta.btn--neo-glass,
+.trait-card__cta.btn--neo-glass {
+  margin-top: auto;
+}
+
+.trait-card__cta.btn--neo {
+  width: 100%;
+  justify-content: center;
+}
+
+.cta-spotlight .btn--neo-glass {
+  flex: 1;
+  min-width: 160px;
+  justify-content: center;
+}
+
+.hero__cta {
+  gap: 14px;
+}
+
+@keyframes neoGradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes neoBorderSlide {
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes neoShineSweep {
+  0%, 72%, 100% { left: -120%; }
+  38% { left: 140%; }
+}
+
+@keyframes neoDotPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(24, 224, 211, 0.45); }
+  50% { box-shadow: 0 0 0 6px rgba(24, 224, 211, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn--neo-primary .btn-neo__bg,
+  .btn--neo-primary .btn-neo__glow,
+  .btn--neo-glass .btn-neo__border,
+  .btn--neo-outline .btn-neo__border,
+  .btn--neo-primary .btn-neo__shine::after,
+  .btn-neo__dot {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__cta .btn--neo-primary,
+  .hero__cta .btn--neo-glass {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,223 @@
+/* CLONER — Consistencia landing ↔ app (MD3 + glass, foco producto) */
+
+/* —— Puente MD3 ← tokens CLONER —— */
+:root {
+  --md-surface: var(--cloner-bg-mist);
+  --md-on-surface: var(--cloner-ink);
+  --md-on-surface-variant: var(--cloner-ink-muted);
+  --md-surface-container: rgba(250, 251, 255, 0.78);
+  --md-surface-container-lowest: rgba(255, 255, 255, 0.94);
+  --md-primary: var(--cloner-blue);
+  --md-secondary: var(--cloner-violet-neon);
+  --md-tertiary: var(--cloner-cyan);
+  --bg: var(--cloner-bg-mist);
+  --text: var(--cloner-ink);
+  --text-muted: var(--cloner-ink-muted);
+  --transition: var(--transition-interactive);
+
+  /* Stacking CLONER */
+  --z-chrome: 9000;
+  --z-drawer: 9100;
+  --z-dialog: 9200;
+  --z-toast: 9300;
+  --z-offline: 10001;
+
+  --chrome-h: var(--app-chrome-h, 64px);
+}
+
+body.md-body {
+  color: var(--cloner-ink);
+  background: var(--cloner-bg-mist);
+}
+
+h1, h2, h3, h4,
+.hero__title,
+.onboarding__title,
+.landing-section__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--cloner-ink);
+}
+
+/* —— Capas modales (auth sobre chrome) —— */
+.md-dialog {
+  z-index: var(--z-dialog) !important;
+}
+
+.drawer-scrim {
+  z-index: var(--z-drawer);
+  background: rgba(26, 26, 46, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.nav-drawer {
+  z-index: calc(var(--z-drawer) + 1);
+  background: var(--glass-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur-webkit);
+  border-right: var(--glass-border);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+.site-app .app-chrome {
+  min-height: var(--chrome-h);
+  z-index: var(--z-chrome);
+}
+
+.site-landing .header {
+  min-height: var(--chrome-h);
+}
+
+/* —— Formularios auth —— */
+.login-field input,
+.auth-panel input,
+.auth-panel select {
+  border-radius: var(--shape-md);
+  border: 1px solid rgba(77, 124, 254, 0.22);
+  background: var(--glass-surface);
+  color: var(--cloner-ink);
+  transition: var(--transition-interactive);
+}
+
+.login-field input:focus-visible,
+.auth-panel input:focus-visible {
+  outline: 2px solid var(--cloner-blue);
+  outline-offset: 2px;
+  border-color: var(--cloner-blue);
+  box-shadow: 0 0 0 4px rgba(77, 124, 254, 0.12);
+}
+
+.auth-tabs {
+  background: var(--glass-surface);
+  border: var(--glass-border-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.auth-tabs__btn--active {
+  background: linear-gradient(135deg, var(--cloner-blue), var(--cloner-violet-neon));
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(77, 124, 254, 0.28);
+}
+
+/* —— Superficies producto (glass unificado) —— */
+.site-app .dash-card,
+.site-app .market-card,
+.site-app .niche-card,
+.site-app .onboarding-session,
+.site-app .onboarding-auth-gate {
+  border-radius: var(--glass-radius);
+  background: var(--glass-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur-webkit);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.site-app .niche-card:hover {
+  background: var(--glass-surface-hover);
+  box-shadow: var(--glass-shadow-hover);
+  transform: translateY(-2px);
+}
+
+.site-app .niche-card.selected {
+  border-color: rgba(77, 124, 254, 0.55);
+  box-shadow:
+    0 0 0 2px rgba(77, 124, 254, 0.2),
+    var(--glass-shadow-hover);
+  background: var(--glass-surface-elevated);
+}
+
+.site-app .md-dialog__surface {
+  border-radius: var(--glass-radius);
+}
+
+/* Planes seleccionables en onboarding */
+.site-app .plan-tile--selected {
+  box-shadow:
+    0 0 0 2px var(--cloner-blue),
+    var(--glass-shadow-hover);
+}
+
+.site-app .plan-tile--selected::after {
+  opacity: 1;
+}
+
+.site-app #onboarding-plans .plan-tile {
+  cursor: pointer;
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.site-app #onboarding-plans .plan-tile__cta {
+  display: none;
+}
+
+/* —— FAB y toast con marca CLONER —— */
+.fab {
+  z-index: calc(var(--z-chrome) - 100);
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--cloner-blue) 0%, var(--cloner-violet-deep) 55%, var(--cloner-violet-neon) 100%);
+  color: #fff;
+  box-shadow:
+    0 8px 24px rgba(77, 124, 254, 0.35),
+    var(--glass-shadow);
+}
+
+.fab:hover {
+  box-shadow:
+    0 12px 32px rgba(124, 58, 237, 0.32),
+    var(--glass-shadow-hover);
+  transform: translateY(-2px);
+}
+
+.toast {
+  z-index: var(--z-toast);
+  border-radius: var(--shape-md);
+  background: var(--cloner-ink);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--glass-shadow-hover);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* —— Microcopy producto —— */
+.product-eyebrow,
+.landing-section__eyebrow,
+.onboarding-auth-gate .landing-section__eyebrow {
+  font-family: var(--font-label);
+  font-size: var(--type-label-size);
+  font-weight: var(--type-label-weight);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+  color: var(--cloner-blue);
+}
+
+/* —— Onboarding: foco en innovación del clon —— */
+.onboarding__title {
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+
+.onboarding-auth-gate {
+  text-align: center;
+  max-width: 520px;
+  margin: 0 auto 2rem;
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+/* —— Touch targets principales —— */
+.site-app .btn--lg,
+.site-landing .btn--lg,
+.site-app .header__actions .btn,
+.site-landing .header__actions .btn {
+  min-height: 44px;
+}
+
+@media (max-width: 768px) {
+  .site-app .app-chrome__nav-back {
+    display: none;
+  }
+}

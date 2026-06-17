@@ -1,0 +1,258 @@
+/* Glassmorphism + tipografía técnica + hover unificado */
+
+/* —— Utilidad cristal (mismo blur / borde en todo) —— */
+.glass-panel,
+.site-landing .glass,
+.site-landing .header,
+.site-landing .hero-prism__chip,
+.site-landing .hero-prism__status,
+.site-landing .hero-metric,
+.site-landing .trust-bar,
+.site-landing .feature-tile,
+.site-landing .process-step,
+.site-landing .plan-tile,
+.site-app .plan-tile,
+.site-app .niche-card,
+.site-app .market-card,
+.site-app .onboarding-session,
+.site-app .onboarding-auth-gate,
+.site-landing .trait-card,
+.site-landing .case-spotlight__card,
+.site-landing .cta-spotlight,
+.site-landing .nav-drawer,
+.site-app .nav-drawer,
+.site-landing .landing-section--muted::before,
+.site-app .glass,
+.site-app .header-user-chip,
+.site-app .user-menu,
+.site-app .app-chrome,
+.site-app .dash-card,
+.site-app .dash-stat,
+.site-app .dash-welcome,
+.site-app .sidebar,
+.site-app .dash-mobile-nav,
+.site-app .md-dialog__surface {
+  background: var(--glass-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur-webkit);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+/* Canvas */
+.site-landing,
+.site-app {
+  background:
+    radial-gradient(ellipse 90% 60% at 8% 0%, rgba(138, 108, 255, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 92% 12%, rgba(77, 124, 254, 0.12), transparent 50%),
+    radial-gradient(ellipse 55% 40% at 50% 100%, rgba(24, 224, 211, 0.08), transparent 55%),
+    linear-gradient(165deg, var(--cloner-bg-ivory) 0%, var(--cloner-bg-mist) 45%, #ffffff 100%);
+}
+
+.landing-ambience__blob--1 {
+  background: radial-gradient(circle, rgba(91, 33, 182, 0.32), transparent 68%);
+}
+.landing-ambience__blob--2 {
+  background: radial-gradient(circle, rgba(77, 124, 254, 0.28), transparent 70%);
+}
+.landing-ambience__blob--3 {
+  background: radial-gradient(circle, rgba(24, 224, 211, 0.18), transparent 72%);
+}
+
+/* Variantes de elevación (mismo blur) */
+.site-landing .header--scrolled,
+.site-landing .cta-spotlight {
+  background: var(--glass-surface-elevated);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+/* hero-prism: estilos en hero-prism.css + hero-prism-motion.js */
+
+.site-landing .feature-tile--hero {
+  background: var(--glass-surface-elevated) !important;
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.site-landing .feature-tile--hero .feature-tile__art-panel {
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur-webkit);
+}
+
+.site-landing .feature-tile--hero:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--glass-shadow-hover);
+  filter: none;
+}
+
+
+.site-landing .drawer-scrim {
+  background: rgba(26, 26, 46, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.site-landing .btn--neo-glass {
+  background: var(--glass-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur-webkit);
+}
+
+/* —— Tipografía futurista —— */
+.site-landing,
+.site-app {
+  color: var(--cloner-ink);
+  font-family: var(--font-body);
+}
+
+.site-landing h1,
+.site-landing h2,
+.site-landing h3,
+.site-landing .landing-section__title,
+.site-landing .hero__title,
+.site-app h1,
+.site-app h2,
+.site-app h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--cloner-ink);
+}
+
+.site-landing p,
+.site-landing .landing-section__desc,
+.site-landing .hero__subtitle,
+.site-landing .process-step__text,
+.site-landing .feature-tile:not(.feature-tile--hero) p,
+.site-landing .plan-tile__features,
+.site-landing .trait-card__meta {
+  color: var(--cloner-ink-muted);
+  font-weight: 500;
+}
+
+/* Etiquetas — Plus Jakarta (como «Ingresos / mes»), no mono */
+.site-landing .label-caps,
+.site-landing .landing-section__eyebrow,
+.site-landing .plan-tile__badge,
+.site-landing .plan-tile__yield-label,
+.site-landing .plan-tile__yield-label span:first-child,
+.site-landing .hero-metric span,
+.site-landing .case-spotlight__earn span,
+.site-landing .trust-bar__label {
+  font-family: var(--font-label);
+  font-size: var(--type-label-size);
+  font-weight: var(--type-label-weight);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+  color: var(--type-label-color);
+}
+
+/* Solo datos muy técnicos en mono */
+.site-landing .text-tech {
+  font-family: var(--font-mono);
+  font-size: var(--type-label-size);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--type-label-color);
+}
+
+/* Números editoriales (no etiquetas técnicas) */
+.site-landing .process-step__badge {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.site-landing .feature-tile--hero h3 {
+  color: var(--cloner-ink);
+}
+
+.site-landing .feature-tile--hero p {
+  color: var(--cloner-ink-muted);
+}
+
+/* Gradientes de acento (solo datos / marca) */
+.site-landing .hero-metric strong,
+.site-landing .hero-prism__chip-value,
+.site-landing .hero-prism__status-row strong,
+.site-landing .trait-card__value,
+.site-landing .case-spotlight__earn,
+.site-landing .plan-tile__price,
+.site-landing .plan-tile--featured .plan-tile__price {
+  background: linear-gradient(135deg, var(--cloner-blue), var(--cloner-violet-neon));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* —— Micro-interacciones coherentes —— */
+.site-landing a,
+.site-landing button,
+.site-app a,
+.site-app button,
+.site-landing .btn,
+.site-landing .nav__link,
+.site-landing .trait-card__cta {
+  transition: var(--transition-interactive);
+}
+
+.site-landing .trait-card__match {
+  background: linear-gradient(135deg, var(--cloner-blue), var(--cloner-violet-neon));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.site-landing .feature-tile,
+.site-landing .plan-tile,
+.site-landing .trait-card,
+.site-landing .case-spotlight__card,
+.site-landing .hero-metric,
+.site-landing .process-step,
+.site-landing .nav__link,
+.site-app .dash-card,
+.site-app .dash-stat,
+.site-app .sidebar__link {
+  transition: var(--transition-interactive);
+}
+
+.site-landing .feature-tile:not(.feature-tile--hero):hover,
+.site-landing .plan-tile:hover,
+.site-app .plan-tile:hover,
+.site-app .niche-card:hover,
+.site-landing .trait-card:hover,
+.site-landing .case-spotlight__card:hover,
+.site-landing .hero-metric:hover,
+.site-app .dash-card:hover,
+.site-app .dash-stat:hover {
+  transform: translateY(-4px);
+  background: var(--glass-surface-hover);
+  border-color: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+.site-landing .nav__link:hover {
+  transform: none;
+  background: var(--glass-surface-hover);
+  color: var(--cloner-ink);
+}
+
+.site-landing .trait-card__cta:hover {
+  transform: none;
+}
+
+.site-landing .btn--neo:active:not(:disabled),
+.site-app .btn--neo:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .glass-panel,
+  .site-landing .glass,
+  .site-landing .feature-tile,
+  .site-app .dash-card {
+    background: rgba(250, 251, 255, 0.94);
+  }
+}

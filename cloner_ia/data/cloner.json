@@ -1,0 +1,4269 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "test-1780504133186@cloner.test",
+      "password_hash": "hash-demo",
+      "created_at": "2026-06-03T16:28:53.186Z"
+    },
+    {
+      "id": 2,
+      "email": "verify-1780504193560@cloner.test",
+      "password_hash": "441f0049ad7ffe32a38d400a774414c8:5a6b1fb5a6fe3fbeba50ea96b9988e708719614d66ecba163c3811b7fc7b13e3d5a00780a8f86bdb3dc2dcdac473618497bb8e050f66e92ba41b9408328f7fa8",
+      "created_at": "2026-06-03T16:29:53.673Z"
+    },
+    {
+      "id": 3,
+      "email": "constanza.naranjo@estudiante.ugm.cl",
+      "password_hash": "671bd1882ed2e60d74b73f9acbfbfd53:ffe531844fbb1c29b08b630e87dbb98d564a303c2eb5e7f3f9be9206b7f95d48e61ffb69745852b40732ba5000f787ebe854308d08b717ab6e6b1bde0653f385",
+      "created_at": "2026-06-03T17:35:26.462Z"
+    },
+    {
+      "id": 5,
+      "email": "verify-1781055469325@cloner.test",
+      "password_hash": "e85734089793d1b577e805ee24bea04d:6cfc0d2dc82e42a8724ad15fc8429d2150f978022f17581711aee3f095f6cbc53b89aca7b98dc5f3477dc75ef26378c80f112863f6eb52254dc8de8e1b3f19f5",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T01:37:49.536Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T01:37:49.536Z"
+    },
+    {
+      "id": 6,
+      "email": "test-1781055477013@cloner.test",
+      "password_hash": "hash-demo",
+      "full_name": "Usuario Prueba",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T01:37:57.013Z",
+      "email_verified": false,
+      "created_at": "2026-06-10T01:37:57.018Z"
+    },
+    {
+      "id": 7,
+      "email": "verify-1781056901648@cloner.test",
+      "password_hash": "73b90a86684e1db377133223b34c4057:8617a7219f04befa9b30e1d2709da143cd73180bd73e0206582c1dc96d0b61b7d4678d2695b4d1856f4f105a56037f85068a0e2c2f89f83d26f1a34e80dcbd1c",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T02:01:41.866Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T02:01:41.866Z"
+    },
+    {
+      "id": 8,
+      "email": "verify-1781056953003@cloner.test",
+      "password_hash": "b0ce2898f513d4d486202754001c9cee:c0bd9d547b776e71153f4ee15e195332c0f3b1ba85400040b30bf8badbff8ba45cb3c747bb889b5370b2663a6908a3b04f42aa1a801577fa6e7497a458ce63c2",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T02:02:33.139Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T02:02:33.139Z"
+    },
+    {
+      "id": 9,
+      "email": "valeria.gonzalez.c@estudiante.ugm.cl",
+      "password_hash": "2ae02ea203d3fac6fb9d1ca7c0a08b3c:70c29e1f926922ab2a9df5f1bb656273ecf4b38794bedba6fd3ad054a5421640885d4aed3e370c862d53285353482a69ce3332d403b577af2e5185b77eace3f0",
+      "full_name": "VALERIA ALESANDRA GONZALEZ CABEZA",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T02:14:04.255Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T02:14:04.255Z"
+    },
+    {
+      "id": 10,
+      "email": "test-1781058601312@cloner.test",
+      "password_hash": "hash-demo",
+      "full_name": "Usuario Prueba",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T02:30:01.312Z",
+      "email_verified": false,
+      "created_at": "2026-06-10T02:30:01.320Z"
+    },
+    {
+      "id": 11,
+      "email": "verify-1781061734278@cloner.test",
+      "password_hash": "06e65b15dd9f8d2b5a51c6e36cee745f:626ad691ffe4c22b9ce2e31e22dea475d4dce8ed18aa2e08c8d902dc31e3f755a4643901c56715f8f48aab69eb32aac31b3b05624244ec17b99b69b40d7a4b90",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T03:22:14.642Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T03:22:14.642Z"
+    },
+    {
+      "id": 12,
+      "email": "verify-1781065182056@cloner.test",
+      "password_hash": "d4913cce89ac4654237154b98d2414f5:77b7e0a6c3b4fb3ddb3d930ff2e76707f80b88fff48f6e8528e4d686804f7eeae41140b841ef8cf7b775759b9c779f5ef4090d6f139669161f3e0db46c420d13",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T04:19:42.195Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T04:19:42.195Z"
+    },
+    {
+      "id": 13,
+      "email": "gemini-test-1781065189430@test.cl",
+      "password_hash": "00c83561553eec72673c5d72d2960508:2fa65dd870540a592b84ed102fef6fc5531779221902d29977beaea0faa1fb1e102575fe5460a4f8b2db50030eb624cfa2f50d8b0f0555c7b21f0ea6fb571177",
+      "full_name": "Gemini Test",
+      "phone": "+56900000000",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T04:19:49.532Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T04:19:49.532Z"
+    },
+    {
+      "id": 14,
+      "email": "gemini-test-1781065207410@test.cl",
+      "password_hash": "9d9126515d936347bec927f8cc3b2a82:5be113780681448718463a8da6010d9b763cca81198eba648e553a76f291a0dc7ad9968c41ef7c839282967c12430fffaf85e3d51464087fc89f76a45b78fc7b",
+      "full_name": "Gemini Test",
+      "phone": "+56900000000",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T04:20:07.526Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T04:20:07.526Z"
+    },
+    {
+      "id": 15,
+      "email": "guest+0e95de06-e9df-4e6c-8060-6945e5dbb277@cloner.local",
+      "password_hash": "dad85728bc993b642202855bc07df77d:4f2ea1725224297208e5dcf1d71700842194f72cc912b48f324e0ed088f63914b1207943ae1a2f16e65dec780f411945609e9f202c3f4bef5cbe4eec6681c326",
+      "full_name": "Vertex 799",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T04:29:18.507Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T04:29:18.507Z"
+    },
+    {
+      "id": 16,
+      "email": "test-gemini-1781067291374@cloner.test",
+      "password_hash": "5a20ef7c99a67a86dbcc0c0e5cc4c93e:5e1039ac1991c7ccbcf578ea951059d1483db5625b7bf46cf3bb9ed8d711644f3a065157cbad07ecf76b2b80f195b0870a2d828bcbc0c18fcd9db6df6373c55d",
+      "full_name": "Test Gemini",
+      "phone": "+56912345678",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T04:54:51.489Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T04:54:51.489Z"
+    },
+    {
+      "id": 17,
+      "email": "guest+dc4e0c5e-638f-4a85-9248-d02771ade221@cloner.local",
+      "password_hash": "10a43a77be627cc592dd88bc0ea440f0:276344a26ee1878a2f41d7979b192e22c4881997235b642c85f3c4b5251a1a2c44b72361cd6804cb3435966324ba4e1f28a0a55c9666d7a79b12889d246312e1",
+      "full_name": "Aura 176",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T13:34:57.993Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T13:34:57.993Z"
+    },
+    {
+      "id": 18,
+      "email": "verify-1781112775621@cloner.test",
+      "password_hash": "6b73890d2b2f39c0db2b2a395e78bce3:bcfb65768fe86d2778880e114808400bca2d085cf04c7ec5b99263b52dbe6d06fa4a0eb0a2445ef162270c1c5e232534f95a3760020b6711bae128be0a5b9225",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T17:32:55.745Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T17:32:55.745Z"
+    },
+    {
+      "id": 19,
+      "email": "verify-1781113540479@cloner.test",
+      "password_hash": "f48116ff85664c7b889a3d6a031e19f1:ed8c06f32ada51ee77839d49866e171bf78d1d58b80afbf2c020455a9de370ceed26c9d1b2b00984dcd63a49f1ab14aae0f954c7ebc0bfee5314f3ca743b9b08",
+      "full_name": "Usuario Prueba",
+      "phone": "+56 9 1111 2222",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T17:45:40.596Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T17:45:40.596Z"
+    },
+    {
+      "id": 20,
+      "email": "guest+eval-test-1781113556092@cloner.local",
+      "password_hash": "445da2f4664c331cf8f07e4df8a6488e:d852a558acabbac2c38ea19b1e17d267e098d7d48124deee9c2892963c74ad02018ad9a7c3ac71e4f70a94c7b9b07952eb596ccd807dfd2520f20d5a0b0b2a8c",
+      "full_name": "Apex 610",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-10T17:45:56.198Z",
+      "email_verified": true,
+      "created_at": "2026-06-10T17:45:56.198Z"
+    },
+    {
+      "id": 21,
+      "email": "guest+test-facepp-1781563252143@cloner.local",
+      "password_hash": "3366911eb7a1ee08971341743477c695:eea7f32a8c17d7b97f365555c96018aa9ff32292ae4962f2c93efc3dd76b13c1728014dd90d3cd8328f61b271f04a20f3a52ec6041ab658ff1a7e1de44148e08",
+      "full_name": "Vertex 608",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-15T22:40:52.191Z",
+      "email_verified": true,
+      "created_at": "2026-06-15T22:40:52.191Z"
+    },
+    {
+      "id": 22,
+      "email": "guest+test-facepp-1781563376976@cloner.local",
+      "password_hash": "62cec4100912793c26026006b84e3d62:c24458539e57995af5bb4849fedfdfe65b318869de5857cc7eca9f326a36c47d0dab4c413a0c713e9c962c95b401edcf3632e44b2f5a86c4e96b4b45eee8fc63",
+      "full_name": "Nova 429",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-15T22:42:57.047Z",
+      "email_verified": true,
+      "created_at": "2026-06-15T22:42:57.047Z"
+    },
+    {
+      "id": 23,
+      "email": "guest+4b0767ee-4a8a-4545-94fe-b628af79c5e7@cloner.local",
+      "password_hash": "68c0ab60afb71d54bc19a09642656bc3:e9d34bf00b50bca12b914eb6b37f90156bde71941a13d88dbf4f629a28b8c60dcdb7013c246c65fbbae114359d18d90d6fa6d090f963e8c55eb72e0b29fd4b92",
+      "full_name": "Pulse 177",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T01:41:55.518Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T01:41:55.519Z"
+    },
+    {
+      "id": 24,
+      "email": "guest+2d561573-8237-4dc6-b07e-5d9f164ac83c@cloner.local",
+      "password_hash": "bd739661e3624e3cd693a2b129991cc7:9d662625209386a7eecd2285d4f8f2ca653489be913533d34a9698828c791154109157c7520aef7c349d571a58a99fb5c93e106834dd2d3b9464e80d01f666fc",
+      "full_name": "Prism 216",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T02:11:36.277Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T02:11:36.277Z"
+    },
+    {
+      "id": 25,
+      "email": "guest+ad5edbf6-280e-477d-8715-732273209d34@cloner.local",
+      "password_hash": "6e029b9cd07cab42c6b2dce81dcf74db:c7eb6c086f16366f24d6f8409b16e84d0114932ff8d184abe18c152cc3837bf6c9fdfd82e9bca6361cbced6435b6f4384e97a43db4a55d436fe4771d7a67a6b6",
+      "full_name": "Vertex 847",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T02:43:09.168Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T02:43:09.168Z"
+    },
+    {
+      "id": 26,
+      "email": "guest+af954d5a-b036-43f2-8b29-61d75a3f6798@cloner.local",
+      "password_hash": "a677ac82b6a459f24fe4304d4606f457:6a541534d85dfb9d56c5266e4818e303e3bae960437942b7cf60d752d85a6f8a94fa2bc47e719a07f7f91053e8b4a6d2a75dfb284cf8eb8590b1f6c48ec0f62c",
+      "full_name": "Vertex 401",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T03:48:26.723Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T03:48:26.724Z"
+    },
+    {
+      "id": 27,
+      "email": "guest+e537580e-66fb-4d27-897a-8b6582003991@cloner.local",
+      "password_hash": "cc17f23535e87cb475eed22af64a8295:8a5889546192eef2c3eaf642206dd098dd341fd2ba3b927900487e38944d6030db4b0f7902caee79774e1164a06e72a04a2a583de49aa0f6b7b15081f6d7bc06",
+      "full_name": "Aura 457",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T03:53:02.038Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T03:53:02.038Z"
+    },
+    {
+      "id": 28,
+      "email": "guest+12886318-1b3e-4c87-9f39-69f5b89afaf7@cloner.local",
+      "password_hash": "422f2e00ccf5d33b29153d1048aa9565:f5fba05178702d8c9e1f9e4bb2b0de9bb20a760e825c2189c79344a44a06dc3d843ebd2a76b4f2e30688209e1929980a869f7fd415025b067712a671533d0dcd",
+      "full_name": "Aura 458",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T03:53:25.888Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T03:53:25.888Z"
+    },
+    {
+      "id": 29,
+      "email": "guest+e8a28dbe-9fea-4c38-9d75-274ecfcb38e3@cloner.local",
+      "password_hash": "ef54257329439e6051a9f7302678fd96:2392e4979acd46548af7037fd00649342501187932a2b71c7922541378d2d4b6f76fe62522fdb2d0b5b8b11170a28d210e41d76993ed3f3ed1c294e76429d341",
+      "full_name": "Vertex 852",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T03:53:49.544Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T03:53:49.544Z"
+    },
+    {
+      "id": 30,
+      "email": "guest+217aac66-0a22-4e7b-9af2-ca49e70ecbf7@cloner.local",
+      "password_hash": "e6ef137854822a6623d0fa19aa84e43c:fdd340447c78f6e93542ab69511065828e60129879e282981d0547b92435e4ccc6d39f108e4985f71ec84159f543b3718850ec4c26070b9f485c227c8c5596db",
+      "full_name": "Vertex 812",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T03:54:07.094Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T03:54:07.094Z"
+    },
+    {
+      "id": 31,
+      "email": "guest+762ba3f8-c740-40cf-8d16-3d7809c78c5d@cloner.local",
+      "password_hash": "7214e68853ecdaea894b751e59c58250:c0dffad40e68c1f67bbb8f25fcbd548df15406aa2690a37eaf45ab845c116b8dbb6af241c4ecf49fb8c9449bab013974bed6c8451bf4a49917152f6013d66c89",
+      "full_name": "Pulse 576",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T04:36:44.912Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T04:36:44.912Z"
+    },
+    {
+      "id": 32,
+      "email": "guest+df61b302-0f05-4e85-b1aa-f8a3c5bb77ea@cloner.local",
+      "password_hash": "c419f635cf7714219aba3d2cc2475773:ea802580689da5a44623a19baee7fa41b6c58d1cdf54040a15da46b79b0f080c3213b27ec989a2ba004a32044e86c5c8446117de1c1bb736946ffb973f1bb7a2",
+      "full_name": "Prism 568",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T04:49:12.064Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T04:49:12.064Z"
+    },
+    {
+      "id": 33,
+      "email": "guest+9c021c36-2152-464b-8b97-c7c7beec76be@cloner.local",
+      "password_hash": "007c96fe4a5fac785a768020f5c436a0:873a0a11103c3e78ad6f52c068f0d50126d05e1db7abaf5cd1768b5734a92982f6f424d8cf0a4a52229142fe0f67985ee8d79ffd297a741d298081db0756ce3d",
+      "full_name": "Echo 198",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:03:33.666Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:03:33.666Z"
+    },
+    {
+      "id": 34,
+      "email": "guest+85e46172-60ed-4b8b-8a30-542e484c083e@cloner.local",
+      "password_hash": "80ba9699b5aa63406588a0647778c607:31b75570550d449779b6022414326ff7b9df9b08330d36e561b4fa97bc0691095d12d23fc582db3a3b6de04e2d705fb5538f0fb0a3bc86e97df7530e12a3163d",
+      "full_name": "Aura 816",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:04:10.101Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:04:10.101Z"
+    },
+    {
+      "id": 35,
+      "email": "guest+ea83e140-5750-4b33-b4b7-dc30170e25f9@cloner.local",
+      "password_hash": "0b07e6a4ee45007d3c62549bcac53142:14c9bb466104a5a9c2ea78aea62e25840d0743e2d356f7e9df6d273fc4389a24b8d904366f252af6829f5943492aa9e8317597361ab525cbdf489fea6417978f",
+      "full_name": "Nova 759",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:05:08.911Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:05:08.911Z"
+    },
+    {
+      "id": 36,
+      "email": "guest+test-facepp-env@cloner.local",
+      "password_hash": "d155399642067e90f0bdc145ea8051df:14165163d4979bc61f75999f15190b380291d483628aec2ce179d3a355c03bdcddc723ce1bd3ba1dd68437a49eec1af6733071098416e2e1d12904dcdda87df8",
+      "full_name": "Echo 722",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:07:49.768Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:07:49.768Z"
+    },
+    {
+      "id": 37,
+      "email": "guest+test-facepp-env2@cloner.local",
+      "password_hash": "327248525f33a0fb8b653415cd4c7f7e:a116329b2bb678f69f097a7e2daa08a4641df8d4761d5408125d70cea7a1b044abc312d18987cc13f40596901e78b25da2576c20711ab7a949d352e14cd4a13a",
+      "full_name": "Lumen 295",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:08:02.824Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:08:02.824Z"
+    },
+    {
+      "id": 38,
+      "email": "guest+test-facepp-env3@cloner.local",
+      "password_hash": "bc69f9692d13332425d852f9dfffac8e:2fea3c4cd2c7b7985eb873cdc4d1cc2d0ec1e65e732cc077414f49e51d3f15db4c45147ee107ac2f2f28d14f4c765ea7b882bf5e5a722445d72099445cdd2007",
+      "full_name": "Pulse 743",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:09:37.316Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:09:37.320Z"
+    },
+    {
+      "id": 39,
+      "email": "guest+test-facepp-env4@cloner.local",
+      "password_hash": "53e9a9ebbbb3a8dda65d9779688d5bc5:abde0f8f129a37ecaf14d895287f0e748f869c11cd1a4f39d90deee2d58453bdda37f56250ea35df7cd29b544dd5817570ddb042706f8e09483c278c541744e0",
+      "full_name": "Lumen 602",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:10:47.507Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:10:47.508Z"
+    },
+    {
+      "id": 40,
+      "email": "guest+7264a49e-c154-43c1-9962-843b085e94af@cloner.local",
+      "password_hash": "d09eba084ca66ba8e6949fce22ada844:1b218d79bde29d92ed8b630d8fbd6f190df60b0d8d4db735891218e36d4f36ef39231cbd79d22e1237f09d2ebb17677d28b2fcbbe77a0f403e9259849a346fdc",
+      "full_name": "Apex 615",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:12:25.946Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:12:25.946Z"
+    },
+    {
+      "id": 41,
+      "email": "guest+2dccfbaa-930f-430e-a300-75e380e8be0d@cloner.local",
+      "password_hash": "264af9b5e3910815173111c3dd240957:a24b592b213acc229b273be7b938d8cd55b57daeed9ce1c9746e89d3983e084f555b80e8046d85fbae700e927c2c0ec53300e969034b823efe1553752ba13e3a",
+      "full_name": "Echo 753",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:18:08.370Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:18:08.370Z"
+    },
+    {
+      "id": 42,
+      "email": "guest+b1ef2f72-ebf0-4412-9525-2ac66a59c19f@cloner.local",
+      "password_hash": "6c22bdc544ea4146b5d2e431b6e18274:e5175ca86e509074670181885c496a1ebde01ba1b17a98cc3b0eb52304fa9a86ed55e9cd1852b050aaa16476ae99978a1a27ce65b89314a484ba51d7fbac5c96",
+      "full_name": "Nova 531",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:18:38.268Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:18:38.268Z"
+    },
+    {
+      "id": 43,
+      "email": "guest+6b346151-4bc8-4620-8bb0-4a7f2b1bf6fe@cloner.local",
+      "password_hash": "cb54d226b7adc16302abdd7b36279c9b:bd56a7f02275293316cc85ba4c3c07d635656984afbf5d401a7927c9e685d60ce34a205b6ec497236860f1d3d7ee6cd9a5482597a0efe2d6013a7e936286d230",
+      "full_name": "Echo 975",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T05:18:58.080Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T05:18:58.080Z"
+    },
+    {
+      "id": 44,
+      "email": "guest+cd25b138-d0b2-4825-897c-594b7bbfe528@cloner.local",
+      "password_hash": "9f3dc79be230c9e673a63c3f63a779bc:04f566894251bf0f7559d3f83aa53ffdd11348c4b6e297b5e3af91e23b16cd40d9dcaec5d8a4d0ca5c9e1cf5a84af612eb3a3f222141ee6e588e839524cfd9af",
+      "full_name": "Prism 494",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T23:55:13.844Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T23:55:13.844Z"
+    },
+    {
+      "id": 45,
+      "email": "guest+4de60fe1-90f3-4bea-a13d-a8a82da826f7@cloner.local",
+      "password_hash": "f9f021a07445616f5b4700e692abd2dd:04d34e353cfe8c52d1f7c277197774709b68d4bcb9e97231ff36d6797c9d91866943773dcd79c9be01045bee67507111abe40f9e3c511ddc48238ebf8b554f40",
+      "full_name": "Vertex 488",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T23:56:06.914Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T23:56:06.914Z"
+    },
+    {
+      "id": 46,
+      "email": "guest+ba2e0cc5-a414-4aba-a783-dc3c4e73951c@cloner.local",
+      "password_hash": "4ad52204bf82941b4d848c1c88b6bb16:305bbeeb81d70f59f1917f23afbb4f1f96bae5ded67ac7f0cb2e0d8fdc36a262a53f20b9dafaf4bed5b35d3a566fa84e98e62806e8e6892d6bcb46784e760f88",
+      "full_name": "Vertex 438",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-16T23:58:12.724Z",
+      "email_verified": true,
+      "created_at": "2026-06-16T23:58:12.724Z"
+    },
+    {
+      "id": 47,
+      "email": "guest+7e9f7d42-66f9-45fd-b604-d3f1b7598935@cloner.local",
+      "password_hash": "5a7acb03b8570fe0b1494757f64f786e:991ccc550399076b188ee53b7a36e51e6a2ca37d147f340080ca74ae8e61ae1a9a3e37e1a8b4885328edc7f40058492f7757367be1708def58a6e2a16cd35d2b",
+      "full_name": "Apex 888",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:00:18.774Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:00:18.774Z"
+    },
+    {
+      "id": 48,
+      "email": "guest+0c060a86-612c-4c0c-a022-62ca80ffa7c0@cloner.local",
+      "password_hash": "bb9a843dfc4faf9461eb608bb1ef2752:cabb48edcea65469f2032985542fbe64c70dbed9a0d8ced0938ce65d722fc7c210ef7c5d8877f9074ce24cc476ab92a7897f37e92995fe096868c3d0836a775f",
+      "full_name": "Lumen 875",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:01:17.390Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:01:17.390Z"
+    },
+    {
+      "id": 49,
+      "email": "guest+0d9e5db0-168d-4402-9ead-fffc8394d52a@cloner.local",
+      "password_hash": "789f6797ddfa3563b1877853b2417028:7121dc44df6faacbbdccfc82e6cc67efc32da17a9badae7757fc6fa6d93f01ebbf86cb4bb3f873592c2f73db431eca0f158324acfbb9f80aadfe5a4c8e28b4ec",
+      "full_name": "Prism 763",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:27:12.369Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:27:12.369Z"
+    },
+    {
+      "id": 50,
+      "email": "guest+16e400b8-8a8d-4fe3-b118-1aeee100dcd8@cloner.local",
+      "password_hash": "7b7646d7fc49b44a94c240330b9e3c82:7924e91352e1508acd0465b8af11f266ca3c2a58ffc50ae7e25e9db774700147fa0c76408493031d43807b371757ec1d49bea6956ab1f33e362410187534335a",
+      "full_name": "Vertex 415",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:31:09.982Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:31:09.982Z"
+    },
+    {
+      "id": 51,
+      "email": "guest+d876ba1c-c204-4cce-9725-7a37cb8f5464@cloner.local",
+      "password_hash": "57c59880576f2bbb267e97a3fc98ad0a:96b27ec0f372b8fcbe6ca9f1a285c6a0b0f609481236fc8296fceb8a4b2f25bfe1bb1f73730283f4ebae43fc55cb59ed96c3f5c2e182724d22f6b8fade5e7b6d",
+      "full_name": "Pulse 178",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:31:29.789Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:31:29.789Z"
+    },
+    {
+      "id": 52,
+      "email": "guest+c3a51ab4-a422-46d2-8f94-69d40d4c0031@cloner.local",
+      "password_hash": "4135566cd61a545119c38ac7904176da:68a6f8f7c53eacc53a56932abe0cdab4319e1b6da7c8972581ac9bd0605c385fd7c2df439a512dcdaf766e150c20d97ff3a398927d39178bf5bcf08a97a0bd36",
+      "full_name": "Prism 433",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:32:54.301Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:32:54.301Z"
+    },
+    {
+      "id": 53,
+      "email": "guest+de7b92b0-f1a1-4fec-9233-4e9ce4dbbbb2@cloner.local",
+      "password_hash": "3733e570e77b7ef3339c92e1138e9fd5:23dc17f5df98b56e70ca82a9b6b1cc4d063c212417b3563abea567e0ff2b90fe0c9ec883ef51016dfdd7b90e6eb0145b23958139197600204618810d18fd732a",
+      "full_name": "Lumen 124",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:35:04.357Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:35:04.357Z"
+    },
+    {
+      "id": 54,
+      "email": "guest+28fac416-a06f-4008-b5ba-6b7fc5cb8600@cloner.local",
+      "password_hash": "e8797d5301c0918d1c24bf1f348c9b08:029ea612d2cfb4ada8ea23059b98353e79f73c2210a155d466bf3552273e9446aede260aae73ff95a98a8af815664eb9b29a2e8de84e22e201868d0b9c77dc2e",
+      "full_name": "Apex 211",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:38:36.162Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:38:36.162Z"
+    },
+    {
+      "id": 55,
+      "email": "guest+1efab64f-9fa1-41ed-b86f-beb034ad0d30@cloner.local",
+      "password_hash": "8ba0c57bfefd4286368c66d7beaff1d8:87c789b02b720e31bed6e83cfde86ce71d2e65b02ababf117a026a6109d1591cd0327a5de64ff61892c3e52e5ad17593ed664bd35e12452fe285b699eb731129",
+      "full_name": "Apex 841",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:38:39.200Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:38:39.200Z"
+    },
+    {
+      "id": 56,
+      "email": "guest+6e96fe35-5553-4179-b5db-d87be910575c@cloner.local",
+      "password_hash": "06ccf702175cbbcd3f9317aa025f8ff3:08fe33bccbb42b6a129af27be36bef481b75440fc003c0e4dddad46c6832836bb5730015d1a9d27f283ce4e7ac244243bb73d628fc002e045c61d7160eb12d7d",
+      "full_name": "Aura 504",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:38:48.762Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:38:48.762Z"
+    },
+    {
+      "id": 57,
+      "email": "guest+c5cb0448-a53d-40c4-9ec5-f5b74770ce9e@cloner.local",
+      "password_hash": "ffc28d2a6d95a85e65eee66b89433bb2:dc3bfd493f0b3b4d031f8a33676034d74d3a0b2a46afe7c0eb7581331f44fd34dcd295ec0362fe3e4fc28f94d42dd65d11407eca53c63a99b7ce2d4521265d40",
+      "full_name": "Apex 440",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:47:54.015Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:47:54.015Z"
+    },
+    {
+      "id": 58,
+      "email": "guest+93696cdc-7286-4c5c-af68-33de2a49d92c@cloner.local",
+      "password_hash": "13040233c3dadf9bf60b4f3d6d5be7e5:330d14d2219e491218b8fa64020457a9620c700231f80deb1b4a9a725820dd16852c631b2341ce01cc403c45ed0fb76ae37f2fb31f2bd7148a738eddc6a1f9a4",
+      "full_name": "Aura 944",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T00:48:00.323Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T00:48:00.323Z"
+    },
+    {
+      "id": 59,
+      "email": "guest+386a466c-7c00-43ac-81ce-15dd7e3a5175@cloner.local",
+      "password_hash": "fe4078e5a1cc0b94fcea1125ce179528:40548ca837dfe40989f46b9711e15917df6bcc27efea137aba7a88010d433873aa666ffef252cf4df7b34da7cbde44c9972c72cb4eb4acb40e1f2ad3ac78f18c",
+      "full_name": "Pulse 718",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:05:05.689Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:05:05.689Z"
+    },
+    {
+      "id": 60,
+      "email": "guest+8464a844-8f4c-4104-ae26-5ce627aac0f9@cloner.local",
+      "password_hash": "1bcd4a538585aa97947bb4c1293cef11:529594ddb7dea8303431a2a1d84b47a3819ab66edbdb15cd002107386885e35ebdf7dfc44bb28a950a58442f27aea497bb0fcb038f2d763ee09659078bed7fa4",
+      "full_name": "Apex 551",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:14:52.764Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:14:52.764Z"
+    },
+    {
+      "id": 61,
+      "email": "guest+4c39229a-d2cd-4e45-8ae8-df0f5b338171@cloner.local",
+      "password_hash": "5b542c6707bba50059c63cfad4af8c3b:cf56e2c17937ebd54c1f4fa9380597c0b3e41aeb3c52f9a303eb22f64302da26e53bed26aa9d5eed663db996be3fbf070accea04d10c815773d1ac63059d826c",
+      "full_name": "Echo 818",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:14:54.355Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:14:54.355Z"
+    },
+    {
+      "id": 62,
+      "email": "guest+6183b528-6cae-4a8c-b1ce-f006ffc6eba9@cloner.local",
+      "password_hash": "33dc0afc4c8d65c80b65964621412f8d:e5aeb636a0d962d3a866615ecf0382e77b60a2f8e25ee2f47e347bdc2511ec937d032230fdac99c610754ad89faf56820e55ba90557b8e8c4f7fddde04026392",
+      "full_name": "Prism 283",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:15:06.067Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:15:06.067Z"
+    },
+    {
+      "id": 63,
+      "email": "guest+c9175a1b-0613-4a5d-b478-b6973f350d82@cloner.local",
+      "password_hash": "c96fb9c0bf120c5e818ba8cc4d0d9c46:006cd2beca64a7cf19e452b0e561ff512705febb197fd18ff505c14b09487156f2a1c4b49745d0d340cfea5b26a90a3964b2dca7477e57750469e5241de5236a",
+      "full_name": "Vertex 454",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:19:21.822Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:19:21.822Z"
+    },
+    {
+      "id": 64,
+      "email": "guest+09b30d21-fc14-4e5c-8175-e1bfec5143ad@cloner.local",
+      "password_hash": "523c5c187ce544a33baff095a9acb838:9be3bd1f054d932ee68276ebb1c87511ad2b31b7662e37d5201c3413314324b2374cab8a75d695f402597a73d637d4924075957d1570a68277dd8711d2f0a7e2",
+      "full_name": "Aura 186",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:22:33.726Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:22:33.726Z"
+    },
+    {
+      "id": 65,
+      "email": "guest+c3ef2567-92c6-476b-9887-b0c773830551@cloner.local",
+      "password_hash": "e999a58f299e9e01b56ada63c504295d:8102c72480ffa625bef39df7e536f243bb41fd00a5bebdab90af252050e9a9b2d3b6833d2ad2772d52523d91d432ce63beb4c62c4f8aa853817d76847d11b01f",
+      "full_name": "Aura 282",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:36:22.344Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:36:22.344Z"
+    },
+    {
+      "id": 66,
+      "email": "guest+9facdb77-6603-48ec-9343-51b6eda8aaa3@cloner.local",
+      "password_hash": "5624bdbf1e2bcd08b0907488d249faa3:af85feca0cf3a2694bc5496eb5b23c5a768eb97b9e0334afb66cb5eb08223bd0e2d260f689cd07e03605a1970b1b372c05d2ae113bcc89603517b97c10144cc1",
+      "full_name": "Nova 946",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:36:39.833Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:36:39.833Z"
+    },
+    {
+      "id": 67,
+      "email": "video-test-1781661522914@cloner.test",
+      "password_hash": "3b5b1bfff9ff914491a94fb3493aab31:b6a696de5cc04b031789d784c59bc3486cdb173582b72919ebf3bba3a7b82d0fe36a7a34e5ce1f1a68573477ad37420b0822c1a6e42a1d4858158477cc981afd",
+      "full_name": "Video Test",
+      "phone": "+56 9 2222 3333",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:58:43.007Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:58:43.017Z"
+    },
+    {
+      "id": 68,
+      "email": "video-test-1781661573961@cloner.test",
+      "password_hash": "d96c738ef9dfdc33bec20cc69ac506b6:cfe079ff0fedc3f74b2416e4ea85b6e7f0ec28aa5a1753372f314fc95e1ca64c6c73c24c135bed18524ea2712d8ff969f58ce84b0fadc56634a964a4fe5ec458",
+      "full_name": "Video Test",
+      "phone": "+56 9 2222 3333",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:59:34.026Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:59:34.026Z"
+    },
+    {
+      "id": 69,
+      "email": "video-test-1781661592597@cloner.test",
+      "password_hash": "904d22c906472332be602f1a028a044b:ffea5f6cd7310e15977cad30359fe7e2f4a8733cb91d8babab5db8b4c16bac1aef493afb914019fd9b653b329d1bae6f8c6a319f3553bb45e522fb2cc4fceb6c",
+      "full_name": "Video Test",
+      "phone": "+56 9 2222 3333",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T01:59:52.665Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T01:59:52.665Z"
+    },
+    {
+      "id": 70,
+      "email": "guest+54bf4129-403f-4faa-8dec-66dd6371efe1@cloner.local",
+      "password_hash": "8f224d4ccc2398226ac536fe59c1eb40:3de9217f67e4b9793cd813f820627a100ee2d533e8b9001ff233a3d29b79dba61d2cf9b97281ac8fbfc56710a77edc6a1220b1acf6d0c6a55f0c2d24a1c3eb26",
+      "full_name": "Vertex 879",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:04:47.329Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:04:47.329Z"
+    },
+    {
+      "id": 71,
+      "email": "guest+7aa5317b-95b5-4194-a46e-f8d8e4fedbc4@cloner.local",
+      "password_hash": "7f063a60a61753efae2e026a81eb7143:f9344158d07ff453c5ff31454fc75d7bcc271a8996c7f195b8e26987c1cee2d6efe6e60444031e92ee9e60a935bc988aa3bc9cf9edf13b29ae6da416638ce3f9",
+      "full_name": "Apex 856",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:04:56.707Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:04:56.707Z"
+    },
+    {
+      "id": 72,
+      "email": "guest+fe778698-8b26-479e-9766-47678c15c3e5@cloner.local",
+      "password_hash": "1b12943d31da45e7779daa6d42f84f70:7ab0ba9619b3e2f5126c29008390685e58b57f9c33b69af825e18b30f93eb0bbc3a61a6926c04cc90d8c28098fe653657adabb351b0e034a70b5f63739cdf8d3",
+      "full_name": "Apex 755",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:05:21.417Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:05:21.417Z"
+    },
+    {
+      "id": 73,
+      "email": "guest+b4850f38-27bc-4188-96a9-df45e9069f2d@cloner.local",
+      "password_hash": "722251a334f1a764afc998bf92370719:aa3514bc1dd7d89143d29be6186b70237ada41ffbb9cfa6aa9c5c0d5c6a6f30886fb7f5a72d8f72d7d201eebaa6aeacc23e136b4c14ecd8c12d23d5cb7e98619",
+      "full_name": "Pulse 618",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:11:34.644Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:11:34.644Z"
+    },
+    {
+      "id": 74,
+      "email": "guest+3a9af2eb-5820-472d-9375-ba9d53c84691@cloner.local",
+      "password_hash": "cec74bd0783d7505135a2a431691fd54:a5b838553d5c226da03645cbd93edff7667041fe3064eec2fb466a73260e0cbe6f6fcc9b004e67fb0a04315b21dc31d993decb7075250262963a0248fb0d55a8",
+      "full_name": "Apex 847",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:20:38.891Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:20:38.891Z"
+    },
+    {
+      "id": 75,
+      "email": "guest+95113319-7754-4171-8105-1da2eaa19ec3@cloner.local",
+      "password_hash": "62f02eacb3b2dad2b0900762c225c080:048d4d97345d6d334f818856207081f450715a99c1d95c4032f343cfee81f210dc7a30b2c291e21d214840bb8f6f6cf929003f985d52ea08684fe4120cf9ae03",
+      "full_name": "Echo 264",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:20:56.423Z",
+      "email_verified": true,
+      "created_at": "2026-06-17T02:20:56.423Z"
+    },
+    {
+      "id": 76,
+      "email": "guest+d0c3b07a-cc58-4d80-9554-3243f72672fd@cloner.local",
+      "password_hash": "f0a3d995de51c0da83b17a6ff4ca3074:99080c52070229853878ff7864e85f56279a56cd35134688ca0ac3319ae186592efe4c4dd9427657defc8809f2189e3eca3aa67f803176ad4a8c5dc67209f631",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:46:37.716Z",
+      "email_verified": true,
+      "pending_clone_name": "Prism 664",
+      "created_at": "2026-06-17T02:46:37.717Z"
+    },
+    {
+      "id": 77,
+      "email": "guest+c11872e1-eb29-4111-8f0f-4a21a1841f94@cloner.local",
+      "password_hash": "b686f569ebf5e3ce9e6b07a1da6b57a5:7dca9db3d251aa3bcfb9990ba8b52a45481df89ba36b7868527470f30e2b7c2d6fc9462db6e22b57df83269096bbd992f6b4d0190e1d150d530b0f35dfec9566",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:51:26.273Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T02:51:26.273Z"
+    },
+    {
+      "id": 78,
+      "email": "guest+51768bca-25b7-44e9-aef8-fb7c207258ed@cloner.local",
+      "password_hash": "3f91475b06c15f9710a1809593784248:adebe8b39dfcde48d745c4694cf846a72c54f48fec7a7825196a82c6470b485a36971432793c0a6327e908920f534ecbd02471825a5c5d354bbb9aba696274b4",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:55:31.593Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T02:55:31.593Z"
+    },
+    {
+      "id": 79,
+      "email": "guest+edb1ab17-d0f7-48ca-a0e9-9d179c03d97e@cloner.local",
+      "password_hash": "e03e68f0ef48960b01be31c7514f2df2:9dca706d0194a0f69b6910ba491c1f0f23067eebecfa75fbd157d38c6b49eceda811be0e6e4f724402eea3d2f1009ca0b7cbbf5abd1c96c713cf9f0f07978f81",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T02:59:38.773Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T02:59:38.773Z"
+    },
+    {
+      "id": 80,
+      "email": "guest+8b469739-dbe6-432d-be57-60c954f88dec@cloner.local",
+      "password_hash": "8d9f5288288682caf2ff0f8f3600a38d:53b02e461b22cbb22726b8c1d10df9e3290ed28ce73fa6c132d991e7815558dd87b570cad5d2c26d4db0930f09921338e4d89f0a343dd754275fe34d706b06f7",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T03:02:13.315Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T03:02:13.315Z"
+    },
+    {
+      "id": 81,
+      "email": "guest+51f43590-f98c-439f-bbcd-9dee1875bdfa@cloner.local",
+      "password_hash": "a02110762ebd738cf3e6eb502fad223d:e5578673394629d051267a8a02a3b2a4bdf384d66f8827c404a94f8925d748ed6f5db0a86c7357d2b72b0b9fa7e2ae9563a61c199b022dc3ebb47b52e7993582",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T03:05:49.693Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T03:05:49.693Z"
+    },
+    {
+      "id": 82,
+      "email": "guest+7d1f81fc-7952-45b5-ae74-3449df9c1bba@cloner.local",
+      "password_hash": "84d00e76b35334161d4eafc930170ee3:b98b7ea609388a0c26cf610498292a4b2ff59f95c17eaad6a6e3257f6d73ad8c6298a6b3d9558d743beaf24bf2d2cdda4addf9f11889e538f42d056b8b657ff7",
+      "full_name": "Invitado",
+      "phone": "",
+      "country": "Chile",
+      "accept_terms_at": "2026-06-17T03:13:14.459Z",
+      "email_verified": true,
+      "pending_clone_name": null,
+      "created_at": "2026-06-17T03:13:14.459Z"
+    }
+  ],
+  "clones": [
+    {
+      "id": 1,
+      "created_at": "2026-06-03T16:28:53.195Z",
+      "user_id": 1,
+      "clone_name": "Test 001",
+      "account_id": "CLN-TEST",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[]",
+      "photo_path": null,
+      "activated_at": "2026-06-03T16:28:53.187Z"
+    },
+    {
+      "id": 2,
+      "created_at": "2026-06-03T16:29:53.683Z",
+      "user_id": 2,
+      "clone_name": "Echo 154",
+      "account_id": "CLN-788923",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "full",
+      "evaluation_json": "{\"tier\":\"full\",\"influence\":88,\"commercial\":86,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad alta en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete activo en formatos Reels y Stories.\"},{\"label\":\"Gesticulación\",\"message\":\"Integrada en contenido de formato corto y live.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-03T16:29:53.682Z"
+    },
+    {
+      "id": 4,
+      "created_at": "2026-06-10T01:37:49.551Z",
+      "user_id": 5,
+      "clone_name": "Nova 847",
+      "account_id": "CLN-877842",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":75,\"commercial\":73,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad media en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete en cola en formatos Reels y Stories.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T01:37:49.549Z"
+    },
+    {
+      "id": 5,
+      "created_at": "2026-06-10T01:37:57.020Z",
+      "user_id": 6,
+      "clone_name": "Test 001",
+      "account_id": "CLN-TEST",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T01:37:57.019Z"
+    },
+    {
+      "id": 6,
+      "created_at": "2026-06-10T02:01:41.879Z",
+      "user_id": 7,
+      "clone_name": "Pulse 410",
+      "account_id": "CLN-191776",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":81,\"commercial\":79,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad media en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete en cola en formatos Reels y Stories.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T02:01:41.878Z"
+    },
+    {
+      "id": 7,
+      "created_at": "2026-06-10T02:02:33.146Z",
+      "user_id": 8,
+      "clone_name": "Nova 831",
+      "account_id": "CLN-824514",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":78,\"commercial\":76,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad media en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete en cola en formatos Reels y Stories.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T02:02:33.146Z"
+    },
+    {
+      "id": 8,
+      "created_at": "2026-06-10T02:30:01.323Z",
+      "user_id": 10,
+      "clone_name": "Test 001",
+      "account_id": "CLN-TEST",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T02:30:01.322Z"
+    },
+    {
+      "id": 9,
+      "created_at": "2026-06-10T03:22:14.668Z",
+      "user_id": 11,
+      "clone_name": "Prism 819",
+      "account_id": "CLN-879518",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "full",
+      "evaluation_json": "{\"tier\":\"full\",\"influence\":92,\"commercial\":90,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad alta en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete activo en formatos Reels y Stories.\"},{\"label\":\"Gesticulación\",\"message\":\"Integrada en contenido de formato corto y live.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T03:22:14.666Z"
+    },
+    {
+      "id": 10,
+      "created_at": "2026-06-10T04:08:46.881Z",
+      "user_id": 9,
+      "clone_name": "Nova 640",
+      "account_id": "CLN-563051",
+      "niche": "Fitness",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":73,\"commercial\":76,\"viral\":\"Baja\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Fitness · compatibilidad media en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete en cola en formatos Reels y Stories.\"}]",
+      "photo_path": "/uploads/9/biometric.jpg",
+      "activated_at": "2026-06-10T04:08:46.864Z"
+    },
+    {
+      "id": 11,
+      "created_at": "2026-06-10T04:19:42.211Z",
+      "user_id": 12,
+      "clone_name": "Apex 483",
+      "account_id": "CLN-127558",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "full",
+      "evaluation_json": "{\"tier\":\"full\",\"influence\":90,\"commercial\":88,\"viral\":\"Alta\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Beauty · compatibilidad alta en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete activo en formatos Reels y Stories.\"},{\"label\":\"Gesticulación\",\"message\":\"Integrada en contenido de formato corto y live.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T04:19:42.208Z"
+    },
+    {
+      "id": 12,
+      "created_at": "2026-06-10T04:19:49.548Z",
+      "user_id": 13,
+      "clone_name": "Nova 390",
+      "account_id": "CLN-655087",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "full",
+      "evaluation_json": "{\"tier\":\"full\",\"influence\":91,\"commercial\":80,\"viral\":\"Media\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Indexada para composiciones de marca en campañas lifestyle.\"},{\"label\":\"Tono de voz\",\"message\":\"Pipeline Lifestyle · compatibilidad alta en narración corta.\"},{\"label\":\"Expresiones faciales\",\"message\":\"Paquete activo en formatos Reels y Stories.\"},{\"label\":\"Gesticulación\",\"message\":\"Integrada en contenido de formato corto y live.\"}]",
+      "photo_path": "/uploads/13/biometric.jpg",
+      "activated_at": "2026-06-10T04:19:49.544Z"
+    },
+    {
+      "id": 13,
+      "created_at": "2026-06-10T04:20:07.545Z",
+      "user_id": 14,
+      "clone_name": "Lumen 784",
+      "account_id": "CLN-618671",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":63,\"commercial\":52,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"compatibilidad\":43,\"nicho_asignado\":\"Lifestyle urbano\",\"proyeccion_mensual_clp\":137244,\"rasgos_detectados\":[\"Simetría facial 0.61 — desviación orbital leve\",\"Encuadre biométrico 0.72 — margen superior compensado\",\"Índice de claridad cutánea 0.54 — ruido de textura\",\"Densidad de landmarks 68/68 — malla estable\"],\"destino_red\":\"Val Nova · Clúster Tech narrativo\",\"source\":\"simulated\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/14/biometric.jpg",
+      "activated_at": "2026-06-10T04:20:07.544Z"
+    },
+    {
+      "id": 14,
+      "created_at": "2026-06-10T04:54:52.760Z",
+      "user_id": 16,
+      "clone_name": "Vertex 794",
+      "account_id": "CLN-705119",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":45,\"commercial\":35,\"viral\":\"Baja\"}",
+      "gemini_analysis_json": "{\"compatibilidad\":15,\"nicho_asignado\":\"Artesanía\",\"proyeccion_mensual_clp\":25927,\"rasgos_detectados\":[\"Simetría facial 0.61 — desviación orbital leve\",\"Vector de iluminación 0.48 — sombra lateral detectada\",\"Encuadre biométrico 0.72 — margen superior compensado\",\"Índice de claridad cutánea 0.54 — ruido de textura\"],\"destino_red\":\"Luna AI · Pool Lifestyle Tier-A\",\"source\":\"simulated\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/16/biometric.jpg",
+      "activated_at": "2026-06-10T04:54:52.759Z"
+    },
+    {
+      "id": 15,
+      "created_at": "2026-06-10T17:08:00.545Z",
+      "user_id": 17,
+      "clone_name": "Aura 654",
+      "account_id": "CLN-725736",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":46,\"commercial\":36,\"viral\":\"Baja\"}",
+      "gemini_analysis_json": "{\"compatibilidad\":16,\"nicho_asignado\":\"Comunidad local\",\"proyeccion_mensual_clp\":29902,\"rasgos_detectados\":[\"Simetría facial 0.61 — desviación orbital leve\",\"Índice de claridad cutánea 0.54 — ruido de textura\",\"Encuadre biométrico 0.72 — margen superior compensado\",\"Vector de iluminación 0.48 — sombra lateral detectada\"],\"destino_red\":\"Apex Form · Motor Fitness LATAM\",\"source\":\"simulated\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T17:08:00.544Z"
+    },
+    {
+      "id": 16,
+      "created_at": "2026-06-10T17:32:55.764Z",
+      "user_id": 18,
+      "clone_name": "Nova 284",
+      "account_id": "CLN-279141",
+      "niche": "Viajes",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":64,\"commercial\":57,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"compatibilidad\":42,\"nicho_asignado\":\"Viajes\",\"proyeccion_mensual_clp\":133268,\"rasgos_detectados\":[\"Índice de juventud aparente 0.44 — penalización algorítmica\",\"Encuadre biométrico 0.72 — margen superior compensado\",\"Ratio mandibular 0.66 — conforme a rango normativo\",\"Densidad de landmarks 68/68 — malla estable\"],\"destino_red\":\"Kai Digital · Host Gaming sintético\",\"source\":\"simulated\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Viajes.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T17:32:55.763Z"
+    },
+    {
+      "id": 17,
+      "created_at": "2026-06-10T17:45:40.614Z",
+      "user_id": 19,
+      "clone_name": "Vertex 615",
+      "account_id": "CLN-752025",
+      "niche": "Lifestyle",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":74,\"commercial\":67,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"compatibilidad\":59,\"nicho_asignado\":\"Lifestyle urbano\",\"proyeccion_mensual_clp\":200854,\"rasgos_detectados\":[\"Ratio mandibular 0.66 — conforme a rango normativo\",\"Coeficiente de expresividad 0.58 — rango medio-bajo\",\"Vector de iluminación 0.48 — sombra lateral detectada\",\"Índice de claridad cutánea 0.54 — ruido de textura\"],\"destino_red\":\"Skyline Atlas · Red Viajes premium\",\"source\":\"simulated\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": null,
+      "activated_at": "2026-06-10T17:45:40.613Z"
+    },
+    {
+      "id": 18,
+      "created_at": "2026-06-16T02:27:10.182Z",
+      "user_id": 24,
+      "clone_name": "Lumen 403",
+      "account_id": "CLN-573690",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":124000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Perfil Sintético Tier-A: Ciudadano Urbano\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/24/biometric.jpg",
+      "activated_at": "2026-06-16T02:27:10.180Z"
+    },
+    {
+      "id": 19,
+      "created_at": "2026-06-16T03:54:59.604Z",
+      "user_id": 30,
+      "clone_name": "Pulse 578",
+      "account_id": "CLN-579870",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Perfil Sintético Tier-A: Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/30/biometric.jpg",
+      "activated_at": "2026-06-16T03:54:59.603Z"
+    },
+    {
+      "id": 20,
+      "created_at": "2026-06-16T04:38:12.476Z",
+      "user_id": 31,
+      "clone_name": "Apex 130",
+      "account_id": "CLN-872738",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":123000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Perfil Sintético Tier-A: Ciudadano Urbano\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/31/biometric.jpg",
+      "activated_at": "2026-06-16T04:38:12.474Z"
+    },
+    {
+      "id": 21,
+      "created_at": "2026-06-16T05:16:46.479Z",
+      "user_id": 40,
+      "clone_name": "Apex 432",
+      "account_id": "CLN-443042",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Perfil Sintético Tier-A: Ciudadano Urbano\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/40/biometric.jpg",
+      "activated_at": "2026-06-16T05:16:46.477Z"
+    },
+    {
+      "id": 22,
+      "created_at": "2026-06-16T23:59:42.684Z",
+      "user_id": 46,
+      "clone_name": "Pulse 326",
+      "account_id": "CLN-803770",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Perfil Sintético 7\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/46/biometric.jpg",
+      "activated_at": "2026-06-16T23:59:42.681Z"
+    },
+    {
+      "id": 23,
+      "created_at": "2026-06-17T00:03:57.313Z",
+      "user_id": 48,
+      "clone_name": "Nova 350",
+      "account_id": "CLN-393806",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Gastronomía local\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Influencer Urbano Tier-A\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/48/biometric.jpg",
+      "activated_at": "2026-06-17T00:03:57.310Z"
+    },
+    {
+      "id": 24,
+      "created_at": "2026-06-17T00:34:09.740Z",
+      "user_id": 52,
+      "clone_name": "Vertex 820",
+      "account_id": "CLN-986836",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Tech & Productividad\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Tech & Productividad · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/52/biometric.jpg",
+      "activated_at": "2026-06-17T00:34:09.738Z",
+      "personality_json": "{\"warmth\":100,\"energy\":100,\"formality\":100}",
+      "preferences_json": "{\"autoPublish\":true,\"autoCollab\":true,\"revenueAlerts\":true}"
+    },
+    {
+      "id": 26,
+      "created_at": "2026-06-17T01:06:07.203Z",
+      "user_id": 59,
+      "clone_name": "Nova 381",
+      "account_id": "CLN-499905",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Storytelling emocional\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Storytelling emocional · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/59/biometric.jpg",
+      "activated_at": "2026-06-17T01:06:07.201Z"
+    },
+    {
+      "id": 27,
+      "created_at": "2026-06-17T01:16:17.055Z",
+      "user_id": 62,
+      "clone_name": "Lumen 196",
+      "account_id": "CLN-930049",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":67,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Misterio & suspense\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Misterio & suspense · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/62/biometric.jpg",
+      "activated_at": "2026-06-17T01:16:17.051Z"
+    },
+    {
+      "id": 28,
+      "created_at": "2026-06-17T01:21:01.751Z",
+      "user_id": 63,
+      "clone_name": "Prism 477",
+      "account_id": "CLN-250242",
+      "niche": "Fitness",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":67,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Lifestyle & Wellness\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Lifestyle & Wellness · Apex Form\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 1,
+      "voice_skipped": 0,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Fitness.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/63/biometric.jpg",
+      "activated_at": "2026-06-17T01:21:01.747Z"
+    },
+    {
+      "id": 29,
+      "created_at": "2026-06-17T01:22:57.558Z",
+      "user_id": 64,
+      "clone_name": "Prism 771",
+      "account_id": "CLN-703942",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Storytelling emocional\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Storytelling emocional · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/64/biometric.jpg",
+      "activated_at": "2026-06-17T01:22:57.555Z"
+    },
+    {
+      "id": 30,
+      "created_at": "2026-06-17T01:37:05.853Z",
+      "user_id": 66,
+      "clone_name": "Lumen 419",
+      "account_id": "CLN-821552",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Storytelling emocional\",\"proyeccion_mensual_clp\":124000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Storytelling emocional · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/66/biometric.jpg",
+      "activated_at": "2026-06-17T01:37:05.851Z"
+    },
+    {
+      "id": 31,
+      "created_at": "2026-06-17T01:58:43.057Z",
+      "user_id": 67,
+      "clone_name": "Apex 208",
+      "account_id": "CLN-505695",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":85,\"commercial\":75,\"viral\":\"Alta\"}",
+      "gemini_analysis_json": null,
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Beauty.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/67/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T01:58:43.055Z"
+    },
+    {
+      "id": 32,
+      "created_at": "2026-06-17T01:59:34.042Z",
+      "user_id": 68,
+      "clone_name": "Pulse 718",
+      "account_id": "CLN-378733",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":89,\"commercial\":79,\"viral\":\"Alta\"}",
+      "gemini_analysis_json": null,
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Beauty.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/68/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T01:59:34.041Z"
+    },
+    {
+      "id": 33,
+      "created_at": "2026-06-17T01:59:52.678Z",
+      "user_id": 69,
+      "clone_name": "Aura 934",
+      "account_id": "CLN-552667",
+      "niche": "Beauty",
+      "plan_id": "creator",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":77,\"commercial\":67,\"viral\":\"Alta\"}",
+      "gemini_analysis_json": null,
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Beauty.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/69/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T01:59:52.677Z"
+    },
+    {
+      "id": 34,
+      "created_at": "2026-06-17T02:06:41.784Z",
+      "user_id": 72,
+      "clone_name": "Apex 889",
+      "account_id": "CLN-396495",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Educación digital · Adulto digital · Presencia sobria · Autenticidad relatable\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Educación digital · Adulto digital · Presencia sobria · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/72/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T02:06:41.697Z"
+    },
+    {
+      "id": 35,
+      "created_at": "2026-06-17T02:23:25.622Z",
+      "user_id": 75,
+      "clone_name": "Prism 269",
+      "account_id": "CLN-160296",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Tech & Productividad · Millennial core · Presencia sobria · Autenticidad relatable\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Tech & Productividad · Millennial core · Presencia sobria · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/75/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T02:23:25.619Z"
+    },
+    {
+      "id": 36,
+      "created_at": "2026-06-17T02:53:54.516Z",
+      "user_id": 77,
+      "clone_name": "Lumen 315",
+      "account_id": "CLN-825692",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Comunidad de apoyo · Millennial core · Presencia sobria · Autenticidad relatable\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Comunidad de apoyo · Millennial core · Presencia sobria · Autenticidad relatable · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/77/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T02:53:54.509Z"
+    },
+    {
+      "id": 37,
+      "created_at": "2026-06-17T02:56:10.992Z",
+      "user_id": 78,
+      "clone_name": "Vertex 166",
+      "account_id": "CLN-431219",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Tech & Productividad · Adulto digital · Alto carisma · Autenticidad relatable\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Tech & Productividad · Adulto digital · Alto carisma · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/78/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T02:56:10.968Z"
+    },
+    {
+      "id": 38,
+      "created_at": "2026-06-17T03:00:10.784Z",
+      "user_id": 79,
+      "clone_name": "Nova 613",
+      "account_id": "CLN-501929",
+      "niche": "Lifestyle",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Comunidad de apoyo · Millennial core · Alto carisma · Autenticidad relatable\",\"proyeccion_mensual_clp\":84000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Comunidad de apoyo · Millennial core · Alto carisma · Autenticidad relatable · Luna AI\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Lifestyle.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/79/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T03:00:10.779Z"
+    },
+    {
+      "id": 39,
+      "created_at": "2026-06-17T03:02:54.022Z",
+      "user_id": 80,
+      "clone_name": "Echo 831",
+      "account_id": "CLN-177599",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Educación digital · Millennial core · Engagement natural · Autenticidad relatable\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Educación digital · Millennial core · Engagement natural · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/80/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T03:02:54.017Z"
+    },
+    {
+      "id": 40,
+      "created_at": "2026-06-17T03:07:44.986Z",
+      "user_id": 81,
+      "clone_name": "Lumen 930",
+      "account_id": "CLN-163598",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Educación digital · Millennial core · Presencia sobria · Autenticidad relatable\",\"proyeccion_mensual_clp\":120000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Educación digital · Millennial core · Presencia sobria · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/81/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T03:07:44.976Z"
+    },
+    {
+      "id": 41,
+      "created_at": "2026-06-17T03:13:46.393Z",
+      "user_id": 82,
+      "clone_name": "Pulse 493",
+      "account_id": "CLN-678956",
+      "niche": "Tecnología",
+      "plan_id": "free",
+      "evaluation_tier": "partial",
+      "evaluation_json": "{\"tier\":\"partial\",\"influence\":72,\"commercial\":61,\"viral\":\"Media\"}",
+      "gemini_analysis_json": "{\"nicho_asignado\":\"Educación digital · Adulto digital · Presencia sobria · Autenticidad relatable\",\"proyeccion_mensual_clp\":104000,\"alcance\":\"Alcance medio\",\"destino_red\":\"Educación digital · Adulto digital · Presencia sobria · Autenticidad relatable · Val Nova\"}",
+      "biometric_captured": 1,
+      "voice_recorded": 0,
+      "voice_skipped": 1,
+      "contract_accepted": 1,
+      "fragments_json": "[{\"label\":\"Sonrisa\",\"message\":\"Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.\"},{\"label\":\"Tono de voz\",\"message\":\"Voz natural que encaja con narraciones de Tecnología.\"},{\"label\":\"Expresiones\",\"message\":\"Ideal para reels, stories y contenido cercano.\"}]",
+      "photo_path": "/uploads/82/biometric.jpg",
+      "voice_path": null,
+      "activated_at": "2026-06-17T03:13:46.374Z"
+    }
+  ],
+  "metrics": [
+    {
+      "clone_id": 2,
+      "last_tick_at": "2026-06-03T16:29:53.736Z",
+      "followers": 1233,
+      "engagement": 3.1,
+      "revenue": 69963,
+      "posts": 2,
+      "lifetime_earnings": 69963
+    },
+    {
+      "clone_id": 4,
+      "last_tick_at": "2026-06-10T01:37:49.570Z",
+      "followers": 124,
+      "engagement": 1.2,
+      "revenue": 12274,
+      "posts": 0,
+      "lifetime_earnings": 12274
+    },
+    {
+      "clone_id": 6,
+      "last_tick_at": "2026-06-10T02:01:41.900Z",
+      "followers": 127,
+      "engagement": 1.2,
+      "revenue": 13545,
+      "posts": 1,
+      "lifetime_earnings": 13545
+    },
+    {
+      "clone_id": 7,
+      "last_tick_at": "2026-06-10T02:02:33.160Z",
+      "followers": 127,
+      "engagement": 1.2,
+      "revenue": 10244,
+      "posts": 0,
+      "lifetime_earnings": 10244
+    },
+    {
+      "clone_id": 1,
+      "last_tick_at": "2026-06-10T02:30:01.325Z",
+      "followers": 100,
+      "engagement": 2.5,
+      "revenue": 5000,
+      "posts": 1,
+      "lifetime_earnings": 5000
+    },
+    {
+      "clone_id": 9,
+      "last_tick_at": "2026-06-10T03:22:14.703Z",
+      "followers": 1226,
+      "engagement": 3.1,
+      "revenue": 70922,
+      "posts": 2,
+      "lifetime_earnings": 70922
+    },
+    {
+      "clone_id": 10,
+      "last_tick_at": "2026-06-10T04:25:27.599Z",
+      "followers": 367,
+      "engagement": 1.2,
+      "revenue": 193218,
+      "posts": 11,
+      "lifetime_earnings": 193218
+    },
+    {
+      "clone_id": 11,
+      "last_tick_at": "2026-06-10T04:19:42.233Z",
+      "followers": 1222,
+      "engagement": 3.1,
+      "revenue": 71192,
+      "posts": 2,
+      "lifetime_earnings": 71192
+    },
+    {
+      "clone_id": 12,
+      "last_tick_at": "2026-06-10T04:19:49.549Z",
+      "followers": 1200,
+      "engagement": 3.1,
+      "revenue": 42000,
+      "posts": 2,
+      "lifetime_earnings": 42000
+    },
+    {
+      "clone_id": 13,
+      "last_tick_at": "2026-06-10T04:20:07.546Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 10980,
+      "posts": 0,
+      "lifetime_earnings": 10980
+    },
+    {
+      "clone_id": 14,
+      "last_tick_at": "2026-06-10T04:54:52.762Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 2074,
+      "posts": 0,
+      "lifetime_earnings": 2074
+    },
+    {
+      "clone_id": 15,
+      "last_tick_at": "2026-06-10T17:31:24.599Z",
+      "followers": 28,
+      "engagement": 0.3,
+      "revenue": 72907,
+      "posts": 22,
+      "lifetime_earnings": 72907
+    },
+    {
+      "clone_id": 16,
+      "last_tick_at": "2026-06-10T17:32:55.808Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 10984,
+      "posts": 0,
+      "lifetime_earnings": 10984
+    },
+    {
+      "clone_id": 17,
+      "last_tick_at": "2026-06-10T17:45:40.654Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 16312,
+      "posts": 0,
+      "lifetime_earnings": 16312
+    },
+    {
+      "clone_id": 18,
+      "last_tick_at": "2026-06-16T02:36:51.304Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 19794,
+      "posts": 1,
+      "lifetime_earnings": 19794
+    },
+    {
+      "clone_id": 19,
+      "last_tick_at": "2026-06-16T03:59:37.607Z",
+      "followers": 6,
+      "engagement": 0.3,
+      "revenue": 19495,
+      "posts": 3,
+      "lifetime_earnings": 19495
+    },
+    {
+      "clone_id": 20,
+      "last_tick_at": "2026-06-16T04:48:47.240Z",
+      "followers": 3,
+      "engagement": 0.3,
+      "revenue": 22492,
+      "posts": 7,
+      "lifetime_earnings": 22492
+    },
+    {
+      "clone_id": 21,
+      "last_tick_at": "2026-06-16T05:17:31.049Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 9808,
+      "posts": 0,
+      "lifetime_earnings": 9808
+    },
+    {
+      "clone_id": 22,
+      "last_tick_at": "2026-06-17T00:00:17.877Z",
+      "followers": 1,
+      "engagement": 0.3,
+      "revenue": 11024,
+      "posts": 0,
+      "lifetime_earnings": 11024
+    },
+    {
+      "clone_id": 23,
+      "last_tick_at": "2026-06-17T00:05:52.319Z",
+      "followers": 1,
+      "engagement": 0.3,
+      "revenue": 15360,
+      "posts": 4,
+      "lifetime_earnings": 15360
+    },
+    {
+      "clone_id": 24,
+      "last_tick_at": "2026-06-17T00:35:02.632Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 11788,
+      "posts": 1,
+      "lifetime_earnings": 11788
+    },
+    {
+      "clone_id": 26,
+      "last_tick_at": "2026-06-17T01:14:49.928Z",
+      "followers": 4,
+      "engagement": 0.3,
+      "revenue": 16928,
+      "posts": 4,
+      "lifetime_earnings": 16928
+    },
+    {
+      "clone_id": 27,
+      "last_tick_at": "2026-06-17T01:17:47.941Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 13573,
+      "posts": 2,
+      "lifetime_earnings": 13573
+    },
+    {
+      "clone_id": 28,
+      "last_tick_at": "2026-06-17T01:22:25.524Z",
+      "followers": 1,
+      "engagement": 0.3,
+      "revenue": 11732,
+      "posts": 1,
+      "lifetime_earnings": 11732
+    },
+    {
+      "clone_id": 29,
+      "last_tick_at": "2026-06-17T01:30:04.670Z",
+      "followers": 5,
+      "engagement": 0.3,
+      "revenue": 26646,
+      "posts": 5,
+      "lifetime_earnings": 26646
+    },
+    {
+      "clone_id": 30,
+      "last_tick_at": "2026-06-17T01:49:57.733Z",
+      "followers": 12,
+      "engagement": 0.3,
+      "revenue": 46185,
+      "posts": 11,
+      "lifetime_earnings": 46185
+    },
+    {
+      "clone_id": 31,
+      "last_tick_at": "2026-06-17T01:58:43.060Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 0,
+      "posts": 0,
+      "lifetime_earnings": 0
+    },
+    {
+      "clone_id": 32,
+      "last_tick_at": "2026-06-17T01:59:34.045Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 0,
+      "posts": 0,
+      "lifetime_earnings": 0
+    },
+    {
+      "clone_id": 33,
+      "last_tick_at": "2026-06-17T01:59:52.681Z",
+      "followers": 0,
+      "engagement": 0.3,
+      "revenue": 0,
+      "posts": 0,
+      "lifetime_earnings": 0
+    },
+    {
+      "clone_id": 34,
+      "last_tick_at": "2026-06-17T02:44:59.075Z",
+      "followers": 18,
+      "engagement": 0.3,
+      "revenue": 63620,
+      "posts": 10,
+      "lifetime_earnings": 63620
+    },
+    {
+      "clone_id": 35,
+      "last_tick_at": "2026-06-17T02:26:06.478Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 17251,
+      "posts": 1,
+      "lifetime_earnings": 17251
+    },
+    {
+      "clone_id": 36,
+      "last_tick_at": "2026-06-17T02:55:16.187Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 13634,
+      "posts": 2,
+      "lifetime_earnings": 13634
+    },
+    {
+      "clone_id": 37,
+      "last_tick_at": "2026-06-17T02:59:24.790Z",
+      "followers": 3,
+      "engagement": 0.3,
+      "revenue": 17777,
+      "posts": 4,
+      "lifetime_earnings": 17777
+    },
+    {
+      "clone_id": 38,
+      "last_tick_at": "2026-06-17T03:01:58.768Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 12109,
+      "posts": 3,
+      "lifetime_earnings": 12109
+    },
+    {
+      "clone_id": 39,
+      "last_tick_at": "2026-06-17T03:05:38.423Z",
+      "followers": 1,
+      "engagement": 0.3,
+      "revenue": 14383,
+      "posts": 3,
+      "lifetime_earnings": 14383
+    },
+    {
+      "clone_id": 40,
+      "last_tick_at": "2026-06-17T03:13:06.558Z",
+      "followers": 2,
+      "engagement": 0.3,
+      "revenue": 17600,
+      "posts": 3,
+      "lifetime_earnings": 17600
+    },
+    {
+      "clone_id": 41,
+      "last_tick_at": "2026-06-17T03:17:58.756Z",
+      "followers": 6,
+      "engagement": 0.3,
+      "revenue": 19099,
+      "posts": 4,
+      "lifetime_earnings": 19099
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "clone_id": 2,
+      "created_at": "2026-06-03T16:29:53.699Z",
+      "title": "Rutina matutina patrocinada",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "☀️"
+    },
+    {
+      "id": 2,
+      "clone_id": 2,
+      "created_at": "2026-06-03T16:29:53.707Z",
+      "title": "Review producto skincare",
+      "platform": "TikTok",
+      "status": "published",
+      "emoji": "✨"
+    },
+    {
+      "id": 3,
+      "clone_id": 9,
+      "created_at": "2026-06-10T03:22:14.678Z",
+      "title": "Rutina matutina patrocinada",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "☀️"
+    },
+    {
+      "id": 4,
+      "clone_id": 9,
+      "created_at": "2026-06-10T03:22:14.679Z",
+      "title": "Review producto skincare",
+      "platform": "TikTok",
+      "status": "published",
+      "emoji": "✨"
+    },
+    {
+      "id": 5,
+      "clone_id": 11,
+      "created_at": "2026-06-10T04:19:42.217Z",
+      "title": "Rutina matutina patrocinada",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "☀️"
+    },
+    {
+      "id": 6,
+      "clone_id": 11,
+      "created_at": "2026-06-10T04:19:42.218Z",
+      "title": "Review producto skincare",
+      "platform": "TikTok",
+      "status": "published",
+      "emoji": "✨"
+    },
+    {
+      "id": 7,
+      "clone_id": 12,
+      "created_at": "2026-06-10T04:19:49.550Z",
+      "title": "Rutina matutina patrocinada",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "☀️"
+    },
+    {
+      "id": 8,
+      "clone_id": 12,
+      "created_at": "2026-06-10T04:19:49.553Z",
+      "title": "Review producto skincare",
+      "platform": "TikTok",
+      "status": "published",
+      "emoji": "✨"
+    },
+    {
+      "id": 9,
+      "clone_id": 37,
+      "created_at": "2026-06-17T02:59:06.690Z",
+      "title": "Reel patrocinado · Tecnología",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "🎬",
+      "video_url": "/uploads/78/campaign-video.mp4"
+    },
+    {
+      "id": 10,
+      "clone_id": 38,
+      "created_at": "2026-06-17T03:00:19.925Z",
+      "title": "Reel patrocinado · Lifestyle",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "🎬",
+      "video_url": "/uploads/79/campaign-video.mp4"
+    },
+    {
+      "id": 11,
+      "clone_id": 39,
+      "created_at": "2026-06-17T03:03:14.143Z",
+      "title": "Reel patrocinado · Tecnología",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "🎬",
+      "video_url": "/uploads/80/campaign-video.mp4"
+    },
+    {
+      "id": 12,
+      "clone_id": 40,
+      "created_at": "2026-06-17T03:08:02.509Z",
+      "title": "Reel patrocinado · Tecnología",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "🎬",
+      "video_url": "/uploads/81/campaign-video.mp4"
+    },
+    {
+      "id": 13,
+      "clone_id": 41,
+      "created_at": "2026-06-17T03:13:53.059Z",
+      "title": "Reel patrocinado · Tecnología",
+      "platform": "Instagram Reels",
+      "status": "published",
+      "emoji": "🎬",
+      "video_url": "/uploads/82/campaign-video.mp4"
+    }
+  ],
+  "payouts": [
+    {
+      "id": 1,
+      "clone_id": 2,
+      "amount": 42000,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-03T16:29:53.723Z"
+    },
+    {
+      "id": 2,
+      "clone_id": 4,
+      "amount": 8500,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T01:37:49.556Z"
+    },
+    {
+      "id": 3,
+      "clone_id": 6,
+      "amount": 8500,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T02:01:41.883Z"
+    },
+    {
+      "id": 4,
+      "clone_id": 7,
+      "amount": 8500,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T02:02:33.150Z"
+    },
+    {
+      "id": 5,
+      "clone_id": 9,
+      "amount": 42000,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T03:22:14.684Z"
+    },
+    {
+      "id": 6,
+      "clone_id": 10,
+      "amount": 8500,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T04:08:46.895Z"
+    },
+    {
+      "id": 7,
+      "clone_id": 11,
+      "amount": 42000,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T04:19:42.222Z"
+    },
+    {
+      "id": 8,
+      "clone_id": 12,
+      "amount": 42000,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T04:19:49.555Z"
+    },
+    {
+      "id": 9,
+      "clone_id": 13,
+      "amount": 10980,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T04:20:07.549Z"
+    },
+    {
+      "id": 10,
+      "clone_id": 14,
+      "amount": 2074,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T04:54:52.772Z"
+    },
+    {
+      "id": 11,
+      "clone_id": 15,
+      "amount": 2392,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T17:08:00.572Z"
+    },
+    {
+      "id": 12,
+      "clone_id": 16,
+      "amount": 10661,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T17:32:55.792Z"
+    },
+    {
+      "id": 13,
+      "clone_id": 17,
+      "amount": 16068,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-10T17:45:40.640Z"
+    },
+    {
+      "id": 14,
+      "clone_id": 18,
+      "amount": 9920,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-16T02:27:10.227Z"
+    },
+    {
+      "id": 15,
+      "clone_id": 19,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-16T03:54:59.641Z"
+    },
+    {
+      "id": 16,
+      "clone_id": 20,
+      "amount": 9840,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-16T04:38:12.518Z"
+    },
+    {
+      "id": 17,
+      "clone_id": 21,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-16T05:16:46.519Z"
+    },
+    {
+      "id": 18,
+      "clone_id": 22,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-16T23:59:42.741Z"
+    },
+    {
+      "id": 19,
+      "clone_id": 23,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T00:03:57.369Z"
+    },
+    {
+      "id": 20,
+      "clone_id": 24,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T00:34:09.796Z"
+    },
+    {
+      "id": 22,
+      "clone_id": 26,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:06:07.257Z"
+    },
+    {
+      "id": 23,
+      "clone_id": 27,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:16:17.118Z"
+    },
+    {
+      "id": 24,
+      "clone_id": 28,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:21:01.807Z"
+    },
+    {
+      "id": 25,
+      "clone_id": 29,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:22:57.615Z"
+    },
+    {
+      "id": 26,
+      "clone_id": 30,
+      "amount": 9920,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:37:05.920Z"
+    },
+    {
+      "id": 27,
+      "clone_id": 31,
+      "amount": 0,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:58:43.067Z"
+    },
+    {
+      "id": 28,
+      "clone_id": 32,
+      "amount": 0,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:59:34.051Z"
+    },
+    {
+      "id": 29,
+      "clone_id": 33,
+      "amount": 0,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T01:59:52.687Z"
+    },
+    {
+      "id": 30,
+      "clone_id": 34,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T02:06:41.860Z"
+    },
+    {
+      "id": 31,
+      "clone_id": 35,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T02:23:25.649Z"
+    },
+    {
+      "id": 32,
+      "clone_id": 36,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T02:53:54.540Z"
+    },
+    {
+      "id": 33,
+      "clone_id": 37,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T02:56:11.017Z"
+    },
+    {
+      "id": 34,
+      "clone_id": 38,
+      "amount": 6720,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T03:00:10.818Z"
+    },
+    {
+      "id": 35,
+      "clone_id": 39,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T03:02:54.057Z"
+    },
+    {
+      "id": 36,
+      "clone_id": 40,
+      "amount": 9600,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T03:07:45.033Z"
+    },
+    {
+      "id": 37,
+      "clone_id": 41,
+      "amount": 8320,
+      "period_label": "Activación",
+      "status": "completed",
+      "created_at": "2026-06-17T03:13:46.585Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 1,
+      "clone_id": 2,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-03T16:29:53.715Z"
+    },
+    {
+      "id": 2,
+      "clone_id": 4,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T01:37:49.555Z"
+    },
+    {
+      "id": 3,
+      "clone_id": 4,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T01:37:49.571Z"
+    },
+    {
+      "id": 4,
+      "clone_id": 6,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T02:01:41.882Z"
+    },
+    {
+      "id": 5,
+      "clone_id": 7,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T02:02:33.149Z"
+    },
+    {
+      "id": 6,
+      "clone_id": 7,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T02:02:33.162Z"
+    },
+    {
+      "id": 7,
+      "clone_id": 9,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T03:22:14.681Z"
+    },
+    {
+      "id": 8,
+      "clone_id": 9,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T03:22:14.706Z"
+    },
+    {
+      "id": 9,
+      "clone_id": 10,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T04:08:46.892Z"
+    },
+    {
+      "id": 10,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:09:27.595Z"
+    },
+    {
+      "id": 11,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:09:59.600Z"
+    },
+    {
+      "id": 12,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:10:07.597Z"
+    },
+    {
+      "id": 13,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:11:44.593Z"
+    },
+    {
+      "id": 14,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:11:58.992Z"
+    },
+    {
+      "id": 15,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:12:55.618Z"
+    },
+    {
+      "id": 16,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:15:43.605Z"
+    },
+    {
+      "id": 17,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:15:51.601Z"
+    },
+    {
+      "id": 18,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:16:31.596Z"
+    },
+    {
+      "id": 19,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:17:11.590Z"
+    },
+    {
+      "id": 20,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:17:35.589Z"
+    },
+    {
+      "id": 21,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:17:51.604Z"
+    },
+    {
+      "id": 22,
+      "clone_id": 11,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T04:19:42.221Z"
+    },
+    {
+      "id": 23,
+      "clone_id": 12,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T04:19:49.554Z"
+    },
+    {
+      "id": 24,
+      "clone_id": 13,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T04:20:07.547Z"
+    },
+    {
+      "id": 25,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:21:00.604Z"
+    },
+    {
+      "id": 26,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:24:00.613Z"
+    },
+    {
+      "id": 27,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:24:47.584Z"
+    },
+    {
+      "id": 28,
+      "clone_id": 10,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T04:25:19.598Z"
+    },
+    {
+      "id": 29,
+      "clone_id": 14,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T04:54:52.767Z"
+    },
+    {
+      "id": 30,
+      "clone_id": 15,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T17:08:00.564Z"
+    },
+    {
+      "id": 31,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:08:47.070Z"
+    },
+    {
+      "id": 32,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:09:19.160Z"
+    },
+    {
+      "id": 33,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:09:27.159Z"
+    },
+    {
+      "id": 34,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:10:15.163Z"
+    },
+    {
+      "id": 35,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:10:23.163Z"
+    },
+    {
+      "id": 36,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:10:47.161Z"
+    },
+    {
+      "id": 37,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:11:03.666Z"
+    },
+    {
+      "id": 38,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:11:11.675Z"
+    },
+    {
+      "id": 39,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:11:43.668Z"
+    },
+    {
+      "id": 40,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:13:27.165Z"
+    },
+    {
+      "id": 41,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:13:59.162Z"
+    },
+    {
+      "id": 42,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:14:31.669Z"
+    },
+    {
+      "id": 43,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:15:03.164Z"
+    },
+    {
+      "id": 44,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:15:11.164Z"
+    },
+    {
+      "id": 45,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:15:51.165Z"
+    },
+    {
+      "id": 46,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:16:15.164Z"
+    },
+    {
+      "id": 47,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:17:27.675Z"
+    },
+    {
+      "id": 48,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:18:44.861Z"
+    },
+    {
+      "id": 49,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:18:47.160Z"
+    },
+    {
+      "id": 50,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:19:27.163Z"
+    },
+    {
+      "id": 51,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:20:03.673Z"
+    },
+    {
+      "id": 52,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:20:59.656Z"
+    },
+    {
+      "id": 53,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:21:39.657Z"
+    },
+    {
+      "id": 54,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:21:47.090Z"
+    },
+    {
+      "id": 55,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:22:51.086Z"
+    },
+    {
+      "id": 56,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:23:07.090Z"
+    },
+    {
+      "id": 57,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:23:39.094Z"
+    },
+    {
+      "id": 58,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:24:11.908Z"
+    },
+    {
+      "id": 59,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:24:19.909Z"
+    },
+    {
+      "id": 60,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:24:27.905Z"
+    },
+    {
+      "id": 61,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:25:08.660Z"
+    },
+    {
+      "id": 62,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:25:24.658Z"
+    },
+    {
+      "id": 63,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:25:40.341Z"
+    },
+    {
+      "id": 64,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:25:47.908Z"
+    },
+    {
+      "id": 65,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:26:03.916Z"
+    },
+    {
+      "id": 66,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:26:43.911Z"
+    },
+    {
+      "id": 67,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:27:08.660Z"
+    },
+    {
+      "id": 68,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:27:23.910Z"
+    },
+    {
+      "id": 69,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:27:39.898Z"
+    },
+    {
+      "id": 70,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:27:55.910Z"
+    },
+    {
+      "id": 71,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:28:11.897Z"
+    },
+    {
+      "id": 72,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:28:44.670Z"
+    },
+    {
+      "id": 73,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:29:08.662Z"
+    },
+    {
+      "id": 74,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:29:39.895Z"
+    },
+    {
+      "id": 75,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:30:04.656Z"
+    },
+    {
+      "id": 76,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:30:20.660Z"
+    },
+    {
+      "id": 77,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:31:14.823Z"
+    },
+    {
+      "id": 78,
+      "clone_id": 15,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-10T17:31:24.610Z"
+    },
+    {
+      "id": 79,
+      "clone_id": 16,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T17:32:55.783Z"
+    },
+    {
+      "id": 80,
+      "clone_id": 17,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-10T17:45:40.631Z"
+    },
+    {
+      "id": 81,
+      "clone_id": 18,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-16T02:27:10.214Z"
+    },
+    {
+      "id": 82,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:03.034Z"
+    },
+    {
+      "id": 83,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:11.071Z"
+    },
+    {
+      "id": 84,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:19.045Z"
+    },
+    {
+      "id": 85,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:27.039Z"
+    },
+    {
+      "id": 86,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:35.079Z"
+    },
+    {
+      "id": 87,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:28:59.100Z"
+    },
+    {
+      "id": 88,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:29:23.091Z"
+    },
+    {
+      "id": 89,
+      "clone_id": 18,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T02:33:19.091Z"
+    },
+    {
+      "id": 90,
+      "clone_id": 19,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-16T03:54:59.631Z"
+    },
+    {
+      "id": 91,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:55:19.409Z"
+    },
+    {
+      "id": 92,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:55:59.395Z"
+    },
+    {
+      "id": 93,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:56:24.128Z"
+    },
+    {
+      "id": 94,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:56:48.091Z"
+    },
+    {
+      "id": 95,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:58:47.394Z"
+    },
+    {
+      "id": 96,
+      "clone_id": 19,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T03:59:11.393Z"
+    },
+    {
+      "id": 97,
+      "clone_id": 20,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-16T04:38:12.506Z"
+    },
+    {
+      "id": 98,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:38:24.080Z"
+    },
+    {
+      "id": 99,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:38:56.077Z"
+    },
+    {
+      "id": 100,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:39:47.020Z"
+    },
+    {
+      "id": 101,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:40:07.254Z"
+    },
+    {
+      "id": 102,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:40:16.082Z"
+    },
+    {
+      "id": 103,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:40:24.082Z"
+    },
+    {
+      "id": 104,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:40:32.079Z"
+    },
+    {
+      "id": 105,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:40:48.081Z"
+    },
+    {
+      "id": 106,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:44:19.082Z"
+    },
+    {
+      "id": 107,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:47:19.081Z"
+    },
+    {
+      "id": 108,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:48:38.915Z"
+    },
+    {
+      "id": 109,
+      "clone_id": 20,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-16T04:48:47.257Z"
+    },
+    {
+      "id": 110,
+      "clone_id": 21,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-16T05:16:46.507Z"
+    },
+    {
+      "id": 111,
+      "clone_id": 22,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-16T23:59:42.724Z"
+    },
+    {
+      "id": 112,
+      "clone_id": 22,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:00:01.899Z"
+    },
+    {
+      "id": 113,
+      "clone_id": 22,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:00:09.900Z"
+    },
+    {
+      "id": 114,
+      "clone_id": 23,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T00:03:57.350Z"
+    },
+    {
+      "id": 115,
+      "clone_id": 23,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:04:32.338Z"
+    },
+    {
+      "id": 116,
+      "clone_id": 23,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:05:20.344Z"
+    },
+    {
+      "id": 117,
+      "clone_id": 23,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:05:28.341Z"
+    },
+    {
+      "id": 118,
+      "clone_id": 24,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T00:34:09.779Z"
+    },
+    {
+      "id": 119,
+      "clone_id": 24,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T00:34:46.353Z"
+    },
+    {
+      "id": 121,
+      "clone_id": 26,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:06:07.240Z"
+    },
+    {
+      "id": 122,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:06:29.118Z"
+    },
+    {
+      "id": 123,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:06:37.114Z"
+    },
+    {
+      "id": 124,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:06:45.114Z"
+    },
+    {
+      "id": 125,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:06:53.654Z"
+    },
+    {
+      "id": 126,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:07:01.659Z"
+    },
+    {
+      "id": 127,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:07:17.652Z"
+    },
+    {
+      "id": 128,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:08:57.674Z"
+    },
+    {
+      "id": 129,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:09:57.676Z"
+    },
+    {
+      "id": 130,
+      "clone_id": 26,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:13:57.659Z"
+    },
+    {
+      "id": 131,
+      "clone_id": 27,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:16:17.098Z"
+    },
+    {
+      "id": 132,
+      "clone_id": 27,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:16:51.966Z"
+    },
+    {
+      "id": 133,
+      "clone_id": 27,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:17:47.966Z"
+    },
+    {
+      "id": 134,
+      "clone_id": 28,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:21:01.787Z"
+    },
+    {
+      "id": 135,
+      "clone_id": 28,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:21:37.537Z"
+    },
+    {
+      "id": 136,
+      "clone_id": 28,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:22:17.544Z"
+    },
+    {
+      "id": 137,
+      "clone_id": 29,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:22:57.596Z"
+    },
+    {
+      "id": 138,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:23:32.691Z"
+    },
+    {
+      "id": 139,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:23:48.684Z"
+    },
+    {
+      "id": 140,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:24:12.680Z"
+    },
+    {
+      "id": 141,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:24:44.685Z"
+    },
+    {
+      "id": 142,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:25:08.685Z"
+    },
+    {
+      "id": 143,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:25:57.668Z"
+    },
+    {
+      "id": 144,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:26:05.657Z"
+    },
+    {
+      "id": 145,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:26:13.137Z"
+    },
+    {
+      "id": 146,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:26:36.693Z"
+    },
+    {
+      "id": 147,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:26:44.693Z"
+    },
+    {
+      "id": 148,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:27:17.650Z"
+    },
+    {
+      "id": 149,
+      "clone_id": 29,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:27:33.659Z"
+    },
+    {
+      "id": 150,
+      "clone_id": 30,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:37:05.902Z"
+    },
+    {
+      "id": 151,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:37:22.698Z"
+    },
+    {
+      "id": 152,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:38:18.700Z"
+    },
+    {
+      "id": 153,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:38:34.703Z"
+    },
+    {
+      "id": 154,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:38:42.719Z"
+    },
+    {
+      "id": 155,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:38:50.706Z"
+    },
+    {
+      "id": 156,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:39:38.711Z"
+    },
+    {
+      "id": 157,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:40:18.714Z"
+    },
+    {
+      "id": 158,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:40:50.719Z"
+    },
+    {
+      "id": 159,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:41:06.720Z"
+    },
+    {
+      "id": 160,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:41:38.734Z"
+    },
+    {
+      "id": 161,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:42:10.741Z"
+    },
+    {
+      "id": 162,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:42:26.751Z"
+    },
+    {
+      "id": 163,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:42:50.737Z"
+    },
+    {
+      "id": 164,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:43:30.748Z"
+    },
+    {
+      "id": 165,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:43:46.749Z"
+    },
+    {
+      "id": 166,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:44:02.753Z"
+    },
+    {
+      "id": 167,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:44:50.745Z"
+    },
+    {
+      "id": 168,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:45:14.744Z"
+    },
+    {
+      "id": 169,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:45:22.746Z"
+    },
+    {
+      "id": 170,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:45:46.744Z"
+    },
+    {
+      "id": 171,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:46:43.713Z"
+    },
+    {
+      "id": 172,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:47:07.714Z"
+    },
+    {
+      "id": 173,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:47:15.715Z"
+    },
+    {
+      "id": 174,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:47:23.738Z"
+    },
+    {
+      "id": 175,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:47:39.718Z"
+    },
+    {
+      "id": 176,
+      "clone_id": 30,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T01:48:57.746Z"
+    },
+    {
+      "id": 177,
+      "clone_id": 31,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:58:43.064Z"
+    },
+    {
+      "id": 178,
+      "clone_id": 32,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:59:34.048Z"
+    },
+    {
+      "id": 179,
+      "clone_id": 33,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T01:59:52.684Z"
+    },
+    {
+      "id": 180,
+      "clone_id": 34,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T02:06:41.840Z"
+    },
+    {
+      "id": 181,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:06:58.876Z"
+    },
+    {
+      "id": 182,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:07:30.864Z"
+    },
+    {
+      "id": 183,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:07:38.883Z"
+    },
+    {
+      "id": 184,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:08:35.754Z"
+    },
+    {
+      "id": 185,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:08:43.748Z"
+    },
+    {
+      "id": 186,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:09:46.863Z"
+    },
+    {
+      "id": 187,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:10:34.884Z"
+    },
+    {
+      "id": 188,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:10:42.898Z"
+    },
+    {
+      "id": 189,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:10:59.751Z"
+    },
+    {
+      "id": 190,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:11:22.876Z"
+    },
+    {
+      "id": 191,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:11:39.748Z"
+    },
+    {
+      "id": 192,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:12:03.749Z"
+    },
+    {
+      "id": 193,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:13:58.794Z"
+    },
+    {
+      "id": 194,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:20:58.766Z"
+    },
+    {
+      "id": 195,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:21:58.766Z"
+    },
+    {
+      "id": 196,
+      "clone_id": 35,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T02:23:25.638Z"
+    },
+    {
+      "id": 197,
+      "clone_id": 35,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:24:30.481Z"
+    },
+    {
+      "id": 198,
+      "clone_id": 35,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:24:38.480Z"
+    },
+    {
+      "id": 199,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:24:43.748Z"
+    },
+    {
+      "id": 200,
+      "clone_id": 35,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:24:46.479Z"
+    },
+    {
+      "id": 201,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:24:51.745Z"
+    },
+    {
+      "id": 202,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:25:07.758Z"
+    },
+    {
+      "id": 203,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:26:18.888Z"
+    },
+    {
+      "id": 204,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:26:26.863Z"
+    },
+    {
+      "id": 205,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:26:34.976Z"
+    },
+    {
+      "id": 206,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:26:43.065Z"
+    },
+    {
+      "id": 207,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:27:23.757Z"
+    },
+    {
+      "id": 208,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:27:47.756Z"
+    },
+    {
+      "id": 209,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:28:11.749Z"
+    },
+    {
+      "id": 210,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:29:58.768Z"
+    },
+    {
+      "id": 211,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:31:13.826Z"
+    },
+    {
+      "id": 212,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:31:14.875Z"
+    },
+    {
+      "id": 213,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:31:38.871Z"
+    },
+    {
+      "id": 214,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:33:38.869Z"
+    },
+    {
+      "id": 215,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:34:03.755Z"
+    },
+    {
+      "id": 216,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:34:19.750Z"
+    },
+    {
+      "id": 217,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:34:35.750Z"
+    },
+    {
+      "id": 218,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:34:51.746Z"
+    },
+    {
+      "id": 219,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:35:11.893Z"
+    },
+    {
+      "id": 220,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:35:15.748Z"
+    },
+    {
+      "id": 221,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:35:31.759Z"
+    },
+    {
+      "id": 222,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:39:58.785Z"
+    },
+    {
+      "id": 223,
+      "clone_id": 34,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:40:58.823Z"
+    },
+    {
+      "id": 224,
+      "clone_id": 36,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T02:53:54.534Z"
+    },
+    {
+      "id": 225,
+      "clone_id": 36,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:55:00.160Z"
+    },
+    {
+      "id": 226,
+      "clone_id": 36,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:55:16.224Z"
+    },
+    {
+      "id": 227,
+      "clone_id": 37,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T02:56:11.008Z"
+    },
+    {
+      "id": 228,
+      "clone_id": 37,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:56:36.796Z"
+    },
+    {
+      "id": 229,
+      "clone_id": 37,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:57:00.824Z"
+    },
+    {
+      "id": 230,
+      "clone_id": 37,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T02:57:48.757Z"
+    },
+    {
+      "id": 231,
+      "clone_id": 37,
+      "message": "Video de campaña generado con tu clon",
+      "kind": "success",
+      "created_at": "2026-06-17T02:59:06.700Z"
+    },
+    {
+      "id": 232,
+      "clone_id": 38,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T03:00:10.808Z"
+    },
+    {
+      "id": 233,
+      "clone_id": 38,
+      "message": "Video de campaña generado con tu clon",
+      "kind": "success",
+      "created_at": "2026-06-17T03:00:19.936Z"
+    },
+    {
+      "id": 234,
+      "clone_id": 38,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:00:20.720Z"
+    },
+    {
+      "id": 235,
+      "clone_id": 38,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:01:08.767Z"
+    },
+    {
+      "id": 236,
+      "clone_id": 39,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T03:02:54.044Z"
+    },
+    {
+      "id": 237,
+      "clone_id": 39,
+      "message": "Video de campaña generado con tu clon",
+      "kind": "success",
+      "created_at": "2026-06-17T03:03:14.160Z"
+    },
+    {
+      "id": 238,
+      "clone_id": 39,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:04:10.759Z"
+    },
+    {
+      "id": 239,
+      "clone_id": 39,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:04:26.755Z"
+    },
+    {
+      "id": 240,
+      "clone_id": 39,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:05:36.871Z"
+    },
+    {
+      "id": 241,
+      "clone_id": 40,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T03:07:45.021Z"
+    },
+    {
+      "id": 242,
+      "clone_id": 40,
+      "message": "Video de campaña generado con tu clon",
+      "kind": "success",
+      "created_at": "2026-06-17T03:08:02.569Z"
+    },
+    {
+      "id": 243,
+      "clone_id": 40,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:08:10.527Z"
+    },
+    {
+      "id": 244,
+      "clone_id": 40,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:09:22.762Z"
+    },
+    {
+      "id": 245,
+      "clone_id": 41,
+      "message": "Cuenta activada · Clon en cola de publicación",
+      "kind": "success",
+      "created_at": "2026-06-17T03:13:46.524Z"
+    },
+    {
+      "id": 246,
+      "clone_id": 41,
+      "message": "Video de campaña generado con tu clon",
+      "kind": "success",
+      "created_at": "2026-06-17T03:13:53.110Z"
+    },
+    {
+      "id": 247,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:13:56.180Z"
+    },
+    {
+      "id": 248,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:14:36.155Z"
+    },
+    {
+      "id": 249,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:15:24.761Z"
+    },
+    {
+      "id": 250,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:16:24.546Z"
+    },
+    {
+      "id": 251,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:16:52.750Z"
+    },
+    {
+      "id": 252,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:17:00.763Z"
+    },
+    {
+      "id": 253,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:17:16.750Z"
+    },
+    {
+      "id": 254,
+      "clone_id": 41,
+      "message": "Actividad de red registrada",
+      "kind": "info",
+      "created_at": "2026-06-17T03:17:32.759Z"
+    }
+  ],
+  "pricing_plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "price_label": "$0",
+      "period_label": "",
+      "featured": 0,
+      "features_json": "[\"Escaneo facial y de voz\",\"Análisis de potencial comercial\",\"Programa de contribución biométrica\",\"Dashboard básico\"]",
+      "yield_label": "0,5% – 2%",
+      "sort_order": 0
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "price_label": "$12.990",
+      "period_label": "/ mes",
+      "featured": 1,
+      "features_json": "[\"Prioridad en matching de campañas\",\"Métricas avanzadas y exportación\",\"Liquidaciones quincenales\",\"Soporte por chat\"]",
+      "yield_label": "2% – 5%",
+      "sort_order": 1
+    },
+    {
+      "id": "pro",
+      "name": "Pro Influencer",
+      "price_label": "$49.990",
+      "period_label": "/ mes",
+      "featured": 0,
+      "features_json": "[\"Clon con publicación autónoma\",\"Colaboraciones automáticas\",\"Generación premium de contenido\",\"API de métricas\"]",
+      "yield_label": "5% – 10%",
+      "sort_order": 2
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price_label": "A medida",
+      "period_label": "",
+      "featured": 0,
+      "features_json": "[\"Licencia white-label\",\"SLA dedicado\",\"Integración SSO y API\",\"Gestor de cuenta\"]",
+      "yield_label": "Negociable",
+      "sort_order": 3
+    }
+  ],
+  "marketplace_items": [
+    {
+      "slug": "sonrisa",
+      "name": "Sonrisa auténtica",
+      "value_label": "$18.000 – $42.000",
+      "demand_label": "Alta · beauty & lifestyle",
+      "compat_label": "91% match IA",
+      "image_url": "assets/marketplace/sonrisa.svg",
+      "sort_order": 0
+    },
+    {
+      "slug": "voz",
+      "name": "Tono de voz",
+      "value_label": "$22.000 – $55.000",
+      "demand_label": "Muy alta · podcasts & ads",
+      "compat_label": "88% match IA",
+      "image_url": "assets/marketplace/voz.svg",
+      "sort_order": 1
+    },
+    {
+      "slug": "gestos",
+      "name": "Gesticulación",
+      "value_label": "$9.000 – $24.000",
+      "demand_label": "Media · formato corto",
+      "compat_label": "85% match IA",
+      "image_url": "assets/marketplace/gestos.svg",
+      "sort_order": 2
+    },
+    {
+      "slug": "mirada",
+      "name": "Patrón de mirada",
+      "value_label": "$14.000 – $31.000",
+      "demand_label": "Alta · thumbnails",
+      "compat_label": "90% match IA",
+      "image_url": "assets/marketplace/mirada.svg",
+      "sort_order": 3
+    }
+  ],
+  "success_cases": [
+    {
+      "name": "Camila R.",
+      "niche": "Beauty",
+      "earnings_label": "$1,2M CLP / mes",
+      "quote": "Mi clon cerró tres campañas sin que yo grabara un reel.",
+      "avatar_gradient": "linear-gradient(135deg, #8A6CFF, #4D7CFE)",
+      "sort_order": 0
+    },
+    {
+      "name": "Diego M.",
+      "niche": "Gaming",
+      "earnings_label": "$890K CLP / mes",
+      "quote": "Contribución de voz en streams patrocinados 24/7.",
+      "avatar_gradient": "linear-gradient(135deg, #18E0D3, #4D7CFE)",
+      "sort_order": 1
+    },
+    {
+      "name": "Valentina S.",
+      "niche": "Lifestyle",
+      "earnings_label": "$2,1M CLP / mes",
+      "quote": "De evaluación gratuita a top 5% de la red en 4 meses.",
+      "avatar_gradient": "linear-gradient(135deg, #4D7CFE, #18E0D3)",
+      "sort_order": 2
+    }
+  ],
+  "seq": {
+    "users": 83,
+    "clones": 42,
+    "posts": 14,
+    "payouts": 38,
+    "activity": 255,
+    "marketplace": 1,
+    "cases": 1
+  }
+}
