@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: cloner
+    runtime: node
+    rootDir: cloner_ia
+    buildCommand: npm ci && npm run build
+    startCommand: node server/production.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: USE_HF_VIDEO
+        value: "false"
+      - key: USE_REPLICATE_VIDEO
+        value: "false"
