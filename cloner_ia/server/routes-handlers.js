@@ -167,20 +167,9 @@ export const routes = [
     })));
   }},
 
-  { method: 'GET', pattern: /^\/api\/marketplace$/, handler: ({ res }) => {
-    json(res, 200, repo.getMarketplace().map((r) => ({
-      slug: r.slug || '',
-      name: r.name,
-      value: r.value_label,
-      demand: r.demand_label,
-      compat: r.compat_label,
-      imageUrl: r.image_url || (r.slug ? `/assets/marketplace/${r.slug}.svg` : ''),
-    })));
-  }},
-
   { method: 'GET', pattern: /^\/api\/success-cases$/, handler: ({ res }) => {
     json(res, 200, repo.getSuccessCases().map((r) => ({
-      name: r.name, niche: r.niche, earnings: r.earnings_label, quote: r.quote, avatarGradient: r.avatar_gradient,
+      name: r.name, niche: r.niche, earnings: r.earnings_label, quote: r.quote, avatarGradient: r.avatar_gradient, avatarUrl: r.avatar_url,
     })));
   }},
 

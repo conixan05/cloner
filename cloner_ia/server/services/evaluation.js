@@ -102,12 +102,11 @@ export function generateAccountId() {
 
 export function buildFragments(niche, tier) {
   const pool = [
-    { label: 'Sonrisa', message: 'Las marcas de lifestyle buscan perfiles con tu tipo de sonrisa.' },
-    { label: 'Tono de voz', message: `Voz natural que encaja con narraciones de ${niche}.` },
-    { label: 'Expresiones', message: 'Ideal para reels, stories y contenido cercano.' },
-    { label: 'Gesticulación', message: 'Gestos dinámicos que enganchan en video.' },
-    { label: 'Mirada', message: 'Perfecta para portadas y piezas donde la conexión visual importa.' },
-    { label: 'Energía en cámara', message: 'Transmites confianza — las marcas lo valoran.' },
+    { label: 'Esa luz en cámara', message: 'Tu energía encaja con reels y stories de ' + niche + ' — tal cual eres.' },
+    { label: 'Tu voz tiene gancho', message: `Perfecta para spots y narraciones en ${niche}.` },
+    { label: 'Expresividad natural', message: 'Tu cara cuenta historias — eso es lo que buscan las marcas.' },
+    { label: 'Presencia en video', message: 'Te mueves con naturalidad — las marcas de ' + niche + ' lo valoran.' },
+    { label: 'Carisma en cámara', message: 'Transmites confianza. Eso es lo que te hace brillar.' },
   ];
   const count = tier === 'full' ? 4 : 3;
   return pool.slice(0, count).map((f) => ({ ...f }));

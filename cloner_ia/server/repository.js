@@ -6,11 +6,6 @@ export function getPlans() {
   return [...data.pricing_plans].sort((a, b) => a.sort_order - b.sort_order);
 }
 
-export function getMarketplace() {
-  const data = loadDb();
-  return [...data.marketplace_items].sort((a, b) => a.sort_order - b.sort_order);
-}
-
 export function getSuccessCases() {
   const data = loadDb();
   return [...data.success_cases].sort((a, b) => a.sort_order - b.sort_order);
@@ -220,10 +215,9 @@ export function getPayouts(cloneId, limit = 8) {
     .slice(0, limit);
 }
 
-export function seedCatalog({ plans, marketplace, cases }) {
+export function seedCatalog({ plans, cases }) {
   const data = loadDb();
   if (plans?.length) data.pricing_plans = plans;
-  if (marketplace?.length) data.marketplace_items = marketplace;
   if (cases?.length) data.success_cases = cases;
   saveDb(data);
 }

@@ -185,8 +185,8 @@
     e?.stopPropagation?.();
 
     if (!window.isSecureContext) {
-      showFeedback('Abre http://localhost:5173/app (no abras archivos del disco).', 'error');
-      window.showToast?.('Usa http://localhost:5173/app');
+      showFeedback('Abre la app con https (no abras archivos del disco).', 'error');
+      window.showToast?.('Usa la URL publicada de tu app, ej. /app');
       return;
     }
 

@@ -26,7 +26,7 @@ body {
   padding-top: max(8px, var(--safe-top));
 }
 
-/* En móvil el header completo se oculta vía styles.css; en tablet+ se ven los neo */
+/* En móvil el header usa drawer; en tablet+ se ven nav y botones */
 @media (min-width: 769px) {
   .site-landing .header__actions .btn--neo {
     display: inline-flex;
@@ -546,6 +546,13 @@ video,
   z-index: calc(var(--z-chrome, 9000) - 50);
 }
 
+.nav-drawer {
+  padding-top: max(16px, var(--safe-top));
+  padding-bottom: max(16px, var(--safe-bottom));
+  padding-left: max(16px, var(--safe-left));
+  padding-right: max(16px, var(--safe-right));
+}
+
 /* User menu no se sale de pantalla */
 @media (max-width: 480px) {
   .user-menu {
@@ -701,6 +708,20 @@ body:has(.api-offline-banner:not([hidden])) .site-app .view.view--active {
   }
 }
 
+@media (min-width: 769px) {
+  .site-landing .nav {
+    display: flex !important;
+  }
+
+  .site-landing .header .header__actions {
+    display: flex !important;
+  }
+
+  .site-landing .menu-toggle {
+    display: none !important;
+  }
+}
+
 @media (max-width: 768px) {
   .site-landing .nav {
     display: none;
@@ -721,7 +742,9 @@ body:has(.api-offline-banner:not([hidden])) .site-app .view.view--active {
   }
 
   .site-landing .hero__subtitle {
-    max-width: 36ch;
+    max-width: min(100%, 42ch);
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .site-landing .hero-metrics {
@@ -980,10 +1003,12 @@ body:has(.api-offline-banner:not([hidden])) .site-app .view.view--active {
   }
 }
 
-/* Escritorio / tablet: cámara a la izquierda, controles a la derecha */
+/* Escritorio ancho: cámara a la izquierda, controles a la derecha */
 @media (min-width: 769px) {
   .site-app .onboarding {
     max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .site-app .biometric-layout {
@@ -1040,5 +1065,64 @@ body:has(.api-offline-banner:not([hidden])) .site-app .view.view--active {
 
   .site-app .onboarding {
     padding-bottom: calc(2rem + var(--safe-bottom));
+  }
+}
+
+/* —— Correcciones responsive transversales —— */
+
+/* iOS/Android: fondo fijo provoca saltos y overflow horizontal */
+@media (max-width: 1024px) {
+  html:has(body.site-landing),
+  body.site-landing,
+  body.site-app {
+    background-attachment: scroll;
+  }
+}
+
+/* Toast por encima de la barra inferior del dashboard */
+@media (max-width: 1024px) {
+  .site-app:has(#view-dashboard.view--active) .toast {
+    bottom: calc(16px + var(--dash-mobile-nav-h) + var(--safe-bottom));
+    max-width: min(560px, calc(100vw - 2 * max(16px, var(--safe-left)) - 2 * max(16px, var(--safe-right))));
+  }
+}
+
+/* Footer: enlaces en varias líneas en pantallas estrechas */
+@media (max-width: 640px) {
+  .footer {
+    align-items: flex-start;
+  }
+
+  .footer__links {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    width: 100%;
+  }
+}
+
+/* Diálogo Alara: apilar foto y texto en móvil */
+@media (max-width: 480px) {
+  .alara-profile__hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .alara-profile__meta dd {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+/* Onboarding: paneles con texto largo sin desbordar */
+@media (max-width: 768px) {
+  .facepp-spec__list strong,
+  .facepp-attrs__item strong,
+  .campaign-route__niche,
+  .campaign-route__ref,
+  .eval-result-list__item strong,
+  .dash-destino__compare-value {
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 }

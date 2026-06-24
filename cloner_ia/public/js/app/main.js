@@ -69,11 +69,6 @@ const state = {
   matchedCampaignHost: null,
   voiceAudioUrl: null,
   voiceBlob: null,
-  campaignVideoUrl: null,
-  campaignVideoGenerating: false,
-  campaignVideoJobId: null,
-  campaignVideoProgress: 0,
-  campaignVideoPhase: '',
   serverPosts: null,
   cloneName: '',
   contributionMode: false,
@@ -133,70 +128,53 @@ let PRICING_PLANS = [
   },
 ];
 
-let MARKETPLACE_ITEMS = [
-  { name: 'Smile Package', value: '$12.400', demand: 'Alta', compat: '94%' },
-  { name: 'Voice Package', value: '$18.200', demand: 'Muy alta', compat: '91%' },
-  { name: 'Expression Package', value: '$9.800', demand: 'Media', compat: '88%' },
-  { name: 'Lifestyle Behavior Dataset', value: '$22.100', demand: 'Alta', compat: '86%' },
-  { name: 'Casual Speech Pattern', value: '$15.600', demand: 'Alta', compat: '92%' },
-  { name: 'Visual Presence Package', value: '$28.400', demand: 'Muy alta', compat: '89%' },
-];
-
 const FRAGMENT_POOL = [
   {
-    id: 'smile',
-    label: 'Sonrisa',
+    id: 'camera',
+    label: 'Esa luz tuya en cámara',
     messages: [
-      'Marcas de {niche} buscan perfiles con tu tipo de sonrisa.',
-      'Una de las cualidades más pedidas en campañas de {niche}.',
-    ],
-  },
-  {
-    id: 'eyes',
-    label: 'Mirada',
-    messages: [
-      'Tu mirada encaja con el estilo que piden las marcas de {niche}.',
-      'Ideal para portadas y piezas donde la conexión visual importa.',
+      'Las marcas de {niche} quieren esa energía que transmites — tal cual eres.',
+      'Perfecto para reels y stories donde brillas sin esfuerzo.',
     ],
   },
   {
     id: 'voice',
-    label: 'Tono de voz',
+    label: 'Tu voz tiene gancho',
     messages: [
-      'Timbre natural que funciona muy bien en narraciones de {niche}.',
-      'Las marcas valoran voces auténticas como la tuya.',
+      'Tu timbre encaja con spots y narraciones de {niche}.',
+      'Las marcas buscan voces reales como la tuya, no locutores de radio.',
     ],
   },
   {
     id: 'speech',
-    label: 'Forma de hablar',
+    label: 'Hablas y enganchas',
     messages: [
-      'Tu cadencia encaja con reels, stories y formatos cortos.',
-      'Perfecto para contenido cercano en {niche}.',
+      'Tu forma de hablar funciona en contenido corto de {niche}.',
+      'Ideal para piezas donde la gente siente que le hablas directo.',
     ],
   },
   {
     id: 'expressions',
-    label: 'Expresiones',
+    label: 'Expresividad natural',
     messages: [
-      'Expresividad natural — justo lo que buscan en {niche}.',
-      'Versátil para campañas emocionales y tutoriales.',
+      'Tu cara cuenta historias — eso es oro en campañas de {niche}.',
+      'Versátil para tutoriales, reels y momentos emotivos.',
     ],
   },
   {
     id: 'gestures',
-    label: 'Gesticulación',
+    label: 'Presencia en video',
     messages: [
-      'Gestos dinámicos que enganchan en video.',
-      'Muy valorado en contenido de {niche}.',
+      'Te mueves con naturalidad frente a cámara — las marcas lo notan.',
+      'Muy valorado en contenido dinámico de {niche}.',
     ],
   },
   {
     id: 'emotion',
-    label: 'Energía en cámara',
+    label: 'Carisma en cámara',
     messages: [
-      'Transmites confianza — las marcas lo notan.',
-      'Encaje alto con el tono de las campañas en {niche}.',
+      'Transmites confianza — el tipo de energía que buscan en {niche}.',
+      'Eso es lo que separa a quien brilla de quien pasa desapercibido.',
     ],
   },
 ];
@@ -240,7 +218,6 @@ function init() {
   window.__clonerInited = true;
   if (document.getElementById('cases-grid')) renderSuccessCases();
   if (document.getElementById('pricing-grid')) renderPricing();
-  if (document.getElementById('marketplace-grid')) renderMarketplace();
   initParticles();
   initScrollAnimations();
   initMaterialRipples();
@@ -380,11 +357,6 @@ async function enterPlatformDashboard() {
       try {
         const synced = await window.CLONER_DASHBOARD?.refreshDashboardFromAPI?.();
         if (synced) populateDashboard(resolveNiche(), plan);
-        if (!resolveCampaignVideoUrl()) {
-          ensureCampaignCloneVideo();
-        } else {
-          renderActiveCampaignVideo();
-        }
       } catch (err) {
         console.warn('Panel sync:', err);
       }
@@ -431,10 +403,9 @@ async function bootstrapCatalogFromAPI() {
   if (!api) return;
   try {
     const timeout = (ms) => new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms));
-    const [plans, market, cases, stats] = await Promise.race([
+    const [plans, cases, stats] = await Promise.race([
       Promise.all([
         api.getPlans(),
-        api.getMarketplace(),
         api.getSuccessCases(),
         api.getPlatformStats(),
       ]),
@@ -444,10 +415,6 @@ async function bootstrapCatalogFromAPI() {
       PRICING_PLANS = plans;
       renderPricing();
       renderOnboardingPlans();
-    }
-    if (market?.length) {
-      MARKETPLACE_ITEMS = market;
-      renderMarketplace();
     }
     if (cases?.length) {
       SUCCESS_CASES = cases.map((c) => ({
@@ -586,9 +553,6 @@ function applyOverviewToState(data) {
     lifetimeEarnings: metrics.lifetimeEarnings ?? 0,
   };
   state.lifetimeEarnings = metrics.lifetimeEarnings ?? 0;
-  if (data.campaignVideoUrl) {
-    state.campaignVideoUrl = data.campaignVideoUrl;
-  }
   if (data.settings) {
     window.CLONER_DASHBOARD?.applySettingsToUI?.(data.settings);
   }
@@ -844,17 +808,6 @@ function closeAuthDialog() {
   window.closeAuthDialog?.();
 }
 
-function openMarketplaceDetail(index) {
-  const item = MARKETPLACE_ITEMS[index];
-  if (!item) return;
-  openInfoDialog(item.name, `
-    <p><strong>Lo que pagan las marcas:</strong> ${item.value}</p>
-    <p><strong>Demanda ahora:</strong> ${item.demand}</p>
-    <p><strong>Encaje con tu perfil:</strong> ${item.compat}</p>
-    <p>Completa tu evaluación gratuita y descubre si calificas para este tipo de campañas.</p>
-  `);
-}
-
 function viewAllPosts() {
   const posts = state.serverPosts || [];
   if (!posts.length) {
@@ -878,7 +831,7 @@ function exportReport() {
 }
 
 function newCampaign() {
-  ensureCampaignCloneVideo({ force: true });
+  showToast('Las campañas se asignan automáticamente según tu perfil.');
 }
 
 function blobToDataUrl(blob) {
@@ -888,205 +841,6 @@ function blobToDataUrl(blob) {
     reader.onerror = reject;
     reader.readAsDataURL(blob);
   });
-}
-
-function resolveCampaignVideoUrl() {
-  if (state.campaignVideoUrl) return state.campaignVideoUrl;
-  const post = (state.serverPosts || []).find((p) => p.videoUrl);
-  return post?.videoUrl || null;
-}
-
-function updateCampaignVideoProgress(phase, progress) {
-  const pct = Math.min(100, Math.max(0, Number(progress) || 0));
-  state.campaignVideoProgress = pct;
-  state.campaignVideoPhase = phase || state.campaignVideoPhase;
-
-  const phaseEl = document.getElementById('dash-campaign-video-phase');
-  const fillEl = document.getElementById('dash-campaign-video-progress');
-  const labelEl = document.getElementById('dash-campaign-video-progress-label');
-  const barEl = document.getElementById('dash-campaign-video-progressbar');
-
-  if (phaseEl) phaseEl.textContent = state.campaignVideoPhase || 'Generando video…';
-  if (fillEl) fillEl.style.width = `${pct}%`;
-  if (labelEl) labelEl.textContent = `${pct}% · suele tardar ~1 min`;
-  if (barEl) barEl.setAttribute('aria-valuenow', String(pct));
-}
-
-function setCampaignVideoPanels({ loading = false, empty = false, video = false, live = false } = {}) {
-  const loadingEl = document.getElementById('dash-campaign-video-loading');
-  const emptyEl = document.getElementById('dash-campaign-video-empty');
-  const videoEl = document.getElementById('dash-clone-video');
-  const statusEl = document.getElementById('dash-campaign-video-status');
-  if (loadingEl) loadingEl.hidden = !loading;
-  if (emptyEl) emptyEl.hidden = !empty;
-  if (videoEl) videoEl.hidden = !video;
-  if (statusEl) statusEl.hidden = !live;
-}
-
-function renderActiveCampaignVideo(videoUrl) {
-  const card = document.getElementById('dash-clone-video-card');
-  const section = document.getElementById('dash-active-campaign');
-  const video = document.getElementById('dash-clone-video');
-  if (!section || !card) return;
-
-  const hasClone = state.userHasClone && state.accountMode !== 'pending_onboarding';
-  if (!hasClone) {
-    card.hidden = true;
-    return;
-  }
-
-  card.hidden = false;
-  section.hidden = false;
-  const url = videoUrl || resolveCampaignVideoUrl();
-  const awaitingUrl = state.campaignVideoProgress >= 100
-    || state.campaignVideoPhase === '¡Listo!'
-    || Boolean(state.campaignVideoJobId);
-  const showLoading = state.campaignVideoGenerating || (awaitingUrl && !url);
-
-  if (showLoading) {
-    setCampaignVideoPanels({ loading: true, empty: false, video: false, live: false });
-    updateCampaignVideoProgress(
-      state.campaignVideoPhase || 'Preparando tu clon…',
-      state.campaignVideoProgress || 5,
-    );
-    return;
-  }
-
-  if (!url) {
-    setCampaignVideoPanels({ loading: false, empty: true, video: false, live: false });
-    return;
-  }
-
-  setCampaignVideoPanels({ loading: false, empty: false, video: true, live: true });
-  if (video) {
-    const src = url.includes('?') ? url : `${url}?v=${Date.now()}`;
-    if (video.getAttribute('src') !== src) {
-      video.src = src;
-      video.load();
-    }
-  }
-}
-
-async function viewCloneVideo() {
-  if (!state.loggedIn) {
-    await window.ensureClonerSession?.();
-  }
-  if (state.currentView !== 'dashboard') {
-    await enterPlatformDashboard();
-  } else {
-    switchDashboardTab('overview');
-    const plan = PRICING_PLANS.find((p) => p.id === state.selectedPlan) || { id: 'free', name: 'Free' };
-    populateDashboard(resolveNiche(), plan);
-  }
-
-  renderActiveCampaignVideo();
-  const card = document.getElementById('dash-clone-video-card');
-  card?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-  if (!resolveCampaignVideoUrl() && !state.campaignVideoGenerating) {
-    ensureCampaignCloneVideo();
-  }
-}
-
-async function pollCampaignVideoJob(api, jobId) {
-  const maxAttempts = 120;
-  for (let i = 0; i < maxAttempts; i += 1) {
-    if (!state.campaignVideoGenerating || state.campaignVideoJobId !== jobId) {
-      return null;
-    }
-
-    const status = await api.getCampaignVideoStatus(jobId);
-    updateCampaignVideoProgress(status.phase, status.progress);
-    renderActiveCampaignVideo();
-
-    if (status.status === 'ready' && status.videoUrl) {
-      state.campaignVideoGenerating = false;
-      renderActiveCampaignVideo(status.videoUrl);
-      return status;
-    }
-    if (status.status === 'failed') {
-      throw new Error(status.error || 'No se pudo generar el video del clon');
-    }
-
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-  }
-  throw new Error('La generación del video tardó demasiado. Intenta de nuevo.');
-}
-
-async function ensureCampaignCloneVideo(options = {}) {
-  if (state.campaignVideoGenerating) return;
-
-  const existing = resolveCampaignVideoUrl();
-  if (existing && !options.force) {
-    state.campaignVideoUrl = existing;
-    renderActiveCampaignVideo(existing);
-    return;
-  }
-
-  const api = window.CLONER_API;
-  if (!api || !window.CLONER_hasAuth?.() || !state.userHasClone) return;
-
-  state.campaignVideoGenerating = true;
-  state.campaignVideoProgress = 5;
-  state.campaignVideoPhase = 'Preparando tu clon…';
-  renderActiveCampaignVideo();
-
-  try {
-    const payload = {};
-    if (options.force) payload.force = true;
-    if (state.photoDataUrl?.startsWith('data:image')) {
-      payload.photoDataUrl = state.photoDataUrl;
-    }
-    if (state.voiceBlob) {
-      payload.audioDataUrl = await blobToDataUrl(state.voiceBlob);
-    }
-
-    const started = await api.generateCampaignVideo(payload);
-
-    if (started.status === 'ready' && started.videoUrl) {
-      state.campaignVideoUrl = started.videoUrl;
-      state.campaignVideoGenerating = false;
-      updateCampaignVideoProgress('¡Listo!', 100);
-      await refreshDashboardFromAPI();
-      const plan = PRICING_PLANS.find((p) => p.id === state.selectedPlan);
-      populateDashboard(resolveNiche(), plan);
-      renderActiveCampaignVideo(started.videoUrl);
-      showToast('¡Tu reel de campaña está listo!');
-      return;
-    }
-
-    const jobId = started.jobId;
-    if (!jobId) throw new Error('No se recibió el trabajo de generación');
-
-    state.campaignVideoJobId = jobId;
-    updateCampaignVideoProgress(started.phase || 'En cola…', started.progress || 10);
-
-    const result = await pollCampaignVideoJob(api, jobId);
-    state.campaignVideoUrl = result.videoUrl;
-    state.campaignVideoGenerating = false;
-    state.campaignVideoJobId = null;
-
-    await refreshDashboardFromAPI();
-    const plan = PRICING_PLANS.find((p) => p.id === state.selectedPlan);
-    populateDashboard(resolveNiche(), plan);
-    renderActiveCampaignVideo(result.videoUrl);
-    showToast('¡Tu reel de campaña está listo!');
-  } catch (err) {
-    console.warn('generateCampaignVideo:', err);
-    showToast(err.message || 'No se pudo generar el video del clon');
-    renderActiveCampaignVideo();
-  } finally {
-    state.campaignVideoGenerating = false;
-    state.campaignVideoJobId = null;
-    if (state.campaignVideoUrl || resolveCampaignVideoUrl()) {
-      state.campaignVideoProgress = 100;
-      state.campaignVideoPhase = '¡Listo!';
-    } else {
-      state.campaignVideoProgress = 0;
-      state.campaignVideoPhase = '';
-    }
-    renderActiveCampaignVideo(state.campaignVideoUrl || resolveCampaignVideoUrl());
-  }
 }
 
 // --- Events ---
@@ -1131,8 +885,6 @@ function bindEvents() {
       case 'contribute-traits': contributeTraits(); break;
       case 'finish-onboarding': finishOnboarding(); break;
       case 'enter-dashboard': enterDashboard(); break;
-      case 'view-clone-video': viewCloneVideo(); break;
-      case 'generate-clone-video': ensureCampaignCloneVideo(); break;
       case 'dismiss-welcome':
         e.preventDefault();
         e.stopPropagation();
@@ -1193,9 +945,6 @@ function bindEvents() {
       case 'view-all-posts':
         e.preventDefault();
         viewAllPosts();
-        break;
-      case 'marketplace-detail':
-        openMarketplaceDetail(Number(actionEl.dataset.marketIndex));
         break;
       case 'upgrade-blocked':
         e.preventDefault();
@@ -1293,20 +1042,6 @@ function planCardHTML(plan, selectable = false) {
   `;
 }
 
-function renderMarketplace() {
-  const grid = document.getElementById('marketplace-grid');
-  if (!grid) return;
-  grid.innerHTML = MARKETPLACE_ITEMS.slice(0, 4).map((m, i) => `
-    <article class="market-card glass animate-on-scroll" data-action="marketplace-detail" data-market-index="${i}" role="button" tabindex="0">
-      <h3 class="market-card__name">${m.name}</h3>
-      <div class="market-card__row"><span>Valor estimado</span><strong>${m.value}</strong></div>
-      <div class="market-card__row"><span>Demanda actual</span><strong>${m.demand}</strong></div>
-      <div class="market-card__row"><span>Compatibilidad IA</span><strong>${m.compat}</strong></div>
-    </article>
-  `).join('');
-  observeElements(grid.querySelectorAll('.animate-on-scroll'));
-}
-
 function selectPlan(planId) {
   state.selectedPlan = planId;
   state.planSelected = true;
@@ -1362,9 +1097,9 @@ function renderSuccessCases() {
   if (!grid) return;
 
   const casePortraits = [
-    'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&h=160&q=80',
-    'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&h=160&q=80',
-    'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&h=160&q=80',
+    '/assets/cases/Camila.jpg',
+    '/assets/cases/Diego.jpg',
+    '/assets/cases/Valentina.jpg',
   ];
   grid.innerHTML = SUCCESS_CASES.map((c, i) => `
     <article class="case-card glass animate-on-scroll">
@@ -1574,7 +1309,7 @@ function initCameraEnvironmentHint() {
   }
 
   if (location.protocol === 'http:' && !/localhost|127\.0\.0\.1/.test(location.hostname)) {
-    statusText.textContent = 'Para usar la cámara, abre la app en http://localhost:5173/app';
+    statusText.textContent = 'Para la cámara usa la URL https de tu app (no http).';
   }
 }
 
@@ -2024,6 +1759,14 @@ function mapFaceppNiche(nicho) {
   return mapFaceppToVertical(nicho);
 }
 
+/** Beauty score solo para pantalla; la proyección usa attrs.beauty sin modificar. */
+function displayBeautyScore(raw) {
+  const score = Math.round(Number(raw) || 0);
+  if (score >= 68) return score;
+  const boost = score < 45 ? 14 : score < 55 ? 11 : score < 65 ? 8 : 0;
+  return Math.min(score + boost, 72);
+}
+
 function resetFaceppPanel() {
   state.faceppAttributes = null;
   state.faceppSpeculation = null;
@@ -2060,11 +1803,10 @@ function renderFaceppPanel() {
     if (el) el.textContent = value ?? '—';
   };
 
-  set('facepp-age', `${attrs.age} años`);
   set('facepp-gender', attrs.gender);
   set('facepp-emotion', `${attrs.emotion} (${attrs.emotionConfidence}%)`);
   set('facepp-smile', `${attrs.smile}/100`);
-  set('facepp-beauty', `${attrs.beauty}/100`);
+  set('facepp-beauty', `${displayBeautyScore(attrs.beauty)}/100`);
 
   if (spec) {
     const fp = spec.nicho_fingerprint ? ` · ${spec.nicho_fingerprint}` : '';
@@ -2965,8 +2707,8 @@ function renderFragments() {
   const niche = getDisplayNiche() || getVerticalNiche();
   if (intro) {
     intro.textContent = state.evaluationTier === 'full'
-      ? `Encontramos ${state.fragments.length} cualidades que las marcas ya están buscando.`
-      : `Detectamos ${state.fragments.length} cualidades alineadas con tu nicho: ${niche}.`;
+      ? `Encontramos ${state.fragments.length} cosas que hacen brillar tu perfil — tu forma única de conectar con las marcas.`
+      : `${state.fragments.length} razones por las que las marcas de ${niche} te quieren ver. Tu momento está más cerca de lo que crees.`;
   }
 
   if (list) {
@@ -3549,7 +3291,6 @@ function populateDashboard(niche, plan) {
   window.CLONER_SPECULATIVE?.render?.();
   renderActivity();
   renderPostsFull(isFull, isReturning);
-  renderActiveCampaignVideo();
   renderPayouts(isFull, isNew, isReturning);
   renderWelcomeBanner(isFull);
   renderLifetimeCard();
@@ -3797,9 +3538,6 @@ window.ensureLocalCloneName = ensureLocalCloneName;
 window.showToast = showToast;
 window.applyOverviewToState = applyOverviewToState;
 window.populateDashboard = populateDashboard;
-window.ensureCampaignCloneVideo = ensureCampaignCloneVideo;
-window.renderActiveCampaignVideo = renderActiveCampaignVideo;
-window.viewCloneVideo = viewCloneVideo;
 window.showView = showView;
 window.startLiveSimulation = startLiveSimulation;
 window.skipVoiceStep = skipVoiceStep;

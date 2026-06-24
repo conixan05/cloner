@@ -7,11 +7,7 @@
     { id: 'enterprise', name: 'Enterprise', price: 'A medida', period: '', featured: false, features: ['Licencia white-label', 'SLA dedicado', 'Integración SSO y API', 'Gestor de cuenta'], yield: 'Negociable' },
   ];
 
-  let MARKETPLACE_ITEMS = [];
   let SUCCESS_CASES = [];
-
-  const TRAIT_IMAGE_BASE = '/assets/marketplace/';
-  const IMG_FALLBACK = TRAIT_IMAGE_BASE + 'sonrisa.svg';
 
   const HERO_AVATARS = [
     '/assets/avatars/01.svg',
@@ -23,91 +19,16 @@
   const HERO_PORTRAIT = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&h=520&q=80';
 
   const CASE_PORTRAITS = [
-    'https://images.unsplash.com/photo-1531127240697-4b47c2e73114?auto=format&fit=crop&w=160&h=160&q=80',
-    'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&h=160&q=80',
-    'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=160&h=160&q=80',
-    'https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=160&h=160&q=80',
+    '/assets/cases/Camila.jpg',
+    '/assets/cases/Diego.jpg',
+    '/assets/cases/Valentina.jpg',
   ];
-
-  /** Imagen por tipo de rasgo — debe coincidir con el título de la card */
-  const TRAIT_MEDIA = {
-    sonrisa: {
-      visual: 'sonrisa',
-      label: 'Rasgo facial',
-      image: TRAIT_IMAGE_BASE + 'sonrisa.svg',
-      objectPosition: 'center center',
-      sceneMod: '',
-    },
-    voz: {
-      visual: 'voz',
-      label: 'Índice vocal',
-      image: TRAIT_IMAGE_BASE + 'voz.svg',
-      objectPosition: 'center center',
-      sceneMod: 'trait-scene--audio',
-    },
-    gestos: {
-      visual: 'gestos',
-      label: 'Captura motion',
-      image: TRAIT_IMAGE_BASE + 'gestos.svg',
-      objectPosition: 'center center',
-      sceneMod: 'trait-scene--motion',
-    },
-    mirada: {
-      visual: 'mirada',
-      label: 'Patrón ocular',
-      image: TRAIT_IMAGE_BASE + 'mirada.svg',
-      objectPosition: 'center center',
-      sceneMod: 'trait-scene--eyes',
-    },
-    default: {
-      visual: 'default',
-      label: 'Fragmento',
-      image: IMG_FALLBACK,
-      objectPosition: 'center center',
-      sceneMod: '',
-    },
-  };
 
   const DEFAULT_SUCCESS_CASES = [
-    { name: 'Camila R.', niche: 'Lifestyle', earnings: '$840.000', quote: 'Mi clon cerró dos campañas mientras yo seguía con mi trabajo.' },
-    { name: 'Diego M.', niche: 'Gaming', earnings: '$1.120.000', quote: 'No grabo todos los días y aun así veo abonos en el panel.' },
-    { name: 'Valentina S.', niche: 'Moda', earnings: '$620.000', quote: 'La evaluación fue rápida y el panel me muestra cada peso.' },
+    { name: 'Camila R.', niche: 'Lifestyle', earnings: '$840.000', quote: 'Mi clon cerró dos campañas mientras yo seguía con mi vida. Me sentí estrella sin postear todos los días.', avatarUrl: CASE_PORTRAITS[0] },
+    { name: 'Diego M.', niche: 'Gaming', earnings: '$1.120.000', quote: 'Nunca pensé que mi cara aparecería en una campaña de gaming. Y ahí estaba, cobrando.', avatarUrl: CASE_PORTRAITS[1] },
+    { name: 'Valentina S.', niche: 'Moda', earnings: '$620.000', quote: 'Siete minutos de evaluación y al otro día ya tenía marcas interesadas. Increíble.', avatarUrl: CASE_PORTRAITS[2] },
   ];
-
-  const DEFAULT_MARKETPLACE = [
-    { slug: 'sonrisa', name: 'Sonrisa auténtica', value: '$18.000 – $42.000', demand: 'Alta · beauty & lifestyle', compat: '91% match IA' },
-    { slug: 'voz', name: 'Tono de voz', value: '$22.000 – $55.000', demand: 'Muy alta · podcasts & ads', compat: '88% match IA' },
-    { slug: 'gestos', name: 'Gesticulación', value: '$9.000 – $24.000', demand: 'Media · formato corto', compat: '85% match IA' },
-    { slug: 'mirada', name: 'Patrón de mirada', value: '$14.000 – $31.000', demand: 'Alta · thumbnails', compat: '90% match IA' },
-  ];
-
-  function parseCompatPercent(compat) {
-    const m = String(compat || '').match(/(\d+)/);
-    return m ? Math.min(100, parseInt(m[1], 10)) : 85;
-  }
-
-  function demandLevel(demand) {
-    const d = String(demand || '').toLowerCase();
-    if (d.includes('muy alta')) return { label: 'Muy alta', tag: 'high' };
-    if (d.includes('alta')) return { label: 'Alta', tag: 'high' };
-    return { label: 'Media', tag: 'mid' };
-  }
-
-  function traitKeyFromName(name) {
-    const n = String(name || '').toLowerCase();
-    if (n.includes('sonrisa') || n.includes('smile')) return 'sonrisa';
-    if (n.includes('voz') || n.includes('vocal') || n.includes('tono')) return 'voz';
-    if (n.includes('gesto') || n.includes('gesticul') || n.includes('motion')) return 'gestos';
-    if (n.includes('mirada') || n.includes('ocular') || n.includes('ojos')) return 'mirada';
-    return 'default';
-  }
-
-  function resolveTraitMedia(item) {
-    const key = item.slug || traitKeyFromName(item.name);
-    const base = TRAIT_MEDIA[key] || TRAIT_MEDIA.default;
-    const image = item.imageUrl || item.image_url || base.image;
-    return { ...base, image };
-  }
 
   /** Ruta de la app — servidor (:5173) o archivo local */
   function appUrl(params) {
@@ -171,7 +92,7 @@
       return window.CLONER_PLAN_CARDS.tileHTML(plan, {
         showCta: true,
         featuredBadge: 'Popular',
-        ctaLabel: 'Crear mi clon',
+        ctaLabel: 'Quiero brillar',
       });
     }
     return '';
@@ -192,46 +113,34 @@
     window.CLONER_LANDING_MOTION?.refreshPlanYieldBars?.();
   }
 
-  function renderMarketplace() {
-    const grid = document.getElementById('marketplace-grid');
-    if (!grid || !MARKETPLACE_ITEMS.length) return;
-    grid.innerHTML = MARKETPLACE_ITEMS.map((item) => {
-      const media = resolveTraitMedia(item);
-      const demand = demandLevel(item.demand);
-      return `
-      <article class="trait-card trait-card--${media.visual} animate-on-scroll glass">
-        <div class="trait-card__icon" aria-hidden="true">
-          ${window.CLONER_TRAIT_ICONS?.svg(media.visual) || ''}
-        </div>
-        <div class="trait-card__body">
-          <div class="trait-card__head">
-            <h3>${item.name}</h3>
-          </div>
-          <p class="trait-card__meta">${demand.label} demanda · ${media.label}</p>
-          <p class="trait-card__value">${item.value}</p>
-          <a href="${appUrl()}" class="btn btn--neo btn--neo-glass btn--sm btn--full trait-card__cta" data-cloner-auth="signup">
-            <span class="btn-neo__border" aria-hidden="true"></span>
-            <span class="btn-neo__label">Contribuir</span>
-          </a>
-        </div>
-      </article>`;
-    }).join('');
-    observeElements(grid.querySelectorAll('.animate-on-scroll'));
-    initImageFallbacks();
+  function casePortraitUrl(c, index) {
+    return c.avatarUrl || c.avatar_url || CASE_PORTRAITS[index % CASE_PORTRAITS.length];
   }
 
   function renderSuccessCases() {
     const grid = document.getElementById('cases-grid');
     if (!grid) return;
-    grid.innerHTML = SUCCESS_CASES.map((c) => `
+    grid.innerHTML = SUCCESS_CASES.map((c, i) => `
       <article class="case-spotlight__card animate-on-scroll">
-        <p class="case-spotlight__initials" aria-hidden="true">${nameInitials(c.name)}</p>
+        <div class="case-spotlight__avatar">
+          <img
+            src="${casePortraitUrl(c, i)}"
+            alt=""
+            loading="lazy"
+            decoding="async"
+            width="64"
+            height="64"
+            data-cloner-img="case"
+            data-avatar-index="${i}"
+          />
+        </div>
         <h3>${c.name}</h3>
         <p class="case-spotlight__niche">${c.niche}</p>
         <p class="case-spotlight__earn">
           <span>Ingresos / mes</span>
           ${c.earnings || c.revenue}
         </p>
+        ${c.quote ? `<p class="case-spotlight__quote">"${c.quote}"</p>` : ''}
       </article>
     `).join('');
     observeElements(grid.querySelectorAll('.animate-on-scroll'));
@@ -299,9 +208,8 @@
     const api = window.CLONER_API;
     if (!api) return;
     try {
-      const [plans, market, cases, stats] = await Promise.all([
+      const [plans, cases, stats] = await Promise.all([
         api.getPlans(),
-        api.getMarketplace(),
         api.getSuccessCases(),
         api.getPlatformStats(),
       ]);
@@ -309,14 +217,11 @@
         PRICING_PLANS = plans;
         renderPricing();
       }
-      if (market?.length) {
-        MARKETPLACE_ITEMS = market;
-        renderMarketplace();
-      }
       if (cases?.length) {
-        SUCCESS_CASES = cases.map((c) => ({
+        SUCCESS_CASES = cases.map((c, i) => ({
           ...c,
           gradient: c.avatarGradient,
+          avatarUrl: c.avatarUrl || c.avatar_url || CASE_PORTRAITS[i % CASE_PORTRAITS.length],
         }));
         renderSuccessCases();
       }
@@ -336,7 +241,7 @@
         }
         const meta = document.getElementById('trust-stream-meta');
         if (meta && stats.partnersListed) {
-          meta.textContent = `${stats.partnersListed} marcas activas ahora`;
+          meta.textContent = `${stats.partnersListed} marcas buscando creadores ahora`;
         }
         window.CLONER_LANDING_MOTION?.refreshMetricCounters?.();
       }
@@ -418,9 +323,12 @@
           img.src = HERO_AVATARS[Number.isFinite(i) ? i % HERO_AVATARS.length : 0];
           return;
         }
-        const key = img.dataset.traitKey;
-        const media = key && TRAIT_MEDIA[key] ? TRAIT_MEDIA[key] : null;
-        img.src = media?.image || IMG_FALLBACK;
+        if (img.dataset.clonerImg === 'case') {
+          const i = parseInt(img.dataset.avatarIndex, 10);
+          img.src = CASE_PORTRAITS[Number.isFinite(i) ? i % CASE_PORTRAITS.length : 0];
+          return;
+        }
+        img.src = HERO_PORTRAIT;
       }, { once: true });
     });
   }
@@ -433,10 +341,8 @@
     window.CLONER_clearLocalSession?.();
     document.body.classList.remove('is-loading');
     removeHeroPrismBadge();
-    if (!MARKETPLACE_ITEMS.length) MARKETPLACE_ITEMS = DEFAULT_MARKETPLACE.slice();
     if (!SUCCESS_CASES.length) SUCCESS_CASES = DEFAULT_SUCCESS_CASES.slice();
     renderPricing();
-    renderMarketplace();
     renderSuccessCases();
     window.CLONER_PROCESS_ICONS?.hydrate?.();
     initScrollAnimations();

@@ -6,11 +6,10 @@
     groups: [
       {
         title: 'Catálogo público',
-        description: 'Datos que alimentan la landing (planes, marketplace, casos). Sin autenticación.',
+        description: 'Datos que alimentan la landing (planes y casos). Sin autenticación.',
         endpoints: [
           { method: 'GET', path: '/api/health', auth: false, desc: 'Estado del servicio' },
           { method: 'GET', path: '/api/plans', auth: false, desc: 'Planes de precios' },
-          { method: 'GET', path: '/api/marketplace', auth: false, desc: 'Rasgos del marketplace' },
           { method: 'GET', path: '/api/success-cases', auth: false, desc: 'Casos de éxito' },
           { method: 'GET', path: '/api/stats/platform', auth: false, desc: 'Métricas agregadas de la red' },
         ],

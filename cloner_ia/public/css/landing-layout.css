@@ -52,7 +52,7 @@ body.site-landing .logo {
   box-sizing: border-box;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 769px) {
   .site-landing .header__inner {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -83,27 +83,8 @@ body.site-landing .logo {
   color: var(--cloner-ink);
 }
 
-.site-landing .logo__mark {
-  width: 30px;
+.site-landing .logo__img {
   height: 30px;
-  border-radius: 9px;
-  background: linear-gradient(145deg, #4D7CFE 0%, #5B7FFF 100%);
-  box-shadow: 0 2px 10px rgba(77, 124, 254, 0.35);
-}
-
-.site-landing .logo__mark::after {
-  content: '';
-  position: absolute;
-  width: 11px;
-  height: 11px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  inset: auto;
-  border: none;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35);
 }
 
 .site-landing .nav__link {

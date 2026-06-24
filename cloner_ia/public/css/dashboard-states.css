@@ -966,15 +966,7 @@
   }
 }
 
-@media (max-width: 520px) {
-  .dash-metrics-hero {
-    padding: 1.1rem 1.15rem;
-  }
-
-  .dash-metric--primary .dash-metric__value {
-    font-size: 2rem;
-  }
-
+@media (max-width: 768px) {
   .dash-destino__compare {
     grid-template-columns: 1fr;
     gap: 0.65rem;
@@ -984,5 +976,15 @@
     text-align: left;
     padding-top: 0.5rem;
     border-top: 1px dashed var(--md-outline-variant);
+  }
+}
+
+@media (max-width: 520px) {
+  .dash-metrics-hero {
+    padding: 1.1rem 1.15rem;
+  }
+
+  .dash-metric--primary .dash-metric__value {
+    font-size: 2rem;
   }
 }

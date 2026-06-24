@@ -8,7 +8,7 @@ if (!repo.hasPlans()) {
   const { default: seed } = await import('../server/seed.js');
 }
 console.log('✓ Planes:', repo.getPlans().length);
-console.log('✓ Marketplace:', repo.getMarketplace().length);
+console.log('✓ Casos de éxito:', repo.getSuccessCases().length);
 
 const email = `test-${Date.now()}@cloner.test`;
 const id = repo.createUser({

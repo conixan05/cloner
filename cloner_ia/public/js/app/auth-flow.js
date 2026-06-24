@@ -77,32 +77,47 @@
 
   window.applyUserSession = applyUserSession;
 
+  const CLONER_LOGO_SRC = '/assets/logo/cloner_logo_v03.png';
+
+  function setClonerLogoContent(el) {
+    if (!el) return;
+
+    let img = el.querySelector('.logo__img');
+    if (!img) {
+      img = document.createElement('img');
+      img.className = 'logo__img';
+      img.src = CLONER_LOGO_SRC;
+      img.alt = '';
+      img.setAttribute('aria-hidden', 'true');
+      img.width = 30;
+      img.height = 30;
+      el.insertBefore(img, el.firstChild);
+    }
+
+    const hasLabel = Array.from(el.childNodes).some(
+      (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim() === 'CLONER'
+    );
+    if (!hasLabel) {
+      el.appendChild(document.createTextNode('CLONER'));
+    }
+  }
+
   function updateAppChromeLogo() {
-    const start = document.querySelector('.app-chrome__start');
     let logo = document.getElementById('app-chrome-logo');
-    if (!start) return;
+    if (!logo) return;
 
-    const s = window.state;
-    const shouldLink = Boolean(s.userHasClone);
-    const label = 'CLONER';
-
-    if (shouldLink && logo?.tagName !== 'A') {
+    if (logo.tagName !== 'A') {
       const link = document.createElement('a');
       link.href = '/';
       link.id = 'app-chrome-logo';
       link.className = 'logo app-chrome__logo';
-      link.textContent = label;
-      logo?.replaceWith(link);
-    } else if (!shouldLink && logo?.tagName !== 'SPAN') {
-      const wordmark = document.createElement('span');
-      wordmark.id = 'app-chrome-logo';
-      wordmark.className = 'logo app-chrome__logo';
-      wordmark.textContent = label;
-      logo?.replaceWith(wordmark);
-    } else if (logo) {
-      logo.textContent = label;
-      if (shouldLink && logo.tagName === 'A') logo.setAttribute('href', '/');
+      setClonerLogoContent(link);
+      logo.replaceWith(link);
+      return;
     }
+
+    logo.setAttribute('href', '/');
+    setClonerLogoContent(logo);
   }
 
   window.updateAppChromeLogo = updateAppChromeLogo;

@@ -35,7 +35,10 @@
 
   <header class="app-chrome" id="app-chrome">
     <div class="app-chrome__start">
-      <span class="logo app-chrome__logo" id="app-chrome-logo">CLONER</span>
+      <a href="/" class="logo app-chrome__logo" id="app-chrome-logo">
+        <img class="logo__img" src="/assets/logo/cloner_logo_v03.png" alt="" aria-hidden="true" width="30" height="30">
+        CLONER
+      </a>
     </div>
     <div class="header__actions header__actions--user" id="header-auth-user" hidden>
       <button type="button" class="header-user-chip glass" data-action="toggle-user-menu" id="header-user-chip" aria-expanded="false" aria-haspopup="menu">
@@ -240,10 +243,6 @@
               <h4 class="facepp-attrs__title">Atributos detectados</h4>
               <ul class="facepp-attrs__grid">
                 <li class="facepp-attrs__item">
-                  <span>Edad estimada</span>
-                  <strong id="facepp-age">—</strong>
-                </li>
-                <li class="facepp-attrs__item">
                   <span>Género estimado</span>
                   <strong id="facepp-gender">—</strong>
                 </li>
@@ -340,8 +339,8 @@
 
       <!-- Step 5: Fragmentación biométrica -->
       <div class="onboarding-step" data-step="5">
-        <h2 class="onboarding__title">Lo que te hace único</h2>
-        <p class="onboarding__desc" id="fragments-intro">Estas son las cualidades que marcas ya están buscando en perfiles como el tuyo.</p>
+        <h2 class="onboarding__title">Lo que te hace brillar</h2>
+        <p class="onboarding__desc" id="fragments-intro">Esto es lo que las marcas ya ven en ti — tu forma única de conectar, no un molde de revista.</p>
         <div class="fragments-panel glass">
           <ul class="fragments-list" id="fragments-list"></ul>
         </div>
@@ -442,10 +441,7 @@
       </article>
 
       <div class="account-activation__actions">
-        <button class="btn btn--primary btn--lg btn--full" data-action="view-clone-video">
-          Ver reel de campaña
-        </button>
-        <button class="btn btn--ghost btn--lg btn--full" data-action="enter-dashboard">
+        <button class="btn btn--primary btn--lg btn--full" data-action="enter-dashboard">
           Ir a mi panel
         </button>
       </div>
@@ -456,11 +452,11 @@
   <div id="view-dashboard" class="view">
     <aside class="sidebar">
       <a href="/" class="logo">
-        <span class="logo__mark"></span> CLONER
+        <img class="logo__img" src="/assets/logo/cloner_logo_v03.png" alt="" aria-hidden="true" width="30" height="30">
+        CLONER
       </a>
       <nav class="sidebar__nav">
         <a href="#" class="sidebar__link sidebar__link--active" data-action="dashboard-tab" data-tab="overview">Inicio</a>
-        <a href="#" class="sidebar__link" data-action="view-clone-video">Reel de campaña</a>
         <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="content">Contenido</a>
         <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="revenue">Ingresos</a>
         <a href="#" class="sidebar__link" data-action="dashboard-tab" data-tab="settings">Ajustes</a>
@@ -484,7 +480,6 @@
           <p class="dashboard__status" id="dash-status"><span class="status-dot"></span> Clon activo</p>
         </div>
         <div class="dashboard__actions">
-          <button class="btn btn--primary btn--sm" data-action="view-clone-video">Ver reel de campaña</button>
           <button class="btn btn--ghost btn--sm" data-action="new-campaign">Nueva campaña</button>
         </div>
       </header>
@@ -521,47 +516,6 @@
       </div>
 
       <div class="dashboard__overview" id="dash-overview-layout">
-        <!-- Video del clon — siempre visible con cuenta activa -->
-        <section class="dash-card glass dash-card--video" id="dash-clone-video-card" hidden>
-          <div class="dash-card__header">
-            <h3>Reel de campaña</h3>
-            <span class="tag tag--live" id="dash-campaign-video-status" hidden>En vivo</span>
-          </div>
-          <div class="dash-active-campaign" id="dash-active-campaign">
-            <div class="dash-active-campaign__body" id="dash-active-campaign-body">
-              <div class="dash-active-campaign__loading" id="dash-campaign-video-loading" hidden>
-                <div class="dash-active-campaign__spinner" aria-hidden="true"></div>
-                <p id="dash-campaign-video-phase">Preparando tu clon…</p>
-                <div
-                  class="dash-active-campaign__progress"
-                  id="dash-campaign-video-progressbar"
-                  role="progressbar"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                  aria-valuenow="0"
-                >
-                  <div class="dash-active-campaign__progress-fill" id="dash-campaign-video-progress"></div>
-                </div>
-                <span class="dash-active-campaign__hint" id="dash-campaign-video-progress-label">0% · suele tardar ~1 min</span>
-              </div>
-              <div class="dash-active-campaign__empty" id="dash-campaign-video-empty" hidden>
-                <p>Aún no hay reel generado para tu clon.</p>
-                <button type="button" class="btn btn--primary btn--sm" data-action="generate-clone-video">
-                  Generar reel de campaña
-                </button>
-              </div>
-              <video
-                id="dash-clone-video"
-                class="dash-active-campaign__video"
-                controls
-                playsinline
-                preload="metadata"
-                hidden
-              ></video>
-            </div>
-          </div>
-        </section>
-
         <!-- 1. Métricas principales -->
         <section class="dash-metrics-hero glass" aria-label="Métricas principales">
           <div class="dash-metric dash-metric--primary">
@@ -781,10 +735,6 @@
         <span class="dash-mobile-nav__icon" aria-hidden="true">◉</span>
         <span>Inicio</span>
       </button>
-      <button type="button" class="dash-mobile-nav__item" data-action="view-clone-video">
-        <span class="dash-mobile-nav__icon" aria-hidden="true">▶</span>
-        <span>Reel de campaña</span>
-      </button>
       <button type="button" class="dash-mobile-nav__item" data-action="dashboard-tab" data-tab="content">
         <span class="dash-mobile-nav__icon" aria-hidden="true">▣</span>
         <span>Contenido</span>
@@ -809,7 +759,10 @@
   <div class="drawer-scrim" id="drawer-scrim" hidden data-action="close-drawer"></div>
   <nav class="nav-drawer" id="nav-drawer" aria-label="Navegación principal">
     <div class="nav-drawer__header">
-      <span class="logo"><span class="logo__mark"></span> CLONER</span>
+      <a href="/" class="logo">
+        <img class="logo__img" src="/assets/logo/cloner_logo_v03.png" alt="" aria-hidden="true" width="30" height="30">
+        CLONER
+      </a>
       <button class="btn btn--ghost btn--sm" data-action="close-drawer" aria-label="Cerrar">✕</button>
     </div>
     <a href="/" class="nav-drawer__link">Sitio web</a>
@@ -969,7 +922,7 @@
     </div>
   </div>
 
-  <!-- Dialog info (legal, posts, marketplace) -->
+  <!-- Dialog info (legal, posts) -->
   <div class="md-dialog" id="info-dialog" hidden role="dialog" aria-modal="true">
     <div class="md-dialog__scrim" data-action="close-info"></div>
     <div class="md-dialog__surface glass md-dialog__surface--wide">

@@ -136,7 +136,6 @@
   window.CLONER_API = {
     health: function () { return request('/health'); },
     getPlans: function () { return request('/plans'); },
-    getMarketplace: function () { return request('/marketplace'); },
     getSuccessCases: function () { return request('/success-cases'); },
     getPlatformStats: function () { return request('/stats/platform'); },
     register: function (payload) {
